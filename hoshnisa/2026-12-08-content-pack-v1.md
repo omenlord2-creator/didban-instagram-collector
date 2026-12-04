@@ -64,3 +64,23 @@
 - هیچ‌یک نباید دسترسی نامحدود یا اقدام حساس بدون تأیید را توصیه کند.
 - نمایش‌ها با داده ساختگی و کلیدهای جعلیِ غیرقابل‌استفاده ساخته شوند.
 - تا زمان تأیید فایل MP4/JPG مستقیم و مجوز، زمان‌بندی نکن.
+
+
+## رسانه‌های رایگان و زمان‌بندی واقعی — بازبینی ۴ دسامبر ۲۰۲۶
+سه ویدئو و سه عکس از صفحات رایگان Pexels انتخاب شدند. صفحات فایل، مجوز Free و مشخصات زیر را نشان می‌دادند؛ فایل‌ها با URL مستقیم به Metricool منتقل شدند.
+
+### Reels
+- ۱۰:۰۰ — ID `453887304`; Pexels 8480279; MP4 1080×1920, 9:16, 41s, 25fps; https://videos.pexels.com/video-files/8480279/8480279-hd_1080_1920_25fps.mp4 ; صفحه: https://www.pexels.com/video/person-using-laptop-8480279/
+- ۱۵:۰۰ — ID `453887344`; Pexels 16049995; MP4 1206×1776, نسبت 201:296، 13s, 60fps; https://videos.pexels.com/video-files/16049995/16049995-hd_1080_1590_60fps.mp4 ; صفحه: https://www.pexels.com/video/chatgpt-being-helpful-16049995/
+- ۱۹:۰۰ — ID `453887417`; Pexels 5377992; MP4 2160×3840, 9:16, 30s, 25fps; https://videos.pexels.com/video-files/5377992/5377992-uhd_1440_2560_25fps.mp4 ; صفحه: https://www.pexels.com/video/a-man-eating-pizza-while-watching-his-computer-screen-5377992/
+
+### Stories (عکس خام؛ متن فارسی روی تصویر درج نشده)
+- ۰۸:۰۰ — ID `453887450`; Pexels photo 8518665; 4074×6111, 2:3; https://images.pexels.com/photos/8518665/pexels-photo-8518665.jpeg?cs=srgb&dl=pexels-artempodrez-8518665.jpg&fm=jpg ; صفحه: https://www.pexels.com/photo/a-person-using-laptop-8518665/
+- ۱۳:۰۰ — ID `453887477`; Pexels photo 4107938; 4160×6240, 2:3; https://images.pexels.com/photos/4107938/pexels-photo-4107938.jpeg?cs=srgb&dl=pexels-polina-zimmerman-4107938.jpg&fm=jpg ; صفحه: https://www.pexels.com/photo/person-using-black-and-silver-laptop-4107938/
+- ۲۱:۰۰ — ID `453887523`; Pexels photo 12899157; 4000×6000, 2:3; https://images.pexels.com/photos/12899157/pexels-photo-12899157.jpeg?cs=srgb&dl=pexels-mizunokozuki-12899157.jpg&fm=jpg ; صفحه: https://www.pexels.com/photo/programming-on-all-in-one-computer-12899157/
+
+### صف پس از ثبت
+هر شش آیتم دوباره از Metricool خوانده شد: IDهای بالا موجودند، `draft=false`, `autoPublish=true`, status=`PENDING`. این وضعیت به معنی انتشار انجام‌شده نیست. کلیپ ۱۵:۰۰ نسبت تصویر دقیق 9:16 ندارد (201:296) و ممکن است در قاب عمودی کمی برش بخورد؛ کلیپ ۱۰:۰۰ و ۱۹:۰۰ دقیقاً 9:16 هستند. Storyها عکس خام و بدون متن فارسی‌اند.
+
+## خبر روز
+خبر Gemini 4 Live برای ۸ دسامبر را در فایل جداگانه `2026-12-08-ai-news-gemini-4-live.md` ثبت کردم. به‌علت نبود فایل Story نهایی با متن فارسی روی تصویر، در صف انتشار قرار نگرفت.
