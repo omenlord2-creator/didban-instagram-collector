@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T21:07:00.402700+00:00",
+  "generated_at": "2026-12-04T22:07:38.300346+00:00",
   "source_mode": "public_feeds_no_login",
   "publishing_enabled": false,
   "summary": {
     "accounts": 5,
-    "fetched_posts": 20,
+    "fetched_posts": 30,
     "new_posts": 0,
-    "publish_ready": 20,
-    "blocked_or_incomplete": 3
+    "publish_ready": 30,
+    "blocked_or_incomplete": 2
   },
   "accounts": {
     "bbcpersian": {
@@ -27,7 +27,7 @@
       "new": 0,
       "ready": 0,
       "needs_media_url": 0,
-      "error": "https://openrss.org/feed/www.instagram.com/dw_persian: HTTP 429 | https://rsshub.cmyr.dev/instagram/2/user/dw_persian: HTTP 500 | https://rsshub.app/instagram/2/user/dw_persian: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/dw_persian: ReadTimeout: HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Read timed out. (read timeout=10)"
+      "error": "https://openrss.org/feed/www.instagram.com/dw_persian: HTTP 429 | https://rsshub.cmyr.dev/instagram/2/user/dw_persian: HTTP 500 | https://rsshub.app/instagram/2/user/dw_persian: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/dw_persian: HTTP 503"
     },
     "iranintltv": {
       "label": "Iran International",
@@ -40,12 +40,12 @@
     },
     "isna.news": {
       "label": "ISNA",
-      "provider": null,
-      "fetched": 0,
+      "provider": "https://openrss.org/feed/www.instagram.com/isna.news",
+      "fetched": 10,
       "new": 0,
-      "ready": 0,
+      "ready": 10,
       "needs_media_url": 0,
-      "error": "https://openrss.org/feed/www.instagram.com/isna.news: HTTP 429 | https://rsshub.cmyr.dev/instagram/2/user/isna.news: HTTP 500 | https://rsshub.app/instagram/2/user/isna.news: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/isna.news: HTTP 503"
+      "error": null
     },
     "irnanews1313": {
       "label": "IRNA",
@@ -54,24 +54,34 @@
       "new": 0,
       "ready": 0,
       "needs_media_url": 0,
-      "error": "https://openrss.org/feed/www.instagram.com/irnanews1313: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/irnanews1313: HTTP 500 | https://rsshub.app/instagram/2/user/irnanews1313: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/irnanews1313: HTTP 503"
+      "error": "https://openrss.org/feed/www.instagram.com/irnanews1313: HTTP 429 | https://rsshub.cmyr.dev/instagram/2/user/irnanews1313: HTTP 500 | https://rsshub.app/instagram/2/user/irnanews1313: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/irnanews1313: HTTP 503"
     }
   },
   "errors": [
     {
       "account": "dw_persian",
-      "error": "https://openrss.org/feed/www.instagram.com/dw_persian: HTTP 429 | https://rsshub.cmyr.dev/instagram/2/user/dw_persian: HTTP 500 | https://rsshub.app/instagram/2/user/dw_persian: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/dw_persian: ReadTimeout: HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Read timed out. (read timeout=10)"
-    },
-    {
-      "account": "isna.news",
-      "error": "https://openrss.org/feed/www.instagram.com/isna.news: HTTP 429 | https://rsshub.cmyr.dev/instagram/2/user/isna.news: HTTP 500 | https://rsshub.app/instagram/2/user/isna.news: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/isna.news: HTTP 503"
+      "error": "https://openrss.org/feed/www.instagram.com/dw_persian: HTTP 429 | https://rsshub.cmyr.dev/instagram/2/user/dw_persian: HTTP 500 | https://rsshub.app/instagram/2/user/dw_persian: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/dw_persian: HTTP 503"
     },
     {
       "account": "irnanews1313",
-      "error": "https://openrss.org/feed/www.instagram.com/irnanews1313: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/irnanews1313: HTTP 500 | https://rsshub.app/instagram/2/user/irnanews1313: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/irnanews1313: HTTP 503"
+      "error": "https://openrss.org/feed/www.instagram.com/irnanews1313: HTTP 429 | https://rsshub.cmyr.dev/instagram/2/user/irnanews1313: HTTP 500 | https://rsshub.app/instagram/2/user/irnanews1313: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/irnanews1313: HTTP 503"
     }
   ],
   "items": [
+    {
+      "id": "4fd6231e4faa66cd4c4278beb9f5f2b79a9535d911f969c8b04c88addbfabac5",
+      "source": "bbcpersian",
+      "post_url": "https://www.instagram.com/p/DgHzvPTFen1",
+      "caption": "قیمت دلار در بازار آزاد ایران امروز رکورد دیگری شکست و برای نخستین بار از مرز ۲۸۰ هزار تومان گذشت. ارزش ریال ایران در سه ماه گذشته همزمان با تشدید تنش بین تهران و واشنگتن و ادامه فشارهای اقتصادی آمریکا، سیری نزولی داشته است. قیمت دلار در شهریور ماه برای نخستین بار به بالای ۲۰۰ هزار تومان رسید و در ادامه سیر صعودی خود در همان ماه به قله‌ ۲۳۷ هزار تومان جهش کرد و در مهرماه هم به قله جدید ۲۷۲ هزار تومان رسید. امروز برای نخستین بار قیمت دلار وارد کانال ۲۸۰ هزار تومان شد. وزیر دارایی آمریکا که برنامه «طرد اقتصادی» را دنبال می‌کند اقتصاد ایران را «در حال غرق شدن» توصیف کرده است. @bbcpersian",
+      "media_url": "https://scontent-dfw5-3.cdninstagram.com/v/t39.30808-6/925173360_1633547035469386_1341610533469433694_n.jpg?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=1&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=NQ7Py2TSrdkQ7kNvwHtcxxt&amp;_nc_oc=AdpJ300HF4zT2lr50TXLWkIIxxwoERBuQ_30Cu5wpoqJdjZMEPm_japF3vBqXXT5pCg&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-3.cdninstagram.com&amp;_nc_gid=TTlvhr4-s6_LPTIWKZhx0Q&amp;_nc_ss=7a789&amp;_nc_ct=RQosPBUKFQIAAAA&amp;oh=00_AQSOYkeGmxHfy2IgJE4qJV9p9-_iB_z1H8Ga7T4MsW4ZdA&amp;oe=6B0B64F2",
+      "published_at": "Tue, 24 Nov 2026 11:06:05 GMT",
+      "published_at_utc": "2026-11-24T11:06:05+00:00",
+      "published_at_tehran": "2026-11-24T14:36:05+03:30",
+      "collected_at": "2026-12-04T22:07:28.430253+00:00",
+      "publish_ready": true,
+      "status": "ready",
+      "is_new": false
+    },
     {
       "id": "1e01a5b473277169122fa6c342beb0dd460bc33d785dbaa3dcccd85eadfd7894",
       "source": "iranintltv",
@@ -81,7 +91,7 @@
       "published_at": "Tue, 24 Nov 2026 08:39:10 GMT",
       "published_at_utc": "2026-11-24T08:39:10+00:00",
       "published_at_tehran": "2026-11-24T12:09:10+03:30",
-      "collected_at": "2026-12-04T21:06:36.175883+00:00",
+      "collected_at": "2026-12-04T22:07:33.222187+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
@@ -95,7 +105,7 @@
       "published_at": "Tue, 24 Nov 2026 08:31:03 GMT",
       "published_at_utc": "2026-11-24T08:31:03+00:00",
       "published_at_tehran": "2026-11-24T12:01:03+03:30",
-      "collected_at": "2026-12-04T21:06:36.175962+00:00",
+      "collected_at": "2026-12-04T22:07:33.222297+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
@@ -109,7 +119,7 @@
       "published_at": "Tue, 24 Nov 2026 08:30:58 GMT",
       "published_at_utc": "2026-11-24T08:30:58+00:00",
       "published_at_tehran": "2026-11-24T12:00:58+03:30",
-      "collected_at": "2026-12-04T21:06:36.176035+00:00",
+      "collected_at": "2026-12-04T22:07:33.222403+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
@@ -123,7 +133,7 @@
       "published_at": "Tue, 24 Nov 2026 08:11:11 GMT",
       "published_at_utc": "2026-11-24T08:11:11+00:00",
       "published_at_tehran": "2026-11-24T11:41:11+03:30",
-      "collected_at": "2026-12-04T21:06:36.176117+00:00",
+      "collected_at": "2026-12-04T22:07:33.222516+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
@@ -137,7 +147,7 @@
       "published_at": "Tue, 24 Nov 2026 07:49:50 GMT",
       "published_at_utc": "2026-11-24T07:49:50+00:00",
       "published_at_tehran": "2026-11-24T11:19:50+03:30",
-      "collected_at": "2026-12-04T21:06:36.176184+00:00",
+      "collected_at": "2026-12-04T22:07:33.222611+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
@@ -151,7 +161,7 @@
       "published_at": "Tue, 24 Nov 2026 07:37:33 GMT",
       "published_at_utc": "2026-11-24T07:37:33+00:00",
       "published_at_tehran": "2026-11-24T11:07:33+03:30",
-      "collected_at": "2026-12-04T21:06:36.176236+00:00",
+      "collected_at": "2026-12-04T22:07:33.222690+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
@@ -165,7 +175,21 @@
       "published_at": "Tue, 24 Nov 2026 07:34:52 GMT",
       "published_at_utc": "2026-11-24T07:34:52+00:00",
       "published_at_tehran": "2026-11-24T11:04:52+03:30",
-      "collected_at": "2026-12-04T21:06:36.176357+00:00",
+      "collected_at": "2026-12-04T22:07:33.222789+00:00",
+      "publish_ready": true,
+      "status": "ready",
+      "is_new": false
+    },
+    {
+      "id": "a93aeaf513975d09250b77751f9f5bf676d683d3283d38e9e4b87d4d5761095d",
+      "source": "bbcpersian",
+      "post_url": "https://www.instagram.com/p/DgHXRVGlf3j",
+      "caption": "قطر می‌گوید که به تلاش‌های خود را برای کاهش تنش‌ها میان ایران و آمریکا ادامه می‌دهد. این موضوع را شیخ محمد بن عبدالرحمن بن جاسم آل ثانی، نخست‌وزیر و وزیر امور خارجه قطر، پس از دیدار با مارکو روبیو، وزیر امور خارجه آمریکا، بیان کرد. دو مقام ارشد قطر و آمریکا در در واشنگتن با هم دیدار کردند. این دیداردر قالب گفت‌وگوی راهبردی قطر و آمریکا برگزار شده و بر اساس گزارش‌های رسمی دو طرف درباره «راه‌های تقویت همکاری و مشارکت راهبردی میان دو کشور در حوزه‌های سیاسی، اقتصادی، تجاری، سرمایه‌گذاری و فرهنگی» گفت‌وگو کردند. حساب وزارت خارجه قطر در ایکس گفته است که دو کشور بر «اهمیت آزادی کشتیرانی در آب‌های بین‌المللی» تأکید کردند. قطر میانجی ایران و آمریکاست و تاکنون طرح‌های مختلفی را برای پایان دادن به جنگ، به دو طرف ارائه کرده است. این کشور می‌گوید در مذاکرات اخیر میان دو مقام ارشد قطری و آمریکایی، دو طرف بر «تلاش‌های دیپلماتیک جاری و هماهنگی مشترک برای کاهش تنش‌ها و تقویت امنیت و ثبات در منطقه» تأکید کردند. 📷 Getty",
+      "media_url": "https://scontent-dfw5-3.cdninstagram.com/v/t39.30808-6/924141947_1633362648821158_2495290712399766491_n.jpg?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=1&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=0NTTYbOUcFoQ7kNvwHOHxax&amp;_nc_oc=Adq_5wQ_jV22tBdamM1YKxatyOkwAukehB8ULV3W_mLQM05bnfpc4WxzOxvkgm3VIv8&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw5-3.cdninstagram.com&amp;_nc_gid=TTlvhr4-s6_LPTIWKZhx0Q&amp;_nc_ss=7a789&amp;_nc_ct=RQosPBUKFQIAAAA&amp;oh=00_AQQJTE9msYyXY-Ame2G9aI5BeruGqzZfwBOTNrLUWICoeg&amp;oe=6B0B579D",
+      "published_at": "Tue, 24 Nov 2026 06:57:20 GMT",
+      "published_at_utc": "2026-11-24T06:57:20+00:00",
+      "published_at_tehran": "2026-11-24T10:27:20+03:30",
+      "collected_at": "2026-12-04T22:07:28.430429+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
@@ -179,7 +203,7 @@
       "published_at": "Tue, 24 Nov 2026 06:24:22 GMT",
       "published_at_utc": "2026-11-24T06:24:22+00:00",
       "published_at_tehran": "2026-11-24T09:54:22+03:30",
-      "collected_at": "2026-12-04T21:06:36.176458+00:00",
+      "collected_at": "2026-12-04T22:07:33.222892+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
@@ -193,7 +217,7 @@
       "published_at": "Tue, 24 Nov 2026 06:17:12 GMT",
       "published_at_utc": "2026-11-24T06:17:12+00:00",
       "published_at_tehran": "2026-11-24T09:47:12+03:30",
-      "collected_at": "2026-12-04T21:06:36.176578+00:00",
+      "collected_at": "2026-12-04T22:07:33.223003+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
@@ -207,7 +231,7 @@
       "published_at": "Tue, 24 Nov 2026 05:32:49 GMT",
       "published_at_utc": "2026-11-24T05:32:49+00:00",
       "published_at_tehran": "2026-11-24T09:02:49+03:30",
-      "collected_at": "2026-12-04T21:06:36.176706+00:00",
+      "collected_at": "2026-12-04T22:07:33.223107+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
@@ -221,7 +245,7 @@
       "published_at": "Tue, 24 Nov 2026 00:55:15 GMT",
       "published_at_utc": "2026-11-24T00:55:15+00:00",
       "published_at_tehran": "2026-11-24T04:25:15+03:30",
-      "collected_at": "2026-12-04T21:06:23.645686+00:00",
+      "collected_at": "2026-12-04T22:07:28.430569+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
@@ -235,7 +259,7 @@
       "published_at": "Mon, 23 Nov 2026 21:35:20 GMT",
       "published_at_utc": "2026-11-23T21:35:20+00:00",
       "published_at_tehran": "2026-11-24T01:05:20+03:30",
-      "collected_at": "2026-12-04T21:06:23.645845+00:00",
+      "collected_at": "2026-12-04T22:07:28.430836+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
@@ -249,7 +273,7 @@
       "published_at": "Mon, 23 Nov 2026 20:54:35 GMT",
       "published_at_utc": "2026-11-23T20:54:35+00:00",
       "published_at_tehran": "2026-11-24T00:24:35+03:30",
-      "collected_at": "2026-12-04T21:06:23.645942+00:00",
+      "collected_at": "2026-12-04T22:07:28.430962+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
@@ -263,7 +287,7 @@
       "published_at": "Mon, 23 Nov 2026 20:30:31 GMT",
       "published_at_utc": "2026-11-23T20:30:31+00:00",
       "published_at_tehran": "2026-11-24T00:00:31+03:30",
-      "collected_at": "2026-12-04T21:06:23.646184+00:00",
+      "collected_at": "2026-12-04T22:07:28.431044+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
@@ -277,7 +301,7 @@
       "published_at": "Mon, 23 Nov 2026 20:22:57 GMT",
       "published_at_utc": "2026-11-23T20:22:57+00:00",
       "published_at_tehran": "2026-11-23T23:52:57+03:30",
-      "collected_at": "2026-12-04T21:06:23.646260+00:00",
+      "collected_at": "2026-12-04T22:07:28.431159+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
@@ -291,7 +315,7 @@
       "published_at": "Mon, 23 Nov 2026 18:53:09 GMT",
       "published_at_utc": "2026-11-23T18:53:09+00:00",
       "published_at_tehran": "2026-11-23T22:23:09+03:30",
-      "collected_at": "2026-12-04T21:06:23.646421+00:00",
+      "collected_at": "2026-12-04T22:07:28.431360+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
@@ -305,7 +329,7 @@
       "published_at": "Mon, 23 Nov 2026 17:54:13 GMT",
       "published_at_utc": "2026-11-23T17:54:13+00:00",
       "published_at_tehran": "2026-11-23T21:24:13+03:30",
-      "collected_at": "2026-12-04T21:06:23.646501+00:00",
+      "collected_at": "2026-12-04T22:07:28.431472+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
@@ -319,35 +343,147 @@
       "published_at": "Mon, 23 Nov 2026 17:34:39 GMT",
       "published_at_utc": "2026-11-23T17:34:39+00:00",
       "published_at_tehran": "2026-11-23T21:04:39+03:30",
-      "collected_at": "2026-12-04T21:06:23.646589+00:00",
+      "collected_at": "2026-12-04T22:07:28.431593+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
     },
     {
-      "id": "abd7e931040594dbcd88279cda3abade27745b2a875b537c5de70b2a2fb04c39",
-      "source": "bbcpersian",
-      "post_url": "https://www.instagram.com/p/DgF6-kDBmfU",
-      "caption": "گروهی از بازنشستگان مخابرات امروز دوشنبه ۲ آذر در چند شهر ایران از جمله تهران،‌ اصفهان و کرمانشاه دست به تجمع اعتراضی زدند. آنها به وضعیت معیشتی و صنفی خود اعتراض دارند و خواستار رسیدگی به مطالبات و اجرای کامل حقوق خود شده‌اند. بازنشستگان مخابرات می‌گویند از سال ۱۴۰۰ بخش مهمی از تعهدات مربوط به حقوق و مزایای آنها اجرا نشده است. این بازنشستگان طی ماه‌های گذشته تجمع‌های مشابهی برگزار کرده بودند.",
-      "media_url": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/927591455_18663298876007680_8593468243779532000_n.jpg?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=1&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&amp;_nc_ohc=QD8tRBkyemMQ7kNvwEXPBdG&amp;_nc_oc=Adpw9tgEb0CJAI-2w_x1zlVtfFpS4WCm8muom5J8EVNj2zS-npN7BKWjaAnP5cQjRFo&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw6-2.cdninstagram.com&amp;_nc_gid=EXMLUU9LjPpAYlzY5YPGlQ&amp;_nc_ss=7aa8c&amp;_nc_ct=RQosPBUKFQQAAAA&amp;oh=00_AQRuASSUx7hYSsvvnqf48484jLqPBaLhMZsYwGTs7-oyMQ&amp;oe=6B0A50C2",
-      "published_at": "Mon, 23 Nov 2026 17:30:52 GMT",
-      "published_at_utc": "2026-11-23T17:30:52+00:00",
-      "published_at_tehran": "2026-11-23T21:00:52+03:30",
-      "collected_at": "2026-12-04T21:06:23.646662+00:00",
+      "id": "ce50f1aa184fc8f1f217cd734390054a58ab4f3f754a6ba5e0a573d34c354b1c",
+      "source": "isna.news",
+      "post_url": "https://www.instagram.com/p/DgFcQX9CIoR",
+      "caption": "دادخواست علیه کشورهای عربی برای دریافت غرامت رئیس مرکز وکلای قوه‌قضائیه: علیه اردن و دیگر کشورهای عربی برای دریافت غرامت طرح دادخواست کرده‌ایم؛ این کشورها باید به‌خاطر قراردادن خاک‌شان در اختیار آمریکا برای حمله به ایران پاسخگو باشند. همین الان چند کشتی مربوط به آمریکا توقیف شده و بخشی از غرامت‌هایی که علیه آمریکا صادرشده با آن‌ها پرداخت خواهد شد. #ایسنا #isna",
+      "media_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.82787-15/925804739_18679806325032684_4771813456462343940_n.heic?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=108&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=dcYMGr2u5EoQ7kNvwFT2zTg&amp;_nc_oc=Adp0u4Nz9sJuguRLaLOTJmT5do9EHz7q9SJFQTost8peBMLDF2rRAnjnk-41eM7pio8&amp;_nc_zt=23&amp;_nc_ht=scontent-phl2-1.cdninstagram.com&amp;_nc_gid=sb3c18Ew2Vk60yGny5aXZg&amp;_nc_ss=7a689&amp;_nc_ct=RQosPBUKFQIAAAA&amp;oh=00_AQSXkrKwBGVOxQgrjmXT960bTwBZm7dE0TMjYcPNifiFtw&amp;oe=6B0A0E32",
+      "published_at": "Mon, 23 Nov 2026 13:02:25 GMT",
+      "published_at_utc": "2026-11-23T13:02:25+00:00",
+      "published_at_tehran": "2026-11-23T16:32:25+03:30",
+      "collected_at": "2026-12-04T22:07:33.902173+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
     },
     {
-      "id": "33b70b2a647582319bd9a5732fd463bc08d27996111646a5b139ee669e02ac0c",
-      "source": "bbcpersian",
-      "post_url": "https://www.instagram.com/p/DgF03C9Aliy",
-      "caption": "«ضربدر هوشواره»، پادکست جدید بی‌بی‌سی فارسی، تقاطع فناوری است با دنیای سیاست‌ و تحلیل خبری. با سرعتی که هوشواره یا هوش مصنوعی بر همه جوانب زندگی اثر می‌گذارد، این پادکست تلاشی است برای صحبت درباره تغییری قریب‌الوقوع در زندگی همه ما. با حضور فرناز قاضی‌زاده، سردبیر برنامه‌های تحلیلی در بی‌بی‌سی فارسی، و هادی نیلی، تهیه‌کننده ارشد و مجری برنامه کلیک فارسی درباره فناوری. کارشناس مهمان این قسمت: دکتر نیلوفر میرعشق‌الله، استادیار دانشگاه کارنگی ملون.",
-      "media_url": "https://scontent-dfw6-2.cdninstagram.com/v/t51.71878-15/926452272_1813173839902616_8253921555668952651_n.jpg?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=1&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&amp;_nc_ohc=Lbo5TQSx428Q7kNvwHHP6eq&amp;_nc_oc=AdoHwsl_PjfQr32RbmWBbUF0PKiTf2M21ommjpE3CILOSl_JbhrVl_pQYlmOVCq9c34&amp;_nc_zt=23&amp;_nc_ht=scontent-dfw6-2.cdninstagram.com&amp;_nc_gid=EXMLUU9LjPpAYlzY5YPGlQ&amp;_nc_ss=7aa8c&amp;_nc_ct=RQosPBUKFQQAAAA&amp;oh=00_AQSBjCGjRxQBLamkDBeAryPkrI38ZvD3JWbkQvwpEHPgYA&amp;oe=6B0A4D94",
-      "published_at": "Mon, 23 Nov 2026 16:37:24 GMT",
-      "published_at_utc": "2026-11-23T16:37:24+00:00",
-      "published_at_tehran": "2026-11-23T20:07:24+03:30",
-      "collected_at": "2026-12-04T21:06:23.646731+00:00",
+      "id": "a3a889ad66e4e387c357fcd85805816fae3c706ed9609a3ee9ddd20824ca5771",
+      "source": "isna.news",
+      "post_url": "https://www.instagram.com/p/DgFYv3dICga",
+      "caption": "غلامرضا نیکخواه درگذشت غلامرضا نیکخواه، بازیگر باسابقه و صاحب‌نام سینما و تلویزیون، امروز دوشنبه 2 آذرماه، بر اثر سکته قلبی دار فانی را وداع گفت. این خبر در حالی مورد تأیید قرار گرفته که در برخی رسانه‌ها مطرح شده که او داغدار درگذشت برادرش بوده و به شیراز سفر کرده است و حالا دلیل این درگذشت ناگهانی، سکته قلبی اعلام شده است. نیکخواه که متولد اول فروردین ۱۳۲۷ بود، کارنامه هنری درخشانی از خود به جای گذاشته است. وی با حضور در آثار کمدی و درام، از جمله همکاری با هنرمندانی چون رضا عطاران و مهران مدیری، جایگاه ویژه‌ای در میان مخاطبان پیدا کرد. حضور وی در سریال‌های موفقی همچون «نوروز ۷۲»، «پرواز ۵۷»، «بزنگاه» و «مرد هزارچهره» و همچنین حضور پررنگ در رئالیتی‌شو محبوب «جوکر»، از جمله نقاط عطف فعالیت‌های هنری او بود. از آثار سینمایی برجسته نیکخواه می‌توان به «ناپلئون در باغ زردآلو»، «خانوم والده»، «آقای زالو»، «قسطنطنیه»، «آنتیک»، «جزایر قناری»، «هتل»، «قیف»، «بخارست»، «فسیل»، «رحمان ۱۴۰۰»، «آینه بغل»، «طهران تهران» و «خواب‌فروش» اشاره کرد. وی در روزهای پایانی حیات خود نیز با سریال‌های «مرد سه هزار چهره» و «میمون مست» در حال همکاری بود. #ایسنا #isna",
+      "media_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.82787-15/922163785_18679798789032684_7750728625745005467_n.heic?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=1&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=CpxSP8dU6yAQ7kNvwH6Nj-H&amp;_nc_oc=AdpGtLYiidVNnRGx2Xrsi8GkuMV0jLHLwVjXSIZEikNPQ9cmgx0R4Ate2gRW0Oksze8&amp;_nc_zt=23&amp;_nc_ht=scontent-phl2-1.cdninstagram.com&amp;_nc_gid=sb3c18Ew2Vk60yGny5aXZg&amp;_nc_ss=7a689&amp;_nc_ct=RQosPBUKFQIAAAA&amp;oh=00_AQT7L7Zq1zPvFzHbrw5YBIssZ1ynF-6i_QVG0bST0xhYZw&amp;oe=6B0A1433",
+      "published_at": "Mon, 23 Nov 2026 12:31:46 GMT",
+      "published_at_utc": "2026-11-23T12:31:46+00:00",
+      "published_at_tehran": "2026-11-23T16:01:46+03:30",
+      "collected_at": "2026-12-04T22:07:33.902328+00:00",
+      "publish_ready": true,
+      "status": "ready",
+      "is_new": false
+    },
+    {
+      "id": "b48531b9ef001a93910d66a71fef8dba1c9784e0b48fbb1dac6f3db895eac8b6",
+      "source": "isna.news",
+      "post_url": "https://www.instagram.com/p/DgFRxldIky4",
+      "caption": "رضا امیرخانی؛ از «ارمیا» تا آخرین پرواز رضا امیرخانی نویسنده نام آشنای ایرانی، بامداد دوشنبه (۲ آذر) و ۳۵۸ روز بعد از سقوط با پاراگلایدر در گذشت. علاقه او به پرواز مسیر زندگی و فعالیت‌های این نویسنده را از ۹ آذر سال گذشته دستخوش تغییر کرد. #ایسنا #isna",
+      "media_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.82787-15/929642946_2595864537582736_1669063275308943761_n.jpg?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=108&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&amp;_nc_ohc=LL6IbfkSfiQQ7kNvwH1BJTi&amp;_nc_oc=AdritubB5Wr0JuDVyU2aUjShLnXVwmbH_SX66JBgZjBHXZMl_v3RnQXmrkTmve0zE74&amp;_nc_zt=23&amp;_nc_ht=scontent-phl2-1.cdninstagram.com&amp;_nc_gid=sb3c18Ew2Vk60yGny5aXZg&amp;_nc_ss=7a689&amp;_nc_ct=RQosPBUKFQwAAAA&amp;oh=00_AQRKS8cUVcVluFOE9TF6w7CoJqSNeKdDPHRUVPAZcVB7XA&amp;oe=6B0A268A",
+      "published_at": "Mon, 23 Nov 2026 11:30:50 GMT",
+      "published_at_utc": "2026-11-23T11:30:50+00:00",
+      "published_at_tehran": "2026-11-23T15:00:50+03:30",
+      "collected_at": "2026-12-04T22:07:33.902427+00:00",
+      "publish_ready": true,
+      "status": "ready",
+      "is_new": false
+    },
+    {
+      "id": "e347acf684ffb70817972dc79df8341ac70feb1714188d5a3ed08489f971cb4c",
+      "source": "isna.news",
+      "post_url": "https://www.instagram.com/p/DgFNJQdovzv",
+      "caption": "میراث لردگان زیر تیغِ جاده‌سازی؛‌ کاوش‌های نجات‌بخشی چاره راه است؟ محوطه باستانی کل‌دالو در لردگان با قدمتی بیش از ۶۵۰۰ سال، این روزها در مجاورت پروژه چهارخطه لردگان به ایذه با خطر آسیب مواجه است؛ موضوعی که با آغاز کاوش‌های نجات‌بخشی، بار دیگر ضرورت صیانت از میراث تاریخی را در کنار اجرای طرح‌های عمرانی مطرح کرده است. #ایسنا #isna",
+      "media_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.82787-15/920665353_1662066835710906_7016489305713850930_n.jpg?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&amp;_nc_ohc=tHJAd26nkP0Q7kNvwEEItzd&amp;_nc_oc=AdoM9XR_bXH1H-uyWQDROk7C7Vd6ijgrxkMhroxeuaxJaDKyIik_iUKW-xdNwNZSFcw&amp;_nc_zt=23&amp;_nc_ht=scontent-phl2-1.cdninstagram.com&amp;_nc_gid=sb3c18Ew2Vk60yGny5aXZg&amp;_nc_ss=7a689&amp;_nc_ct=RQosPBUKFQwAAAA&amp;oh=00_AQTiIa167u_umJHPGY603XldBxCrahpenkMKQwNRaZYW0g&amp;oe=6B0A0940",
+      "published_at": "Mon, 23 Nov 2026 10:50:22 GMT",
+      "published_at_utc": "2026-11-23T10:50:22+00:00",
+      "published_at_tehran": "2026-11-23T14:20:22+03:30",
+      "collected_at": "2026-12-04T22:07:33.902522+00:00",
+      "publish_ready": true,
+      "status": "ready",
+      "is_new": false
+    },
+    {
+      "id": "9fa4d347e6b0ce7ed98577442f74c369ccc598126f3460e45143e25884a4d638",
+      "source": "isna.news",
+      "post_url": "https://www.instagram.com/p/DgFGeJmIuVl",
+      "caption": "تهران و سازه‌های بلاتکلیف؛ سرنوشت ساختمان‌های نیمه‌کاره چه می‌شود؟ آبادیان، معاون شهرسازی شهرداری تهران در گفت‌وگو با ایسنا: ساختمان‌های رهاشده را شناسایی و موضوع به مناطق ۲۲گانه ابلاغ شده است. در حال تدوین لایحه‌ای برای تعیین ضوابط و احتمالاً جرایم ساختمان‌های رهاشده و ارائه آن به شورای شهر تهران است. چمران، رئیس شورای شهر تهران نیز در گفت‌وگو با ایسنا: قانون پیش‌بینی کرده که اگر ساختمانی در وضعیت خرابی قرار دارد، شهرداری باید برای اصلاح و تعمیر آن اقدام کند و هزینه‌ها را از مالک دریافت کند؛ بنابراین نباید اجازه داد این ساختمان‌ها به حال خود رها شوند. #ایسنا #isna",
+      "media_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.82787-15/921125492_18679769473032684_1411385838238138508_n.heic?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=CQegGQT9yBgQ7kNvwGEXF_o&amp;_nc_oc=AdokJMddcds9T4S01AblSwSRRrOT8wbpIhzZoJM4b1WOUHUyHcmPIOOggkDHXnb5q8o&amp;_nc_zt=23&amp;_nc_ht=scontent-phl2-1.cdninstagram.com&amp;_nc_gid=sb3c18Ew2Vk60yGny5aXZg&amp;_nc_ss=7a689&amp;_nc_ct=RQosPBUKFQIAAAA&amp;oh=00_AQR5O6ne130zjsG_ID6VuOJmj7cVlL6qiSUfgnNf26ZAOQ&amp;oe=6B0A185D",
+      "published_at": "Mon, 23 Nov 2026 09:52:03 GMT",
+      "published_at_utc": "2026-11-23T09:52:03+00:00",
+      "published_at_tehran": "2026-11-23T13:22:03+03:30",
+      "collected_at": "2026-12-04T22:07:33.902660+00:00",
+      "publish_ready": true,
+      "status": "ready",
+      "is_new": false
+    },
+    {
+      "id": "e4e48ca288a2805faaa7ad75a39c6a7172c3295b1690c68dc2fc40c2ce195c62",
+      "source": "isna.news",
+      "post_url": "https://www.instagram.com/p/DgFEmy3obtN",
+      "caption": "محسن نامجو: نه اجازه‌ کنسرت دارم و نه دنبال آن هستم محسن نامجو با انتشار ویدئویی در صفحه شخصی خود، درباره انتشار خبرهایی مبنی بر برگزاری کنسرت یا اجرای غیررسمی‌اش در ایران توضیح داد و تأکید کرد که سفرش به ایران با هدف دیدار خانواده و دوستان قدیمی بوده و برنامه‌ای برای هیچ‌گونه فعالیت موسیقی یا برگزاری کنسرت ندارد. #ایسنا #isna",
+      "media_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.71878-15/924043533_1140679395408959_2642441356695870674_n.jpg?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=109&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&amp;_nc_ohc=r28vZGCLnWAQ7kNvwHOG33G&amp;_nc_oc=AdoKMEjSlSS0kFhjtSP70K4Wpa9jJdaEiezHyLStidm7pG4L8jj3Z5DxavLepUMZcxM&amp;_nc_zt=23&amp;_nc_ht=scontent-phl2-1.cdninstagram.com&amp;_nc_gid=sb3c18Ew2Vk60yGny5aXZg&amp;_nc_ss=7a689&amp;_nc_ct=RQosPBUKFQ4AAAA&amp;oh=00_AQQnSvK52yN5bKKsFWt5XgTtwzeDkpCoLzQ9_N4CHGTFrw&amp;oe=6B0A3DB0",
+      "published_at": "Mon, 23 Nov 2026 09:35:45 GMT",
+      "published_at_utc": "2026-11-23T09:35:45+00:00",
+      "published_at_tehran": "2026-11-23T13:05:45+03:30",
+      "collected_at": "2026-12-04T22:07:33.902798+00:00",
+      "publish_ready": true,
+      "status": "ready",
+      "is_new": false
+    },
+    {
+      "id": "9dd0ca6c49bc7e3db114fbef300d0aafc4a22d180e76045bb9ba234f4bef0f46",
+      "source": "isna.news",
+      "post_url": "https://www.instagram.com/p/DgFDczwo1w9",
+      "caption": "اسماعیل بقایی،سخنگوی وزارت امور خارجه: سیدمجید موسوی حتماً پاسخ ایران به حملات آمریکا را در بسته‌بندی شیک و مرتب عرضه خواهد کرد #ایسنا #isna",
+      "media_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.71878-15/920197687_1076590378734979_3826016313650833986_n.jpg?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=100&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&amp;_nc_ohc=CYqxX1PzM6YQ7kNvwGPxXnO&amp;_nc_oc=AdoAtiMwVj5zMm1V9xuSJ4H5elQidNw_A37IuLlHlPOg2HNiOMfl065TJuYj26Az-cU&amp;_nc_zt=23&amp;_nc_ht=scontent-phl2-1.cdninstagram.com&amp;_nc_gid=sb3c18Ew2Vk60yGny5aXZg&amp;_nc_ss=7a689&amp;_nc_ct=RQosPBUKFQ4AAAA&amp;oh=00_AQSD2ayTs_f2Trut_UWoloqCNrXm7ND3ra61NXX-R4Evaw&amp;oe=6B0A09A4",
+      "published_at": "Mon, 23 Nov 2026 09:25:39 GMT",
+      "published_at_utc": "2026-11-23T09:25:39+00:00",
+      "published_at_tehran": "2026-11-23T12:55:39+03:30",
+      "collected_at": "2026-12-04T22:07:33.902887+00:00",
+      "publish_ready": true,
+      "status": "ready",
+      "is_new": false
+    },
+    {
+      "id": "b6fe6c61a04ec2ec45194c5287db22dd344a8159197e7ce7ec43547ef829436c",
+      "source": "isna.news",
+      "post_url": "https://www.instagram.com/p/DgFA-RFo-hk",
+      "caption": "ویدئویی از پرواز امیرخانی در آخرین روز رضا امیرخانی نهم آذرماه سال ۱۴۰۴ در منطقه مشاء دماوند بر اثر سقوط پاراگلایدر دچار سانحه شد. او پس از این حادثه به بیمارستانی در دماوند منتقل شد و سپس برای ادامه روند درمان به بیمارستان کسری انتقال یافت. این نویسنده چندین نوبت تحت عمل جراحی قرار گرفت و پس از مدتی از بیمارستان به منزل منتقل شد، اما وضعیت جسمانی او در ماه های پس از حادثه همچنان نامساعد بود. رضا امیرخانی متولد ۲۷ اردیبهشت ۱۳۵۲ در تهران بود. او فعالیت ادبی خود را با داستان نویسی آغاز کرد و در سالهای فعالیتش آثار متعددی در حوزه داستان سفرنامه داستانک و جستارهای اجتماعی و فرهنگی نوشت امیرخانی مدتی نیز ریاست هیئت مدیره انجمن قلم ایران را بر عهده داشت. از جمله آثار شناخته شده این نویسنده میتوان به رمانهای «ارمیا»، «من او»، «بیوتن»، «قیدار»، «ره ش» و «نیم دانگ پیونگ یانگ اشاره کرد. همچنین کتابهای «داستان سیستان؛ ده روز با رهبر» جانستان کابلستان»، «نفحات نفت»، «نشت نشا» و «ناصر ارمنی» از دیگر آثار او هستند. آثار رضا امیرخانی علاوه بر انتشار در ایران به زبانهای مختلفی از جمله ،روسی اندونزیایی، عربی اردو و ترکی استانبولی ترجمه شده اند. #ایسنا #isna",
+      "media_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.82787-15/927341362_2009145330471771_154950271433863822_n.jpg?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=107&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&amp;_nc_ohc=xT-BfLgjVX4Q7kNvwGA-TNQ&amp;_nc_oc=Ado_JnCZB1dbVTPm4OvFilry53aeTnO4v3eVMZqjmtM7zxQqUWXQkipmc7oBLjXlY08&amp;_nc_zt=23&amp;_nc_ht=scontent-phl2-1.cdninstagram.com&amp;_nc_gid=sb3c18Ew2Vk60yGny5aXZg&amp;_nc_ss=7a689&amp;_nc_ct=RQosPBUKFQwAAAA&amp;oh=00_AQRVEDL5D_Segh-ob96UN_Y-5UhF3NflByDSWctPBV8ohQ&amp;oe=6B0A190C",
+      "published_at": "Mon, 23 Nov 2026 09:04:01 GMT",
+      "published_at_utc": "2026-11-23T09:04:01+00:00",
+      "published_at_tehran": "2026-11-23T12:34:01+03:30",
+      "collected_at": "2026-12-04T22:07:33.903022+00:00",
+      "publish_ready": true,
+      "status": "ready",
+      "is_new": false
+    },
+    {
+      "id": "45f763b943c1df07f2364a01aa2ee62d2a12949439dfe77da0ec37d31efdbec7",
+      "source": "isna.news",
+      "post_url": "https://www.instagram.com/p/DgE_T2TI9hN",
+      "caption": "موفقیت خودروی پرنده چینی در آزمایش پرواز افقی شرکت سازنده چینی با انتشار تصاویری از موفقیت‌آمیز بودن تست‌های پروازی نمونه اولیه خودروی پرنده «A868» خبر داد. نمونه اولیه خودروی پرنده «A868» توانست در آزمایشی موفق، از حالت پرواز عمودی به پرواز افقی منتقل شود. #ایسنا #isna",
+      "media_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.71878-15/922300687_1143154721458975_5891270512716816408_n.jpg?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=111&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&amp;_nc_ohc=SeiyL4KI0FEQ7kNvwFOTXsH&amp;_nc_oc=Adr2rKWtb-C3nGvVNUJpgNCS98Bbiwpvu-P89yj-xPQnZjjEKg5Pxk23XZ_zcmFB1nM&amp;_nc_zt=23&amp;_nc_ht=scontent-phl2-1.cdninstagram.com&amp;_nc_gid=sb3c18Ew2Vk60yGny5aXZg&amp;_nc_ss=7a689&amp;_nc_ct=RQosPBUKFQ4AAAA&amp;oh=00_AQSDPzP1j6F5bCUELECcATIr3T0cj4lzXToVe9hmcPp9gQ&amp;oe=6B0A2E10",
+      "published_at": "Mon, 23 Nov 2026 08:49:29 GMT",
+      "published_at_utc": "2026-11-23T08:49:29+00:00",
+      "published_at_tehran": "2026-11-23T12:19:29+03:30",
+      "collected_at": "2026-12-04T22:07:33.903113+00:00",
+      "publish_ready": true,
+      "status": "ready",
+      "is_new": false
+    },
+    {
+      "id": "207dacbaf20b96acfacce3b344d0d1a93d125805b60fb92f48d8b5ed84eec835",
+      "source": "isna.news",
+      "post_url": "https://www.instagram.com/p/DgE7p1SIH9x",
+      "caption": "عارف: سهم‌خواهان، برای دولت حاشیه‌ می‌سازند ادعای تذکر پزشکیان به من کذب است معاون اول رئیس‌جمهور: آنان که به منافع موردنظر خود نرسیده‌اند و همچنان به دنبال سهم‌خواهی هستند، برای دولت هزینه ایجاد می‌کنند. رئیس‌جمهور اساساً در جلسه مورد ادعای برخی رسانه‌ها حضور نداشت که بخواهد به من تذکر بدهد. حاشیه‌سازی‌ها نباید موجب انحراف دولت از برنامه‌ها و مأموریت‌های اصلی خود شود. مذاکرات هیئت دولت سری است؛ مصوبات به اطلاع مردم می‌رسد. اختلاف‌نظر کارشناسی طبیعی است؛ ملاک، تصمیم نهایی دولت است. #ایسنا #isna",
+      "media_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.82787-15/920350417_18679754203032684_7727119655517137040_n.heic?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=107&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=2J6o9GPbMWUQ7kNvwH_YfdW&amp;_nc_oc=AdriowRS-MHjoLi5qYXtRkMH8OdiH_AQNYDVBL1ja9Xnv2wgiR1MJEh2RBtR9XbevYA&amp;_nc_zt=23&amp;_nc_ht=scontent-phl2-1.cdninstagram.com&amp;_nc_gid=sb3c18Ew2Vk60yGny5aXZg&amp;_nc_ss=7a689&amp;_nc_ct=RQosPBUKFQIAAAA&amp;oh=00_AQSnKhE1Jpjq8V7QG4GdVGEWXTA2rUQTCB-id9ZF0ZAirg&amp;oe=6B0A392F",
+      "published_at": "Mon, 23 Nov 2026 08:17:32 GMT",
+      "published_at_utc": "2026-11-23T08:17:32+00:00",
+      "published_at_tehran": "2026-11-23T11:47:32+03:30",
+      "collected_at": "2026-12-04T22:07:33.903248+00:00",
       "publish_ready": true,
       "status": "ready",
       "is_new": false
