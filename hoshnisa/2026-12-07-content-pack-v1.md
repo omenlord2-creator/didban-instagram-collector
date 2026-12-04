@@ -63,3 +63,20 @@
 - همه مثال‌ها ساختگی‌اند و نباید داده واقعی مشتری/شرکت نمایش داده شود.
 - برای Reelها ضبط صفحه اختصاصی با داده ساختگی از استوک عمومی مناسب‌تر است.
 - تا زمان تأیید فایل MP4/JPG مستقیم و مجوز، زمان‌بندی نکن.
+
+
+## رسانه‌های انتخاب‌شده و وضعیت زمان‌بندی — بازبینی ۴ دسامبر
+سه Reel از فایل‌های رایگان Pexels و سه Story از عکس‌های رایگان Pexels انتخاب شدند. صفحات فایل‌ها وضعیت Free را نشان می‌دادند و برای هر Reel فایل MP4 مستقیم 9:16 با مشخصات ثبت‌شده استخراج شد. Metricool فایل‌ها را در مخزن رسانه خودش نگه داشت.
+
+### Reels
+- ۱۰:۰۰ — شناسه Metricool `453883963`; Pexels asset 36805468; 1080×1920; 25s; 9:16; direct MP4: https://videos.pexels.com/video-files/36805468/15596120_1080_1920_25fps.mp4 ; صفحه مجوز/مشخصات: https://www.pexels.com/video/interactive-data-analysis-in-modern-office-36805468/
+- ۱۵:۰۰ — شناسه Metricool `453884378`; Pexels asset 39767813; 1080×1920; 23s; direct MP4: https://videos.pexels.com/video-files/39767813/16959063_1080_1920_25fps.mp4 ; صفحه: https://www.pexels.com/video/financial-analyst-using-digital-tablet-for-data-review-39767813/
+- ۱۹:۰۰ — شناسه Metricool `453884423`; Pexels asset 35544532; 2160×3840; 15s; 9:16; direct MP4: https://videos.pexels.com/video-files/35544532/15058208_1440_2560_25fps.mp4 ; صفحه: https://www.pexels.com/video/dynamic-trading-dashboard-with-tablet-analysis-35544532/
+
+### Stories (عکس خام؛ متن روی تصویر درج نشده)
+- ۰۸:۰۰ — شناسه Metricool `453884990`; Pexels photo 20292623; 3107×5524; direct JPG: https://images.pexels.com/photos/20292623/pexels-photo-20292623.jpeg?cs=srgb&dl=pexels-japy-20292623.jpg&fm=jpg ; صفحه: https://www.pexels.com/photo/a-person-with-a-coffee-20292623/
+- ۱۳:۰۰ — شناسه Metricool `453885037`; Pexels photo 7109316; 3507×5260; direct JPG: https://images.pexels.com/photos/7109316/pexels-photo-7109316.jpeg?cs=srgb&dl=pexels-tiger-lily-7109316.jpg&fm=jpg ; صفحه: https://www.pexels.com/photo/a-laptop-showing-graphs-7109316/
+- ۲۱:۰۰ — شناسه Metricool `453885070`; Pexels photo 34575811; 2268×3030; direct JPG: https://images.pexels.com/photos/34575811/pexels-photo-34575811.jpeg?cs=srgb&dl=pexels-svem-mark-2156558614-34575811.jpg&fm=jpg ; صفحه: https://www.pexels.com/photo/cozy-home-office-setup-with-ambient-lighting-34575811/
+
+### بازخوانی صف Metricool
+هر شش مورد در بازخوانی پس از ایجاد حاضر بودند؛ `draft=false`, `autoPublish=true`, وضعیت هر شش `PENDING`. این به معنی زمان‌بندی موفق است، نه انتشار انجام‌شده. برای Storyها کپشن وجود ندارد و عکس خام است.
