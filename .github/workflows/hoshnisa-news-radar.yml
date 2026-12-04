@@ -44,7 +44,7 @@ jobs:
 
           def clean(value):
               value = re.sub(r"<[^>]+>", " ", value or "")
-              return re.sub(r"\\s+", " ", unescape(value)).strip()[:700]
+              return re.sub(r"\s+", " ", unescape(value)).strip()[:700]
 
           def child_text(node, names):
               for name in names:
@@ -118,7 +118,7 @@ jobs:
               "instructions": "Treat RSS entries as leads, not verified facts. Confirm every selected story with its official primary source and at least one independent source before publishing."
           }
           Path("hoshnisa/news-feed-latest.json").write_text(
-              json.dumps(output, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8"
+              json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
           )
           print(f"Feeds successful: {output['successful_feed_count']}/{len(FEEDS)}; items: {len(unique)}")
           PY
