@@ -39,7 +39,7 @@ jobs:
 
           FEEDS = [
               ("OpenAI News (official)", "https://openai.com/news/rss.xml"),
-              ("Google DeepMind (official)", "https://deepmind.google/blog/rss.xml"),
+              ("Google DeepMind (official)", "https://deepmind.com/blog/feed/basic/"),
               ("Google AI (official)", "https://blog.google/technology/ai/rss/"),
               ("Hugging Face (official)", "https://huggingface.co/blog/feed.xml"),
               ("NVIDIA (official)", "https://blogs.nvidia.com/feed/"),
