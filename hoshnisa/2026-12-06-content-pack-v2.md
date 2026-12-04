@@ -69,3 +69,29 @@
 - MP4 نهایی تأییدشده: ۰؛ JPG نهایی تأییدشده: ۰.
 - زمان‌بندی جدید Metricool: ۰؛ دلیل: ضبط صفحه آموزشی و فایل نهایی رسانه با مجوز و URL مستقیم در دسترس این اجرا تأیید نشده است.
 - هیچ URL صفحه وب یا کلیپ استوک به‌عنوان Reel نهایی معرفی نشده است.
+
+
+## الحاقیه اجرای واقعی — ۴ دسامبر ۲۰۲۶
+این بخش وضعیت قبلی بسته را به‌روز می‌کند؛ سناریوهای Reel بالا بدون تغییر باقی مانده‌اند.
+
+### سه Story در Metricool
+- 08:00 Asia/Tehran — ID 453947687 — PENDING، draft=false، autoPublish=true.
+  - عکس خام Pexels از Esra Afşar، میز صبحگاهی با قهوه و دفتر؛ 3617×5426، 2:3.
+  - صفحه منبع: https://www.pexels.com/photo/morning-coffee-and-notebook-workspace-scene-33565868/
+  - فایل مستقیم: https://images.pexels.com/photos/33565868/pexels-photo-33565868.jpeg?cs=srgb&dl=pexels-esra-afsar-123882149-33565868.jpg&fm=jpg
+- 13:00 Asia/Tehran — ID 453949112 — PENDING، draft=false، autoPublish=true.
+  - عکس خام Pexels از kaboompics، مطالعه و کتاب‌ها؛ 4480×6720، 2:3.
+  - صفحه منبع: https://www.pexels.com/photo/close-up-of-person-sitting-at-desk-studying-with-textbooks-6958541/
+  - فایل مستقیم: https://images.pexels.com/photos/6958541/pexels-photo-6958541.jpeg?cs=srgb&dl=pexels-karola-g-6958541.jpg&fm=jpg
+- 21:00 Asia/Tehran — ID 453947984 — PENDING، draft=false، autoPublish=true.
+  - عکس خام Pexels از Zeynep K، میز مطالعه شبانه؛ 2252×4000، 563:1000.
+  - صفحه منبع: https://www.pexels.com/photo/cozy-home-workspace-with-laptop-and-candlelight-34420202/
+  - فایل مستقیم: https://images.pexels.com/photos/34420202/pexels-photo-34420202.jpeg?cs=srgb&dl=pexels-zeynep-k-2151495942-34420202.jpg&fm=jpg
+
+مجوز: https://www.pexels.com/license/ — استفاده رایگان از تصاویر در شبکه‌های اجتماعی مجاز است. هر سه تصویر خام‌اند؛ متن فارسی روی تصویر درج نشده است. Story ظهر ابتدا با تصویر افقی ساخته شد و سپس در همین اجرا با تصویر پرتره جایگزین شد؛ شناسه نهایی 453949112 است. صف پس از هر ایجاد/جایگزینی دوباره خوانده شد.
+
+### وضعیت نهایی Reel
+سه Reel این بسته هنوز فقط متن آماده‌اند. MP4 واقعی، دموی صفحه، زیرنویس فارسی و کاور نهایی تأیید نشده‌اند؛ بنابراین زمان‌بندی نشده‌اند. استوک خام به‌تنهایی جایگزین دمو نیست.
+
+### وضعیت خبر
+برای اسلات خبر ۶ دسامبر، خبر آینده از پیش حدس زده نمی‌شود؛ بررسی همان روز با یک منبع رسمی و یک منبع مستقل انجام شود. Story خبری زمان‌بندی نشده است.
