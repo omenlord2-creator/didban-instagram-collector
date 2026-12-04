@@ -1,0 +1,136 @@
+name: Hoshnisa Free News Radar
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hoshnisa-news-radar
+  cancel-in-progress: true
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch and normalize public RSS feeds
+        run: |
+          python - <<'PY'
+          import json, re, urllib.request, xml.etree.ElementTree as ET
+          from datetime import datetime, timezone
+          from email.utils import parsedate_to_datetime
+          from pathlib import Path
+          from html import unescape
+
+          FEEDS = [
+              ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
+              ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
+              ("CISA Advisories", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
+              ("Google News AI", "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en"),
+              ("Google News Cybersecurity", "https://news.google.com/rss/search?q=cybersecurity+OR+data+breach+OR+zero-day&hl=en-US&gl=US&ceid=US:en"),
+          ]
+
+          def clean(value):
+              value = re.sub(r"<[^>]+>", " ", value or "")
+              return re.sub(r"\\s+", " ", unescape(value)).strip()[:700]
+
+          def child_text(node, names):
+              for name in names:
+                  found = node.find(name)
+                  if found is not None and found.text:
+                      return found.text.strip()
+              return ""
+
+          now = datetime.now(timezone.utc)
+          items, feed_status = [], []
+          for name, url in FEEDS:
+              status = {"feed": name, "url": url, "ok": False, "items": 0}
+              try:
+                  req = urllib.request.Request(url, headers={"User-Agent": "HoshnisaNewsRadar/1.0"})
+                  with urllib.request.urlopen(req, timeout=15) as response:
+                      raw = response.read(2_000_000)
+                  root = ET.fromstring(raw)
+                  nodes = root.findall(".//item")
+                  if not nodes:
+                      nodes = root.findall(".//{*}entry")
+                  for node in nodes[:30]:
+                      title = child_text(node, ["title", "{*}title"])
+                      link = child_text(node, ["link", "{*}link"])
+                      if not link:
+                          link_node = node.find("{*}link")
+                          if link_node is not None:
+                              link = link_node.attrib.get("href", "")
+                      published = child_text(node, ["pubDate", "published", "updated", "{*}published", "{*}updated"])
+                      summary = child_text(node, ["description", "summary", "{*}summary", "{*}content"])
+                      if title and link:
+                          items.append({
+                              "source": name, "feed_url": url, "title": clean(title),
+                              "url": link, "published": published,
+                              "summary": clean(summary)
+                          })
+                  status["ok"] = True
+                  status["items"] = sum(1 for x in items if x["source"] == name)
+              except Exception as exc:
+                  status["error"] = str(exc)[:240]
+              feed_status.append(status)
+
+          unique, seen = [], set()
+          for item in items:
+              key = item["url"].split("?")[0].rstrip("/") or item["title"].lower()
+              if key in seen:
+                  continue
+              seen.add(key)
+              try:
+                  dt = parsedate_to_datetime(item["published"])
+                  if dt.tzinfo is None:
+                      dt = dt.replace(tzinfo=timezone.utc)
+                  item["published_utc"] = dt.astimezone(timezone.utc).isoformat()
+                  age_hours = (now - dt.astimezone(timezone.utc)).total_seconds() / 3600
+                  item["age_hours"] = round(age_hours, 1)
+                  item["within_72h"] = -2 <= age_hours <= 72
+              except Exception:
+                  item["published_utc"] = None
+                  item["age_hours"] = None
+                  item["within_72h"] = None
+              unique.append(item)
+
+          unique.sort(key=lambda x: x.get("published_utc") or "", reverse=True)
+          output = {
+              "generated_at_utc": now.isoformat(),
+              "collector": "GitHub Actions / Python standard library",
+              "cost": "No paid API or external service used; GitHub Actions usage subject to repository/account quota.",
+              "feed_count": len(FEEDS),
+              "successful_feed_count": sum(1 for x in feed_status if x["ok"]),
+              "feeds": feed_status,
+              "items": unique[:100],
+              "instructions": "Treat RSS entries as leads, not verified facts. Confirm every selected story with its official primary source and at least one independent source before publishing."
+          }
+          Path("hoshnisa/news-feed-latest.json").write_text(
+              json.dumps(output, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8"
+          )
+          print(f"Feeds successful: {output['successful_feed_count']}/{len(FEEDS)}; items: {len(unique)}")
+          PY
+
+      - name: Commit feed snapshot if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hoshnisa/news-feed-latest.json
+          if git diff --cached --quiet; then
+            echo "No RSS changes to commit."
+          else
+            git commit -m "Update Hoshnisa news feed snapshot"
+            git push
+          fi
