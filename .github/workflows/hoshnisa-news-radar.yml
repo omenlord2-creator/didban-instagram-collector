@@ -169,5 +169,6 @@ jobs:
             echo "No RSS changes to commit."
           else
             git commit -m "Update Hoshnisa news feed snapshot"
+            git pull --rebase origin main
             git push
           fi
