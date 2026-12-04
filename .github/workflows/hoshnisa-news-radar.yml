@@ -1,6 +1,9 @@
 name: Hoshnisa Free News Radar
 
 on:
+  push:
+    paths:
+      - ".github/workflows/hoshnisa-news-radar.yml"
   schedule:
     - cron: "17 */3 * * *"
   workflow_dispatch:
