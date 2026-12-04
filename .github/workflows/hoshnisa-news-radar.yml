@@ -38,11 +38,15 @@ jobs:
           from html import unescape
 
           FEEDS = [
-              ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
-              ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
-              ("CISA Advisories", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
-              ("Google News AI", "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en"),
-              ("Google News Cybersecurity", "https://news.google.com/rss/search?q=cybersecurity+OR+data+breach+OR+zero-day&hl=en-US&gl=US&ceid=US:en"),
+              ("OpenAI News (official)", "https://openai.com/news/rss.xml"),
+              ("Google DeepMind (official)", "https://deepmind.google/blog/rss.xml"),
+              ("Google AI (official)", "https://blog.google/technology/ai/rss/"),
+              ("Hugging Face (official)", "https://huggingface.co/blog/feed.xml"),
+              ("NVIDIA (official)", "https://blogs.nvidia.com/feed/"),
+              ("AWS Machine Learning (official)", "https://aws.amazon.com/blogs/machine-learning/feed/"),
+              ("TechCrunch AI (independent)", "https://techcrunch.com/category/artificial-intelligence/feed/"),
+              ("Ars Technica AI (independent)", "https://arstechnica.com/ai/feed/"),
+              ("Google News AI (discovery)", "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en"),
           ]
 
           def clean(value):
@@ -110,6 +114,34 @@ jobs:
               unique.append(item)
 
           unique.sort(key=lambda x: x.get("published_utc") or "", reverse=True)
+          # Keep a durable, duplicate-resistant archive so useful stories do not vanish
+          # when publishers rotate their RSS windows. This archive is a research log,
+          # not permission to present old items as breaking news.
+          archive_path = Path("hoshnisa/news-feed-archive.json")
+          old_archive = []
+          if archive_path.exists():
+              try:
+                  old_archive = json.loads(archive_path.read_text(encoding="utf-8")).get("items", [])
+              except Exception:
+                  old_archive = []
+          archive_by_url = {}
+          for item in old_archive + unique:
+              key = item["url"].split("?")[0].rstrip("/") or item["title"].lower()
+              archive_by_url[key] = item
+          archive_items = sorted(
+              archive_by_url.values(),
+              key=lambda x: x.get("published_utc") or "",
+              reverse=True
+          )[:2000]
+          archive = {
+              "updated_at_utc": now.isoformat(),
+              "retention": "Persistent rolling archive; 2000 unique stories maximum; no 72-hour deletion rule.",
+              "items": archive_items
+          }
+          archive_path.write_text(
+              json.dumps(archive, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+          )
+
           output = {
               "generated_at_utc": now.isoformat(),
               "collector": "GitHub Actions / Python standard library",
@@ -117,8 +149,10 @@ jobs:
               "feed_count": len(FEEDS),
               "successful_feed_count": sum(1 for x in feed_status if x["ok"]),
               "feeds": feed_status,
+              "fresh_items_72h": [x for x in unique if x.get("within_72h") is True][:100],
               "items": unique[:100],
-              "instructions": "Treat RSS entries as leads, not verified facts. Confirm every selected story with its official primary source and at least one independent source before publishing."
+              "archive_count": len(archive_items),
+              "instructions": "RSS entries are leads, not verified facts. Label current news with its true publication date. Older archived items may only be reused as clearly labeled evergreen explainers, never as new breaking news. Confirm every selected story with its official primary source and at least one independent source before publishing. Never repeat a story already logged as published."
           }
           Path("hoshnisa/news-feed-latest.json").write_text(
               json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
