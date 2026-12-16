@@ -1,7 +1,645 @@
 {
-  "updated_at_utc": "2026-12-15T12:00:33.383813+00:00",
+  "updated_at_utc": "2026-12-16T05:57:15.911081+00:00",
   "retention": "Persistent rolling archive; 2000 unique stories maximum; no 72-hour deletion rule.",
   "items": [
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeThmUkpxZlM0bGNpaXFLdjZqRWFDM3NUQk9wc0F6czJ4WjN6Q29OZmVaMEZsakpiNkxoZkRCS0UwRmNLRVJYZ0JJUk1vdFZ3bjBEYzkzeEJaV3JtYWg1UkZaS0gzSG8wYkh3dXhSdFozMmZWN2xyejk0UHlOYkF6LXVUdzBiYTlwYXFjVEE4cmk5eXlZVmVDZF83UDV1NnFrUGZZTDRtajRwbXo0?oc=5",
+      "published": "Wed, 16 Dec 2026 05:20:00 GMT",
+      "summary": "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now? Nasdaq",
+      "published_utc": "2026-12-16T05:20:00+00:00",
+      "age_hours": 0.6,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "To boost AI capacity, Pentagon requests $50 billion for computing power - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNThyLXN3WndhZDMwX3NVLTBKaUhreGpvNDYwWUpiQ3pLX2o1V2w0R01OclFueVI0akVFNFQzR19wY3Foa294YmRmUnp6MkxiMk5wb0ZGMEZKREcwYVUwekdXYktSMHdBQzlIbk9fNzFwckdSMm5GUERpTDdWWEsxQXZxR0NGc1NuYkRNTzF3SXh4WlF0d1F0WGQ1WnQtM28xVXdnU3U1aU9udHJ0bnBxUm42Ti1IaTA0aElPb1FEYXE?oc=5",
+      "published": "Wed, 16 Dec 2026 05:11:37 GMT",
+      "summary": "To boost AI capacity, Pentagon requests $50 billion for computing power The Washington Post",
+      "published_utc": "2026-12-16T05:11:37+00:00",
+      "age_hours": 0.8,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "The DOJ speaks on artificial intelligence: A new chapter in corporate compliance - Compliance Week",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeElvb05RNXBPY0RMMjA0MXhZNjUtcGt1UGhpLUpfbW5kUzlvY1ZaZ2pSVGRfZnJjaEhCOVhXTjdRY1oxVHhfYmpzYkZISGl0QzJqQUlGZDQxZGU1MHY2TWctN2lPbklQZ2lFWnZEUEtCbTR0ajdSSk56bS1fVUh1Q0JsRjdGVTBLME5BR29USXQ1WXpwS1lnSWFaOTlpM0J0cUtiM1lsN2NTMzJQSU53bVpCYXdrYzZyTnM1QUlMTkxoMmVKQmVDME0xdUg1ck1Z?oc=5",
+      "published": "Wed, 16 Dec 2026 04:41:19 GMT",
+      "summary": "The DOJ speaks on artificial intelligence: A new chapter in corporate compliance Compliance Week",
+      "published_utc": "2026-12-16T04:41:19+00:00",
+      "age_hours": 1.3,
+      "within_72h": true
+    },
+    {
+      "source": "TechCrunch AI (independent)",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "published": "Wed, 16 Dec 2026 03:42:00 +0000",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "published_utc": "2026-12-16T03:42:00+00:00",
+      "age_hours": 2.3,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "A.I. Artificial Intelligence 4K UHD Review: A New Look for a Sci-Fi Classic - - Nuke The Fridge",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOelBBNFo0aVZONjg3OFFZUGxJZE4tMlRiNGp1dzdoRGFoQVlRTk5HdF9ldlVZbWx3bElVTXdRZnpBakItWGFuTi1yNlhHVnNlYXgzZHVwTWtnWDFZTEU5U3ZnQmVURjJoSlR5NFdKQjNjaWV3ejM1cU1UWlZlX2Q2MkhTc3REQm9wME9pakZrQldBb1Jmd3ZMamdXTlg1UTRs?oc=5",
+      "published": "Wed, 16 Dec 2026 03:08:01 GMT",
+      "summary": "A.I. Artificial Intelligence 4K UHD Review: A New Look for a Sci-Fi Classic - Nuke The Fridge",
+      "published_utc": "2026-12-16T03:08:01+00:00",
+      "age_hours": 2.8,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Trump, Xi and Europeans differ over global AI rules - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+      "published": "Wed, 16 Dec 2026 03:05:47 GMT",
+      "summary": "Trump, Xi and Europeans differ over global AI rules Reuters",
+      "published_utc": "2026-12-16T03:05:47+00:00",
+      "age_hours": 2.9,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Trump open to AI guardrails, but only with China as other leaders voice concerns - AFP.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNTlPRzduTDIxN09SbU85TXZBYjlOZ0JWMFNaNUktSTllTEh1b2pvM3Q4QW1wVHJGSWlNX200SHdPVG8yck5JOEp3SmFUQzl4cXBfOHF3MWY5UXgtTUhqQThReTJOVXNVWk0taExNTVpTNk1fd0gzS1JCUFZvRXM1WmJKdGZiMGg2Z2JjaWdkSGQ?oc=5",
+      "published": "Wed, 16 Dec 2026 01:06:34 GMT",
+      "summary": "Trump open to AI guardrails, but only with China as other leaders voice concerns AFP.com",
+      "published_utc": "2026-12-16T01:06:34+00:00",
+      "age_hours": 4.8,
+      "within_72h": true
+    },
+    {
+      "source": "TechCrunch AI (independent)",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "published": "Tue, 15 Dec 2026 23:48:41 +0000",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "published_utc": "2026-12-15T23:48:41+00:00",
+      "age_hours": 6.1,
+      "within_72h": true
+    },
+    {
+      "source": "TechCrunch AI (independent)",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "published": "Tue, 15 Dec 2026 23:35:00 +0000",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "published_utc": "2026-12-15T23:35:00+00:00",
+      "age_hours": 6.4,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "The AI/SI Patchwork: What Employers Need to Know About Emerging State Laws Governing Artificial Intelligence and Super Intelligence in the Workplace - Snell & Wilmer",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNVmNBeWIwRTNNMnhhelk0R2MwTlh6bXBqMlA2dmYtRFFNMG9yck5xTlNRZEM0MHlURGhxUkhxVWpZVUp2c0lvaVIyUDBDazZpamNLTG9Hb1VMVE1nTjlRSXlOUldkU3QzRFk0RUtXWHd2eE9va1ktN1N0bTZZNmZfeHNId1hBUUlLVEFsaVM1MjMycXNNOVBJdFdqZGo0WXVqUmt0VlVpLUpOamJfdjRlbHlzbEdMQ2RrWVUwWnhPaUpsZGVOZkxWdXBlRU5xNGw0U24wLWpUNlJ2T3ExTnQtTlNjbTZ6V190Q1ZvdE9QTHNuT3g3MEx5OXZacjBpejdwT2RmZ3dPeEpSeDRaSnJV?oc=5",
+      "published": "Tue, 15 Dec 2026 23:19:43 GMT",
+      "summary": "The AI/SI Patchwork: What Employers Need to Know About Emerging State Laws Governing Artificial Intelligence and Super Intelligence in the Workplace Snell & Wilmer",
+      "published_utc": "2026-12-15T23:19:43+00:00",
+      "age_hours": 6.6,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3RndzdqNGl0TC05X2ktbWsyZUlqdUhMMW1kd3pPVDREbXg2VnlrY1B5Uzh6NWlwN3NYYjhTcXVWNjFERVk1ZHVHc1dza3VqUEY5MC1kc2R2NG12NXNXZS1URlBoWGN1MXg1d0RHRjl5dndoNldUVnVlLTZFcXJqN2ZBYTNhQkhSTXl3MnBoYkhUM2gxNnN6V19PUzJPYWJEWTJLN3JR?oc=5",
+      "published": "Tue, 15 Dec 2026 23:19:00 GMT",
+      "summary": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact The Guardian",
+      "published_utc": "2026-12-15T23:19:00+00:00",
+      "age_hours": 6.6,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Artificial intelligence shifts college computer science options - VTDigger",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzN0Um1jWTBZU01DMzRndFI4aEJjdUVLc1Q3X29EV1FneFp1dlNJQ1N0ZFNCNzRnREVhUFdGdlBhSlBId05lTTk5cU5BWmpzaUFOdHlWR3JjUHMwZHZjX2U3aW5oS0ZaRFVVMzVNMk5XN3hwMzJTQXlOT0k2UGgweVhBVGdNV0ZTNnlhWGJlTFRqMDZQLWlUR2ZCWlY?oc=5",
+      "published": "Tue, 15 Dec 2026 23:00:27 GMT",
+      "summary": "Artificial intelligence shifts college computer science options VTDigger",
+      "published_utc": "2026-12-15T23:00:27+00:00",
+      "age_hours": 6.9,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "OpenAI proposes federal AI regulatory agency, with international companion - FedScoop",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNmc1MnV4QWNUNTNtTTBZdjN2VHRwaEd5dEZPQktmWUtEQUYwQWhFZ204akJLb2Z6dHBUSHZKUDF3ODd5cmVwS1dSVlBDX0lMOTdROGVydlhOeXdDQ25fNUVWZWJSQVlITmUtNUIzUkRsQUlqZU0xNS1HRkRTdlptZjBaY3pvdjlmZ0s3ODZQQXlIU0dQNWJDV2VqYw?oc=5",
+      "published": "Tue, 15 Dec 2026 22:40:33 GMT",
+      "summary": "OpenAI proposes federal AI regulatory agency, with international companion FedScoop",
+      "published_utc": "2026-12-15T22:40:33+00:00",
+      "age_hours": 7.3,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Artificial Intelligence for Digital Novice MSMEs pilot training - International Labour Organization",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZXhkelU2TzQ5b21YZ0g3MXBVR1hnQWVHUy12WE9raEdYcm4zSDhod3U1RnVDQkpmVXdmc09DZ0VmMTZscTBRdnhZS1lGZTJ6Rm1WMm9SMDVYNHJxTnBSYjYtMjdDNjhOckhGRVNMQlRqeVdqZW9IRktvcWc1VkhPeXlzTkVlN1pZajVsRkRvai1Kemd3WElxMURR?oc=5",
+      "published": "Tue, 15 Dec 2026 21:41:52 GMT",
+      "summary": "Artificial Intelligence for Digital Novice MSMEs pilot training International Labour Organization",
+      "published_utc": "2026-12-15T21:41:52+00:00",
+      "age_hours": 8.3,
+      "within_72h": true
+    },
+    {
+      "source": "TechCrunch AI (independent)",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "published": "Tue, 15 Dec 2026 21:34:10 +0000",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "published_utc": "2026-12-15T21:34:10+00:00",
+      "age_hours": 8.4,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGUtNHBYSUZyel9OOVJ3TVowanFJR3dURXZzVVdlRWR4eUpvbjZFdW9CRkFNRzcyMklUdkUxbWJKZjB4MFZrOXBiWlJockw1LWwtZXM1VlFnSVBGdWFpMkJBSHg4aUI0ZVF1NEs2TloyWDlKellEQmFmXzRDaUtEdXRiZmpuYlV1dEI5dlFHWmVSLU9heHZCWTQwcFZXem1xdXNzMnNxT0lsTTBjNlJVS1FKVks?oc=5",
+      "published": "Tue, 15 Dec 2026 21:32:01 GMT",
+      "summary": "The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic The Motley Fool",
+      "published_utc": "2026-12-15T21:32:01+00:00",
+      "age_hours": 8.4,
+      "within_72h": true
+    },
+    {
+      "source": "TechCrunch AI (independent)",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "published": "Tue, 15 Dec 2026 20:49:47 +0000",
+      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "published_utc": "2026-12-15T20:49:47+00:00",
+      "age_hours": 9.1,
+      "within_72h": true
+    },
+    {
+      "source": "AWS Machine Learning (official)",
+      "feed_url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "published": "Tue, 15 Dec 2026 20:43:18 +0000",
+      "summary": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
+      "published_utc": "2026-12-15T20:43:18+00:00",
+      "age_hours": 9.2,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "IBM Center Urges Agencies to Use AI to Improve Services, Program Integrity - MeriTalk",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGpRdzhWLTVFeUNCZ1dHaVQyckM2NXJEaHVnTV9kMC1nNHFHT2k4WVE2TDFnWTFINDN4dGNhTzkyQUJRVG1TLWw2Ni1BVndWX3JRMzN0UlJNbGYxZmUxYjhiZE9Rd1lMVjl6alpSdXNqRzZna1Fyd0hTYTRGYnNMTk5VQjJNV2xWRnNsbWhGR1c5SHN6NVJyU0ZKcjdNQ3dHeWt2ek41WkFkMnRL?oc=5",
+      "published": "Tue, 15 Dec 2026 20:34:27 GMT",
+      "summary": "IBM Center Urges Agencies to Use AI to Improve Services, Program Integrity MeriTalk",
+      "published_utc": "2026-12-15T20:34:27+00:00",
+      "age_hours": 9.4,
+      "within_72h": true
+    },
+    {
+      "source": "TechCrunch AI (independent)",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "published": "Tue, 15 Dec 2026 20:28:45 +0000",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "published_utc": "2026-12-15T20:28:45+00:00",
+      "age_hours": 9.5,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI-Generated Holiday Art: Who Owns the Sleigh? - The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QNzBCbnVPM0k4WWlIYUU0OVROTlpKREZqWWNEZ0NIdXFfTGFCMXpkdEFOWXdRLVc4WWpGM2NwX09KLXlPZ0ZQMVNpeFRmLUdUUGp6blFCZGtSLVdydkVqRy1aQVN0N05lMkc1UkhQTEZxbldhR0RCaTZxY0pYd9IBgwFBVV95cUxPM3JQX2RMUzVqSGN5SzJUUkY3bEJLMUJkS19jR21wY0pWdDJJWWl1MmFNTVNoU1lob0hkZVZPSEttVVg4UjZsNFAwMlRwSnc3V3l4MDAzZUNDTTFaWlNFOHU5SkhMSmg2MnZIajd1ZHU0ZTkxMW9NVWF3T3hMcXdSdkZmZw?oc=5",
+      "published": "Tue, 15 Dec 2026 20:05:42 GMT",
+      "summary": "AI-Generated Holiday Art: Who Owns the Sleigh? The National Law Review",
+      "published_utc": "2026-12-15T20:05:42+00:00",
+      "age_hours": 9.9,
+      "within_72h": true
+    },
+    {
+      "source": "TechCrunch AI (independent)",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "published": "Tue, 15 Dec 2026 19:48:51 +0000",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "published_utc": "2026-12-15T19:48:51+00:00",
+      "age_hours": 10.1,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "The 10 Biggest AI Stories in Hollywood of 2026 - Variety",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yUDBOcnVZZUFqQ1ZFelQwT1RWMjJGNlZOdEVGaWhoYjl6NzVGVXNISExPYlJXeXhOZFhTVTVMMzkwejE5YWVFajFYZkYyandvZXJ3NFpscy1FVHpadS1RUkZfdEYyOFpvcGh6WA?oc=5",
+      "published": "Tue, 15 Dec 2026 19:45:00 GMT",
+      "summary": "The 10 Biggest AI Stories in Hollywood of 2026 Variety",
+      "published_utc": "2026-12-15T19:45:00+00:00",
+      "age_hours": 10.2,
+      "within_72h": true
+    },
+    {
+      "source": "AWS Machine Learning (official)",
+      "feed_url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+      "published": "Tue, 15 Dec 2026 19:38:01 +0000",
+      "summary": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
+      "published_utc": "2026-12-15T19:38:01+00:00",
+      "age_hours": 10.3,
+      "within_72h": true
+    },
+    {
+      "source": "AWS Machine Learning (official)",
+      "feed_url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+      "published": "Tue, 15 Dec 2026 19:22:56 +0000",
+      "summary": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
+      "published_utc": "2026-12-15T19:22:56+00:00",
+      "age_hours": 10.6,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer - Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYWVYVjlCU2EtV0VjZm5hb3p4VnNuYUM1REtxUGRERjNsV0VlR3VXdHY0YlQ1UFljdE5TMUV5MVM2dEY2Z282TlpNSW5ySmMxbF9VUUxZaWVzZkowaG9GTjRkZFU0TDA3dV91cVJCbFZkMGFvYWtxUGdtYnR1ZkhIV01FYXQtWjJJczBVVGF3ZUJ3WHhYdVBrdkt5cDVCdUl4ek9RUVQySTJlR0llMzdGb3BJX3JfWkF2X2dncExPcHdjSE5xU3BQS1JEUVl6T1lCSzduOFE1cDd2bjVTN3hvS21wUlg?oc=5",
+      "published": "Tue, 15 Dec 2026 19:22:56 GMT",
+      "summary": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer Amazon Web Services (AWS)",
+      "published_utc": "2026-12-15T19:22:56+00:00",
+      "age_hours": 10.6,
+      "within_72h": true
+    },
+    {
+      "source": "Ars Technica AI (independent)",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "published": "Tue, 15 Dec 2026 18:49:20 +0000",
+      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+      "published_utc": "2026-12-15T18:49:20+00:00",
+      "age_hours": 11.1,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Who’s Minding the AI Store? What Washington Can Learn From the States - Better Markets",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWtzQnN2Q0RXbjVHeDI0c0NMRF9vWUZWVHN4alZ5MnRRNGdQN2NZRDltcjg0VDFqU1VuYWQ2OFgyWmNadU9zSmdNREtRX0ZHaWxRTHZNSUVyQkRzMGVHeFEzRWtmdUQ5b0pWRXkxQU5QbXJpRFphMTFlUDhYdmczNEpHS2Z5eE1WdXd2SC04bkhhTXI5eG51SHJ5UHUyUU9nZ2NUanBB?oc=5",
+      "published": "Tue, 15 Dec 2026 18:35:51 GMT",
+      "summary": "Who’s Minding the AI Store? What Washington Can Learn From the States Better Markets",
+      "published_utc": "2026-12-15T18:35:51+00:00",
+      "age_hours": 11.4,
+      "within_72h": true
+    },
+    {
+      "source": "Google DeepMind (official)",
+      "feed_url": "https://deepmind.com/blog/feed/basic/",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "published": "Tue, 15 Dec 2026 18:01:30 +0000",
+      "summary": "",
+      "published_utc": "2026-12-15T18:01:30+00:00",
+      "age_hours": 11.9,
+      "within_72h": true
+    },
+    {
+      "source": "Hugging Face (official)",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "published": "Tue, 15 Dec 2026 18:00:53 GMT",
+      "summary": "",
+      "published_utc": "2026-12-15T18:00:53+00:00",
+      "age_hours": 11.9,
+      "within_72h": true
+    },
+    {
+      "source": "Ars Technica AI (independent)",
+      "feed_url": "https://arstechnica.com/ai/feed/",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "published": "Tue, 15 Dec 2026 18:00:31 +0000",
+      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+      "published_utc": "2026-12-15T18:00:31+00:00",
+      "age_hours": 11.9,
+      "within_72h": true
+    },
+    {
+      "source": "OpenAI News (official)",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "published_utc": "2026-12-15T18:00:00+00:00",
+      "age_hours": 12.0,
+      "within_72h": true
+    },
+    {
+      "source": "OpenAI News (official)",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "published_utc": "2026-12-15T18:00:00+00:00",
+      "age_hours": 12.0,
+      "within_72h": true
+    },
+    {
+      "source": "Google AI (official)",
+      "feed_url": "https://blog.google/technology/ai/rss/",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "published": "Tue, 15 Dec 2026 18:00:00 +0000",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "published_utc": "2026-12-15T18:00:00+00:00",
+      "age_hours": 12.0,
+      "within_72h": true
+    },
+    {
+      "source": "Google DeepMind (official)",
+      "feed_url": "https://deepmind.com/blog/feed/basic/",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "published": "Tue, 15 Dec 2026 17:53:30 +0000",
+      "summary": "",
+      "published_utc": "2026-12-15T17:53:30+00:00",
+      "age_hours": 12.1,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Artificial intelligence for peer review - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IRmM2VS1BWXdFOVlUQldYNFExejczMEhzX2JBUWpNdHZHQUozaUl4WV9GaDBuWE5LckdjSGVZRWdOLUdXbDI1eEh0NXhHWF8zZUNrYWZLSTNNbUM2M0NR?oc=5",
+      "published": "Tue, 15 Dec 2026 17:51:39 GMT",
+      "summary": "Artificial intelligence for peer review Nature",
+      "published_utc": "2026-12-15T17:51:39+00:00",
+      "age_hours": 12.1,
+      "within_72h": true
+    },
+    {
+      "source": "Google AI (official)",
+      "feed_url": "https://blog.google/technology/ai/rss/",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "published": "Tue, 15 Dec 2026 17:30:00 +0000",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "published_utc": "2026-12-15T17:30:00+00:00",
+      "age_hours": 12.5,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Why AI Still Struggles in the OR - The University of Chicago Booth School of Business",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWF3aTN1dlVzc0s1X1RaM1dWZkRqaG1DUmloWmlZVGNUYzNMM20xZTBJam5sTmp1YW5Va3BZMGxJcHQwZGdFUlBVSDZ6YnUxckNhTmNBZUxVVGF5ald4TUNWLVJaT1ZuQjRia3RUMzJTTkZxSjIyRDIyWVBkMWtENA?oc=5",
+      "published": "Tue, 15 Dec 2026 17:19:23 GMT",
+      "summary": "Why AI Still Struggles in the OR The University of Chicago Booth School of Business",
+      "published_utc": "2026-12-15T17:19:23+00:00",
+      "age_hours": 12.6,
+      "within_72h": true
+    },
+    {
+      "source": "AWS Machine Learning (official)",
+      "feed_url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+      "published": "Tue, 15 Dec 2026 16:39:10 +0000",
+      "summary": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.",
+      "published_utc": "2026-12-15T16:39:10+00:00",
+      "age_hours": 13.3,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "CISA and FBI Issue Alerts on Malicious Use of Agentic AI Frameworks - Inside Privacy",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGdVTHJuWGpBT3BIaVRaTjlnWXQyTW5QRmw4V2wxV3Rqc3R5STFmUl9YZ1h4d1JobjdDOXdaVEdMZm1BYkdkMG4tNng5Y3ZGZ1NDU3RldVN0UF9RX2ptRzZLaWppa3NHZ2NUY1NEVEVhOWZoVEpqTHlVeGxZTjRYMENQMzBONnFLd29LNFNXaGswa0NEeFhlS2xrbnJ3OG9mMmthUHIyeDFBUHRMV1lhNlVyYkZPbmhlM1Y0Z0N6MA?oc=5",
+      "published": "Tue, 15 Dec 2026 16:38:08 GMT",
+      "summary": "CISA and FBI Issue Alerts on Malicious Use of Agentic AI Frameworks Inside Privacy",
+      "published_utc": "2026-12-15T16:38:08+00:00",
+      "age_hours": 13.3,
+      "within_72h": true
+    },
+    {
+      "source": "AWS Machine Learning (official)",
+      "feed_url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "title": "Harness engineering in practice: moving Deep Insight from development to production",
+      "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+      "published": "Tue, 15 Dec 2026 16:34:45 +0000",
+      "summary": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a shared data hub, and a layered VPC security design.",
+      "published_utc": "2026-12-15T16:34:45+00:00",
+      "age_hours": 13.4,
+      "within_72h": true
+    },
+    {
+      "source": "AWS Machine Learning (official)",
+      "feed_url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+      "published": "Tue, 15 Dec 2026 16:32:34 +0000",
+      "summary": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decisions that keep Treasury in control of every irreversible action.",
+      "published_utc": "2026-12-15T16:32:34+00:00",
+      "age_hours": 13.4,
+      "within_72h": true
+    },
+    {
+      "source": "Hugging Face (official)",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "published": "Tue, 15 Dec 2026 15:47:52 GMT",
+      "summary": "",
+      "published_utc": "2026-12-15T15:47:52+00:00",
+      "age_hours": 14.2,
+      "within_72h": true
+    },
+    {
+      "source": "Hugging Face (official)",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "published": "Tue, 15 Dec 2026 15:13:08 GMT",
+      "summary": "",
+      "published_utc": "2026-12-15T15:13:08+00:00",
+      "age_hours": 14.7,
+      "within_72h": true
+    },
+    {
+      "source": "TechCrunch AI (independent)",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "published": "Tue, 15 Dec 2026 15:11:14 +0000",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "published_utc": "2026-12-15T15:11:14+00:00",
+      "age_hours": 14.8,
+      "within_72h": true
+    },
+    {
+      "source": "Google AI (official)",
+      "feed_url": "https://blog.google/technology/ai/rss/",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "published": "Tue, 15 Dec 2026 15:00:00 +0000",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "published_utc": "2026-12-15T15:00:00+00:00",
+      "age_hours": 15.0,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "The singularity has started: evidence for the major AI shift in 2026 - Bruegel",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOURrSnM4QnJsZzlvU0p3c2FWSFpyeUFMYWJFMnlPY1JEelZRWWFEdkdINlJsajlOWEFtREg5YTdCUWZBSXFZMDF2amtRUWhMNU5tX1lvM05pSFRDM2lPYi1feFR4WU5vNmc0eGhmVEwySFhRSFpJLXVNbmIzMUtvN2Fta3pPczNaZ0lhTFl3?oc=5",
+      "published": "Tue, 15 Dec 2026 14:44:04 GMT",
+      "summary": "The singularity has started: evidence for the major AI shift in 2026 Bruegel",
+      "published_utc": "2026-12-15T14:44:04+00:00",
+      "age_hours": 15.2,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Anthropic vs. Alphabet: Which Is the Better Artificial Intelligence (AI) Stock to Buy for 2027? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeUU1YjVUVFg3c09vVjVBRGRRa0c4VGo1QmExQmxzNWRRb2dqN0hYZVRYWTNEelVEbURVbGRoZXB1all0dGd1V2M3TjhIbDJkMU01d2l5eGwxR2hHd2k4UnNWRDFZTHN1NDE0OVhLaWFoV1J4YXkta2FncVV2WlpoRVFWVi1ybE8wSVJKNVh6UjRJelIwQVgxXzNMandBbTFzSkMxcFBNUzNBTERRWFJVWFVDWGFiNDYyQl9NV1ZpR2d2cjdSa3FUT1B3VzZ5LUcyQzlob2xrMmk4Rno3ckt0Ml9yVFJjeHF4bHdtUTRmSVg4UnNhN3ZwSG1zTUdRQQ?oc=5",
+      "published": "Tue, 15 Dec 2026 14:42:39 GMT",
+      "summary": "Anthropic vs. Alphabet: Which Is the Better Artificial Intelligence (AI) Stock to Buy for 2027? The Globe and Mail",
+      "published_utc": "2026-12-15T14:42:39+00:00",
+      "age_hours": 15.2,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Can Artificial Intelligence Make Education More Human? - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdTVsbk05QzMwRVF4LUtUX2FJcUpsb2dIMkJJSjI5S2otUjI3eWQ1LWN3VUNJR2ZfTEhZTUhDNGVqRG5nNUNram5ucHNwX2hjLUNMWWZLMldzNnVIeU84VTZCRF84VzhGVzhNZktwWUk2YWVWOGN4ZWJYUDc2Z2xBS09ucVFGakphUmRvSjRKWVNMRThlN3g2N1NmVVFZNU5zUFhZVEpCS1JmV1NJ?oc=5",
+      "published": "Tue, 15 Dec 2026 14:15:00 GMT",
+      "summary": "Can Artificial Intelligence Make Education More Human? Forbes",
+      "published_utc": "2026-12-15T14:15:00+00:00",
+      "age_hours": 15.7,
+      "within_72h": true
+    },
+    {
+      "source": "Google AI (official)",
+      "feed_url": "https://blog.google/technology/ai/rss/",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "published": "Tue, 15 Dec 2026 14:00:00 +0000",
+      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "published_utc": "2026-12-15T14:00:00+00:00",
+      "age_hours": 16.0,
+      "within_72h": true
+    },
+    {
+      "source": "TechCrunch AI (independent)",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "published": "Tue, 15 Dec 2026 14:00:00 +0000",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "published_utc": "2026-12-15T14:00:00+00:00",
+      "age_hours": 16.0,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "4 Artificial Intelligence (AI) Stocks Billionaires Are Buying Heading Into 2027 - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnU5TkNmdmlMQWtMeTlaY29sYjBhM0RtRDhzMnd1UWhYNDlrSXJWZlB0cnRCc1otWnIzejljR2F1cDZsR25wV1UzT0V2cFNpTUhPdFpzd3Q0SGYxMU4yRWFZenAtbzMwaFhWX21pZUs0eVA2NmRXY0ZReUdJc3d6MTVUV09Qa3M3WElaWEYybFBaT0s4aDZqM0tYaWRJVXFSMnhZ?oc=5",
+      "published": "Tue, 15 Dec 2026 13:30:03 GMT",
+      "summary": "4 Artificial Intelligence (AI) Stocks Billionaires Are Buying Heading Into 2027 The Motley Fool",
+      "published_utc": "2026-12-15T13:30:03+00:00",
+      "age_hours": 16.5,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "AI could help prevent rheumatoid arthritis before the pain begins - Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfRW4tU2l1TmYzc3lwM0lURGdwTFlVVllxQlA2YVp3SEJBci1kY3l3YU9Bb19zTUpvSEJiY1Q3YzM0MXVJX2g2QW1YVHZIQUVsc2tXR1d3SjI2Q09qWHNNbzhEeHByajRCSFdCTEEwOA?oc=5",
+      "published": "Tue, 15 Dec 2026 13:24:47 GMT",
+      "summary": "AI could help prevent rheumatoid arthritis before the pain begins Science Daily",
+      "published_utc": "2026-12-15T13:24:47+00:00",
+      "age_hours": 16.5,
+      "within_72h": true
+    },
+    {
+      "source": "TechCrunch AI (independent)",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "published": "Tue, 15 Dec 2026 12:41:58 +0000",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "published_utc": "2026-12-15T12:41:58+00:00",
+      "age_hours": 17.3,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Artificial Intelligence entering worker compensation claims - constructconnect.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbFZPcTZPREJXLU51al9xUzM2d2hCVVBJTWhWTWphUWFBSk8yQ0hyXzVJUFVncGJoY3RTMWNrUjE1RXVfbGZYWDFnRFFZQ3ppQkt4cmNKdk1OSmFyMGNmSTkwQkdLSW03cl9BVy12YVhaMjU3REh4QmZsQlJ3UjVENGxCUTF1djVQVWhDcTRsMEFub1djVFB2THVzQ0JraWRSXzA2YlBxaHVQWnExLUFVdjF4VVltdDZxTHl2Y051RzE?oc=5",
+      "published": "Tue, 15 Dec 2026 12:36:57 GMT",
+      "summary": "Artificial Intelligence entering worker compensation claims constructconnect.com",
+      "published_utc": "2026-12-15T12:36:57+00:00",
+      "age_hours": 17.3,
+      "within_72h": true
+    },
+    {
+      "source": "TechCrunch AI (independent)",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "published": "Tue, 15 Dec 2026 12:24:20 +0000",
+      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+      "published_utc": "2026-12-15T12:24:20+00:00",
+      "age_hours": 17.5,
+      "within_72h": true
+    },
+    {
+      "source": "TechCrunch AI (independent)",
+      "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "published": "Tue, 15 Dec 2026 12:00:00 +0000",
+      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "published_utc": "2026-12-15T12:00:00+00:00",
+      "age_hours": 18.0,
+      "within_72h": true
+    },
+    {
+      "source": "Google News AI (discovery)",
+      "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
+      "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President - UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xTzNUUkx6cjN5MndSY2IzdTlmU05HcWd4QlJ2YzczZGlBUlpVNjNfQ1ZwVDk3ZlByZmxvenY5ODU2bzNCYU92UlloOG43bU9EazZydTBVZw?oc=5",
+      "published": "Tue, 15 Dec 2026 12:00:00 GMT",
+      "summary": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President UN News",
+      "published_utc": "2026-12-15T12:00:00+00:00",
+      "age_hours": 18.0,
+      "within_72h": true
+    },
     {
       "source": "Google News AI (discovery)",
       "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
@@ -113,6 +751,17 @@
       "within_72h": true
     },
     {
+      "source": "Google DeepMind (official)",
+      "feed_url": "https://deepmind.com/blog/feed/basic/",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "published": "Tue, 15 Dec 2026 09:55:26 +0000",
+      "summary": "",
+      "published_utc": "2026-12-15T09:55:26+00:00",
+      "age_hours": 20.0,
+      "within_72h": true
+    },
+    {
       "source": "Google News AI (discovery)",
       "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
       "title": "Your AI business case is missing a liability: human debt - CIO",
@@ -146,6 +795,17 @@
       "within_72h": true
     },
     {
+      "source": "OpenAI News (official)",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "age_hours": 22.0,
+      "within_72h": true
+    },
+    {
       "source": "Google News AI (discovery)",
       "feed_url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+generative+AI&hl=en-US&gl=US&ceid=US:en",
       "title": "Integrating Artificial Intelligence and One Health Surveillance for Antimicrobial Stewardship in Emergency Care - Cureus",
@@ -165,6 +825,17 @@
       "summary": "Who owns the words in the age of artificial intelligence? Al Majalla",
       "published_utc": "2026-12-15T06:01:38+00:00",
       "age_hours": 6.0,
+      "within_72h": true
+    },
+    {
+      "source": "OpenAI News (official)",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "published": "Tue, 15 Dec 2026 06:00:00 GMT",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "published_utc": "2026-12-15T06:00:00+00:00",
+      "age_hours": 24.0,
       "within_72h": true
     },
     {
@@ -219,7 +890,7 @@
       "published": "Tue, 15 Dec 2026 00:46:47 +0000",
       "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
       "published_utc": "2026-12-15T00:46:47+00:00",
-      "age_hours": 11.2,
+      "age_hours": 29.2,
       "within_72h": true
     },
     {
@@ -230,7 +901,7 @@
       "published": "Tue, 15 Dec 2026 00:41:00 GMT",
       "summary": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027? The Motley Fool",
       "published_utc": "2026-12-15T00:41:00+00:00",
-      "age_hours": 11.3,
+      "age_hours": 29.3,
       "within_72h": true
     },
     {
@@ -242,6 +913,28 @@
       "summary": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030. Nasdaq",
       "published_utc": "2026-12-15T00:01:00+00:00",
       "age_hours": 12.0,
+      "within_72h": true
+    },
+    {
+      "source": "Hugging Face (official)",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "published": "Tue, 15 Dec 2026 00:00:00 GMT",
+      "summary": "",
+      "published_utc": "2026-12-15T00:00:00+00:00",
+      "age_hours": 30.0,
+      "within_72h": true
+    },
+    {
+      "source": "Hugging Face (official)",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "published": "Tue, 15 Dec 2026 00:00:00 GMT",
+      "summary": "",
+      "published_utc": "2026-12-15T00:00:00+00:00",
+      "age_hours": 30.0,
       "within_72h": true
     },
     {
@@ -274,7 +967,7 @@
       "published": "Mon, 14 Dec 2026 20:41:52 +0000",
       "summary": "Perplexity's pivot to enterprise AI is working.",
       "published_utc": "2026-12-14T20:41:52+00:00",
-      "age_hours": 15.3,
+      "age_hours": 33.3,
       "within_72h": true
     },
     {
@@ -296,7 +989,7 @@
       "published": "Mon, 14 Dec 2026 20:02:11 +0000",
       "summary": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
       "published_utc": "2026-12-14T20:02:11+00:00",
-      "age_hours": 16.0,
+      "age_hours": 33.9,
       "within_72h": true
     },
     {
@@ -307,7 +1000,7 @@
       "published": "Mon, 14 Dec 2026 20:00:00 GMT",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "published_utc": "2026-12-14T20:00:00+00:00",
-      "age_hours": 16.0,
+      "age_hours": 34.0,
       "within_72h": true
     },
     {
@@ -329,7 +1022,7 @@
       "published": "Mon, 14 Dec 2026 19:38:11 +0000",
       "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
       "published_utc": "2026-12-14T19:38:11+00:00",
-      "age_hours": 16.4,
+      "age_hours": 34.3,
       "within_72h": true
     },
     {
@@ -340,7 +1033,7 @@
       "published": "Mon, 14 Dec 2026 19:32:28 +0000",
       "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
       "published_utc": "2026-12-14T19:32:28+00:00",
-      "age_hours": 16.5,
+      "age_hours": 34.4,
       "within_72h": true
     },
     {
@@ -351,7 +1044,7 @@
       "published": "Mon, 14 Dec 2026 18:44:07 +0000",
       "summary": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.",
       "published_utc": "2026-12-14T18:44:07+00:00",
-      "age_hours": 17.3,
+      "age_hours": 35.2,
       "within_72h": true
     },
     {
@@ -362,7 +1055,7 @@
       "published": "Mon, 14 Dec 2026 18:00:00 GMT",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "published_utc": "2026-12-14T18:00:00+00:00",
-      "age_hours": 18.0,
+      "age_hours": 36.0,
       "within_72h": true
     },
     {
@@ -373,7 +1066,7 @@
       "published": "Mon, 14 Dec 2026 18:00:00 GMT",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "published_utc": "2026-12-14T18:00:00+00:00",
-      "age_hours": 18.0,
+      "age_hours": 36.0,
       "within_72h": true
     },
     {
@@ -384,7 +1077,7 @@
       "published": "Mon, 14 Dec 2026 17:00:57 +0000",
       "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
       "published_utc": "2026-12-14T17:00:57+00:00",
-      "age_hours": 19.0,
+      "age_hours": 36.9,
       "within_72h": true
     },
     {
@@ -395,7 +1088,7 @@
       "published": "Mon, 14 Dec 2026 17:00:04 +0000",
       "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
       "published_utc": "2026-12-14T17:00:04+00:00",
-      "age_hours": 19.0,
+      "age_hours": 37.0,
       "within_72h": true
     },
     {
@@ -406,7 +1099,7 @@
       "published": "Mon, 14 Dec 2026 17:00:00 +0000",
       "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
       "published_utc": "2026-12-14T17:00:00+00:00",
-      "age_hours": 19.0,
+      "age_hours": 37.0,
       "within_72h": true
     },
     {
@@ -417,7 +1110,7 @@
       "published": "Mon, 14 Dec 2026 17:00:00 +0000",
       "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
       "published_utc": "2026-12-14T17:00:00+00:00",
-      "age_hours": 19.0,
+      "age_hours": 37.0,
       "within_72h": true
     },
     {
@@ -483,7 +1176,7 @@
       "published": "Mon, 14 Dec 2026 12:00:59 +0000",
       "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
       "published_utc": "2026-12-14T12:00:59+00:00",
-      "age_hours": 24.0,
+      "age_hours": 41.9,
       "within_72h": true
     },
     {
@@ -494,7 +1187,7 @@
       "published": "Mon, 14 Dec 2026 12:00:00 GMT",
       "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "published_utc": "2026-12-14T12:00:00+00:00",
-      "age_hours": 24.0,
+      "age_hours": 42.0,
       "within_72h": true
     },
     {
@@ -692,7 +1385,7 @@
       "published": "Mon, 14 Dec 2026 00:00:00 GMT",
       "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "published_utc": "2026-12-14T00:00:00+00:00",
-      "age_hours": 36.0,
+      "age_hours": 54.0,
       "within_72h": true
     },
     {
@@ -703,7 +1396,7 @@
       "published": "Mon, 14 Dec 2026 00:00:00 GMT",
       "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "published_utc": "2026-12-14T00:00:00+00:00",
-      "age_hours": 36.0,
+      "age_hours": 54.0,
       "within_72h": true
     },
     {
@@ -714,7 +1407,7 @@
       "published": "Mon, 14 Dec 2026 00:00:00 GMT",
       "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "published_utc": "2026-12-14T00:00:00+00:00",
-      "age_hours": 36.0,
+      "age_hours": 54.0,
       "within_72h": true
     },
     {
@@ -725,7 +1418,7 @@
       "published": "Sun, 13 Dec 2026 21:51:05 +0000",
       "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
       "published_utc": "2026-12-13T21:51:05+00:00",
-      "age_hours": 38.2,
+      "age_hours": 56.1,
       "within_72h": true
     },
     {
@@ -747,7 +1440,7 @@
       "published": "Sun, 13 Dec 2026 19:33:17 +0000",
       "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
       "published_utc": "2026-12-13T19:33:17+00:00",
-      "age_hours": 40.5,
+      "age_hours": 58.4,
       "within_72h": true
     },
     {
@@ -956,7 +1649,7 @@
       "published": "Sun, 13 Dec 2026 07:27:01 GMT",
       "summary": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? The Motley Fool",
       "published_utc": "2026-12-13T07:27:01+00:00",
-      "age_hours": 52.6,
+      "age_hours": 70.5,
       "within_72h": true
     },
     {
@@ -1429,7 +2122,7 @@
       "published": "Fri, 11 Dec 2026 19:00:00 GMT",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "published_utc": "2026-12-11T19:00:00+00:00",
-      "age_hours": 89.0,
+      "age_hours": 107.0,
       "within_72h": false
     },
     {
@@ -1594,7 +2287,7 @@
       "published": "Fri, 11 Dec 2026 16:12:47 +0000",
       "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
       "published_utc": "2026-12-11T16:12:47+00:00",
-      "age_hours": 91.8,
+      "age_hours": 109.7,
       "within_72h": false
     },
     {
@@ -1682,7 +2375,7 @@
       "published": "Fri, 11 Dec 2026 14:59:34 +0000",
       "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "published_utc": "2026-12-11T14:59:34+00:00",
-      "age_hours": 93.0,
+      "age_hours": 111.0,
       "within_72h": false
     },
     {
@@ -1957,7 +2650,7 @@
       "published": "Fri, 11 Dec 2026 00:00:00 GMT",
       "summary": "",
       "published_utc": "2026-12-11T00:00:00+00:00",
-      "age_hours": 108.0,
+      "age_hours": 126.0,
       "within_72h": false
     },
     {
@@ -1968,7 +2661,7 @@
       "published": "Fri, 11 Dec 2026 00:00:00 GMT",
       "summary": "",
       "published_utc": "2026-12-11T00:00:00+00:00",
-      "age_hours": 108.0,
+      "age_hours": 126.0,
       "within_72h": false
     },
     {
@@ -1979,7 +2672,7 @@
       "published": "Fri, 11 Dec 2026 00:00:00 GMT",
       "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "published_utc": "2026-12-11T00:00:00+00:00",
-      "age_hours": 108.0,
+      "age_hours": 126.0,
       "within_72h": false
     },
     {
@@ -2034,7 +2727,7 @@
       "published": "Thu, 10 Dec 2026 22:29:27 +0000",
       "summary": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security and observability behind it.",
       "published_utc": "2026-12-10T22:29:27+00:00",
-      "age_hours": 109.5,
+      "age_hours": 127.5,
       "within_72h": false
     },
     {
@@ -2133,7 +2826,7 @@
       "published": "Thu, 10 Dec 2026 21:29:28 +0000",
       "summary": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon Bedrock to deliver low-latency, real-time conversations.",
       "published_utc": "2026-12-10T21:29:28+00:00",
-      "age_hours": 110.5,
+      "age_hours": 128.5,
       "within_72h": false
     },
     {
@@ -2221,7 +2914,7 @@
       "published": "Thu, 10 Dec 2026 20:12:17 +0000",
       "summary": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and the results after launching to every user.",
       "published_utc": "2026-12-10T20:12:17+00:00",
-      "age_hours": 111.8,
+      "age_hours": 129.7,
       "within_72h": false
     },
     {
@@ -2232,7 +2925,7 @@
       "published": "Thu, 10 Dec 2026 19:48:22 +0000",
       "summary": "Panos Panay hints at smart glasses and various form factors.",
       "published_utc": "2026-12-10T19:48:22+00:00",
-      "age_hours": 112.2,
+      "age_hours": 130.1,
       "within_72h": false
     },
     {
@@ -2276,7 +2969,7 @@
       "published": "Thu, 10 Dec 2026 19:11:01 +0000",
       "summary": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fixed them.",
       "published_utc": "2026-12-10T19:11:01+00:00",
-      "age_hours": 112.8,
+      "age_hours": 130.8,
       "within_72h": false
     },
     {
@@ -2309,7 +3002,7 @@
       "published": "Thu, 10 Dec 2026 18:52:09 +0000",
       "summary": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics.",
       "published_utc": "2026-12-10T18:52:09+00:00",
-      "age_hours": 113.1,
+      "age_hours": 131.1,
       "within_72h": false
     },
     {
@@ -2364,7 +3057,7 @@
       "published": "Thu, 10 Dec 2026 17:25:57 +0000",
       "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
       "published_utc": "2026-12-10T17:25:57+00:00",
-      "age_hours": 114.6,
+      "age_hours": 132.5,
       "within_72h": false
     },
     {
@@ -2386,7 +3079,7 @@
       "published": "Thu, 10 Dec 2026 17:09:29 +0000",
       "summary": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and formatting, then fine-tuning a small model to test the dataset.",
       "published_utc": "2026-12-10T17:09:29+00:00",
-      "age_hours": 114.9,
+      "age_hours": 132.8,
       "within_72h": false
     },
     {
@@ -2408,7 +3101,7 @@
       "published": "Thu, 10 Dec 2026 17:06:40 +0000",
       "summary": "",
       "published_utc": "2026-12-10T17:06:40+00:00",
-      "age_hours": 114.9,
+      "age_hours": 132.8,
       "within_72h": false
     },
     {
@@ -2419,7 +3112,7 @@
       "published": "Thu, 10 Dec 2026 17:02:23 +0000",
       "summary": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without stopping the others.",
       "published_utc": "2026-12-10T17:02:23+00:00",
-      "age_hours": 115.0,
+      "age_hours": 132.9,
       "within_72h": false
     },
     {
@@ -2430,7 +3123,7 @@
       "published": "Thu, 10 Dec 2026 17:00:35 +0000",
       "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
       "published_utc": "2026-12-10T17:00:35+00:00",
-      "age_hours": 115.0,
+      "age_hours": 132.9,
       "within_72h": false
     },
     {
@@ -2441,7 +3134,7 @@
       "published": "Thu, 10 Dec 2026 17:00:00 +0000",
       "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
       "published_utc": "2026-12-10T17:00:00+00:00",
-      "age_hours": 115.0,
+      "age_hours": 133.0,
       "within_72h": false
     },
     {
@@ -2452,7 +3145,7 @@
       "published": "Thu, 10 Dec 2026 17:00:00 +0000",
       "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
       "published_utc": "2026-12-10T17:00:00+00:00",
-      "age_hours": 115.0,
+      "age_hours": 133.0,
       "within_72h": false
     },
     {
@@ -2463,7 +3156,7 @@
       "published": "Thu, 10 Dec 2026 17:00:00 +0000",
       "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
       "published_utc": "2026-12-10T17:00:00+00:00",
-      "age_hours": 115.0,
+      "age_hours": 133.0,
       "within_72h": false
     },
     {
@@ -2474,7 +3167,7 @@
       "published": "Thu, 10 Dec 2026 16:52:43 +0000",
       "summary": "GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like \"a date night outfit that sparkles\" into complete, shoppable looks from its live catalog. This post describes the architecture: an inspectable JSON search plan, hybrid retrieval with progressive fallback, and validation of the selected products.",
       "published_utc": "2026-12-10T16:52:43+00:00",
-      "age_hours": 115.1,
+      "age_hours": 133.1,
       "within_72h": false
     },
     {
@@ -2529,7 +3222,7 @@
       "published": "Thu, 10 Dec 2026 16:00:00 +0000",
       "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
       "published_utc": "2026-12-10T16:00:00+00:00",
-      "age_hours": 116.0,
+      "age_hours": 134.0,
       "within_72h": false
     },
     {
@@ -2606,7 +3299,7 @@
       "published": "Thu, 10 Dec 2026 15:05:52 GMT",
       "summary": "",
       "published_utc": "2026-12-10T15:05:52+00:00",
-      "age_hours": 116.9,
+      "age_hours": 134.9,
       "within_72h": false
     },
     {
@@ -2617,7 +3310,7 @@
       "published": "Thu, 10 Dec 2026 15:00:00 GMT",
       "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "published_utc": "2026-12-10T15:00:00+00:00",
-      "age_hours": 117.0,
+      "age_hours": 135.0,
       "within_72h": false
     },
     {
@@ -2683,7 +3376,7 @@
       "published": "Thu, 10 Dec 2026 14:00:00 GMT",
       "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
       "published_utc": "2026-12-10T14:00:00+00:00",
-      "age_hours": 118.0,
+      "age_hours": 136.0,
       "within_72h": false
     },
     {
@@ -2694,7 +3387,7 @@
       "published": "Thu, 10 Dec 2026 13:59:25 +0000",
       "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
       "published_utc": "2026-12-10T13:59:25+00:00",
-      "age_hours": 118.0,
+      "age_hours": 136.0,
       "within_72h": false
     },
     {
@@ -2749,7 +3442,7 @@
       "published": "Thu, 10 Dec 2026 13:07:30 GMT",
       "summary": "Testimony on Artificial Intelligence (AI) in K-12 Education NYCLU",
       "published_utc": "2026-12-10T13:07:30+00:00",
-      "age_hours": 118.9,
+      "age_hours": 136.8,
       "within_72h": false
     },
     {
@@ -2826,7 +3519,7 @@
       "published": "Thu, 10 Dec 2026 12:00:00 GMT",
       "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "published_utc": "2026-12-10T12:00:00+00:00",
-      "age_hours": 120.0,
+      "age_hours": 138.0,
       "within_72h": false
     },
     {
@@ -2925,7 +3618,7 @@
       "published": "Thu, 10 Dec 2026 09:18:08 GMT",
       "summary": "",
       "published_utc": "2026-12-10T09:18:08+00:00",
-      "age_hours": 122.7,
+      "age_hours": 140.7,
       "within_72h": false
     },
     {
@@ -2991,7 +3684,7 @@
       "published": "Thu, 10 Dec 2026 08:00:00 GMT",
       "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
       "published_utc": "2026-12-10T08:00:00+00:00",
-      "age_hours": 124.0,
+      "age_hours": 142.0,
       "within_72h": false
     },
     {
@@ -3189,7 +3882,7 @@
       "published": "Thu, 10 Dec 2026 00:00:00 GMT",
       "summary": "",
       "published_utc": "2026-12-10T00:00:00+00:00",
-      "age_hours": 132.0,
+      "age_hours": 150.0,
       "within_72h": false
     },
     {
@@ -3200,7 +3893,7 @@
       "published": "Thu, 10 Dec 2026 00:00:00 GMT",
       "summary": "",
       "published_utc": "2026-12-10T00:00:00+00:00",
-      "age_hours": 132.0,
+      "age_hours": 150.0,
       "within_72h": false
     },
     {
@@ -3211,7 +3904,7 @@
       "published": "Thu, 10 Dec 2026 00:00:00 GMT",
       "summary": "",
       "published_utc": "2026-12-10T00:00:00+00:00",
-      "age_hours": 132.0,
+      "age_hours": 150.0,
       "within_72h": false
     },
     {
@@ -3266,7 +3959,7 @@
       "published": "Wed, 09 Dec 2026 22:30:00 +0000",
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "published_utc": "2026-12-09T22:30:00+00:00",
-      "age_hours": 133.5,
+      "age_hours": 151.5,
       "within_72h": false
     },
     {
@@ -3332,7 +4025,7 @@
       "published": "Wed, 09 Dec 2026 21:15:28 +0000",
       "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
       "published_utc": "2026-12-09T21:15:28+00:00",
-      "age_hours": 134.8,
+      "age_hours": 152.7,
       "within_72h": false
     },
     {
@@ -3431,7 +4124,7 @@
       "published": "Wed, 09 Dec 2026 19:14:53 GMT",
       "summary": "",
       "published_utc": "2026-12-09T19:14:53+00:00",
-      "age_hours": 136.8,
+      "age_hours": 154.7,
       "within_72h": false
     },
     {
@@ -3508,7 +4201,7 @@
       "published": "Wed, 09 Dec 2026 18:00:00 GMT",
       "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
       "published_utc": "2026-12-09T18:00:00+00:00",
-      "age_hours": 138.0,
+      "age_hours": 156.0,
       "within_72h": false
     },
     {
@@ -3519,7 +4212,7 @@
       "published": "Wed, 09 Dec 2026 17:59:42 +0000",
       "summary": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
       "published_utc": "2026-12-09T17:59:42+00:00",
-      "age_hours": 138.0,
+      "age_hours": 156.0,
       "within_72h": false
     },
     {
@@ -3530,7 +4223,7 @@
       "published": "Wed, 09 Dec 2026 17:59:36 +0000",
       "summary": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
       "published_utc": "2026-12-09T17:59:36+00:00",
-      "age_hours": 138.0,
+      "age_hours": 156.0,
       "within_72h": false
     },
     {
@@ -3607,7 +4300,7 @@
       "published": "Wed, 09 Dec 2026 17:00:00 +0000",
       "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
       "published_utc": "2026-12-09T17:00:00+00:00",
-      "age_hours": 139.0,
+      "age_hours": 157.0,
       "within_72h": false
     },
     {
@@ -3640,7 +4333,7 @@
       "published": "Wed, 09 Dec 2026 16:00:00 GMT",
       "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
       "published_utc": "2026-12-09T16:00:00+00:00",
-      "age_hours": 140.0,
+      "age_hours": 158.0,
       "within_72h": false
     },
     {
@@ -3915,7 +4608,7 @@
       "published": "Wed, 09 Dec 2026 09:00:00 GMT",
       "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
       "published_utc": "2026-12-09T09:00:00+00:00",
-      "age_hours": 147.0,
+      "age_hours": 165.0,
       "within_72h": false
     },
     {
@@ -4036,7 +4729,7 @@
       "published": "Wed, 09 Dec 2026 00:00:00 GMT",
       "summary": "",
       "published_utc": "2026-12-09T00:00:00+00:00",
-      "age_hours": 156.0,
+      "age_hours": 174.0,
       "within_72h": false
     },
     {
@@ -4179,7 +4872,7 @@
       "published": "Tue, 08 Dec 2026 21:36:23 +0000",
       "summary": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
       "published_utc": "2026-12-08T21:36:23+00:00",
-      "age_hours": 158.4,
+      "age_hours": 176.3,
       "within_72h": false
     },
     {
@@ -4311,7 +5004,7 @@
       "published": "Tue, 08 Dec 2026 19:53:50 +0000",
       "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
       "published_utc": "2026-12-08T19:53:50+00:00",
-      "age_hours": 160.1,
+      "age_hours": 178.1,
       "within_72h": false
     },
     {
@@ -4355,7 +5048,7 @@
       "published": "Tue, 08 Dec 2026 19:44:47 +0000",
       "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
       "published_utc": "2026-12-08T19:44:47+00:00",
-      "age_hours": 160.3,
+      "age_hours": 178.2,
       "within_72h": false
     },
     {
@@ -4366,7 +5059,7 @@
       "published": "Tue, 08 Dec 2026 19:22:29 +0000",
       "summary": "NYT wants all Grok models trained on its articles destroyed.",
       "published_utc": "2026-12-08T19:22:29+00:00",
-      "age_hours": 160.6,
+      "age_hours": 178.6,
       "within_72h": false
     },
     {
@@ -4487,7 +5180,7 @@
       "published": "Tue, 08 Dec 2026 18:00:00 GMT",
       "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
       "published_utc": "2026-12-08T18:00:00+00:00",
-      "age_hours": 162.0,
+      "age_hours": 180.0,
       "within_72h": false
     },
     {
@@ -4498,7 +5191,7 @@
       "published": "Tue, 08 Dec 2026 17:53:05 +0000",
       "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
       "published_utc": "2026-12-08T17:53:05+00:00",
-      "age_hours": 162.1,
+      "age_hours": 180.1,
       "within_72h": false
     },
     {
@@ -4531,7 +5224,7 @@
       "published": "Tue, 08 Dec 2026 17:14:00 +0000",
       "summary": "The new model rolls out across Google's Gemini ecosystem today.",
       "published_utc": "2026-12-08T17:14:00+00:00",
-      "age_hours": 162.8,
+      "age_hours": 180.7,
       "within_72h": false
     },
     {
@@ -4564,7 +5257,7 @@
       "published": "Tue, 08 Dec 2026 17:00:00 +0000",
       "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
       "published_utc": "2026-12-08T17:00:00+00:00",
-      "age_hours": 163.0,
+      "age_hours": 181.0,
       "within_72h": false
     },
     {
@@ -4575,7 +5268,7 @@
       "published": "Tue, 08 Dec 2026 17:00:00 +0000",
       "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "published_utc": "2026-12-08T17:00:00+00:00",
-      "age_hours": 163.0,
+      "age_hours": 181.0,
       "within_72h": false
     },
     {
@@ -4608,7 +5301,7 @@
       "published": "Tue, 08 Dec 2026 16:12:03 +0000",
       "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
       "published_utc": "2026-12-08T16:12:03+00:00",
-      "age_hours": 163.8,
+      "age_hours": 181.8,
       "within_72h": false
     },
     {
@@ -4762,7 +5455,7 @@
       "published": "Tue, 08 Dec 2026 14:30:39 +0000",
       "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
       "published_utc": "2026-12-08T14:30:39+00:00",
-      "age_hours": 165.5,
+      "age_hours": 183.4,
       "within_72h": false
     },
     {
@@ -4784,7 +5477,7 @@
       "published": "Tue, 08 Dec 2026 14:20:38 +0000",
       "summary": "",
       "published_utc": "2026-12-08T14:20:38+00:00",
-      "age_hours": 165.7,
+      "age_hours": 183.6,
       "within_72h": false
     },
     {
@@ -5059,7 +5752,7 @@
       "published": "Tue, 08 Dec 2026 08:00:00 GMT",
       "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
       "published_utc": "2026-12-08T08:00:00+00:00",
-      "age_hours": 172.0,
+      "age_hours": 190.0,
       "within_72h": false
     },
     {
@@ -5147,7 +5840,7 @@
       "published": "Tue, 08 Dec 2026 05:00:00 GMT",
       "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
       "published_utc": "2026-12-08T05:00:00+00:00",
-      "age_hours": 175.0,
+      "age_hours": 193.0,
       "within_72h": false
     },
     {
@@ -5213,7 +5906,7 @@
       "published": "Tue, 08 Dec 2026 00:00:00 GMT",
       "summary": "",
       "published_utc": "2026-12-08T00:00:00+00:00",
-      "age_hours": 180.0,
+      "age_hours": 198.0,
       "within_72h": false
     },
     {
@@ -5268,7 +5961,7 @@
       "published": "Mon, 07 Dec 2026 23:05:46 +0000",
       "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]",
       "published_utc": "2026-12-07T23:05:46+00:00",
-      "age_hours": 180.9,
+      "age_hours": 198.9,
       "within_72h": false
     },
     {
@@ -5312,7 +6005,7 @@
       "published": "Mon, 07 Dec 2026 22:09:17 +0000",
       "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]",
       "published_utc": "2026-12-07T22:09:17+00:00",
-      "age_hours": 181.9,
+      "age_hours": 199.8,
       "within_72h": false
     },
     {
@@ -5477,7 +6170,7 @@
       "published": "Mon, 07 Dec 2026 19:02:43 +0000",
       "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
       "published_utc": "2026-12-07T19:02:43+00:00",
-      "age_hours": 185.0,
+      "age_hours": 202.9,
       "within_72h": false
     },
     {
@@ -5532,7 +6225,7 @@
       "published": "Mon, 07 Dec 2026 18:00:00 +0000",
       "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
       "published_utc": "2026-12-07T18:00:00+00:00",
-      "age_hours": 186.0,
+      "age_hours": 204.0,
       "within_72h": false
     },
     {
@@ -5543,7 +6236,7 @@
       "published": "Mon, 07 Dec 2026 17:52:54 +0000",
       "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
       "published_utc": "2026-12-07T17:52:54+00:00",
-      "age_hours": 186.1,
+      "age_hours": 204.1,
       "within_72h": false
     },
     {
@@ -5884,7 +6577,7 @@
       "published": "Mon, 07 Dec 2026 14:27:44 +0000",
       "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
       "published_utc": "2026-12-07T14:27:44+00:00",
-      "age_hours": 189.5,
+      "age_hours": 207.5,
       "within_72h": false
     },
     {
@@ -6324,7 +7017,7 @@
       "published": "Mon, 07 Dec 2026 00:00:00 GMT",
       "summary": "",
       "published_utc": "2026-12-07T00:00:00+00:00",
-      "age_hours": 204.0,
+      "age_hours": 222.0,
       "within_72h": false
     },
     {
@@ -7061,7 +7754,7 @@
       "published": "Sat, 05 Dec 2026 09:00:00 GMT",
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "published_utc": "2026-12-05T09:00:00+00:00",
-      "age_hours": 243.0,
+      "age_hours": 261.0,
       "within_72h": false
     },
     {
@@ -7226,7 +7919,7 @@
       "published": "Fri, 04 Dec 2026 20:37:49 +0000",
       "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
       "published_utc": "2026-12-04T20:37:49+00:00",
-      "age_hours": 255.4,
+      "age_hours": 273.3,
       "within_72h": false
     },
     {
@@ -7479,7 +8172,7 @@
       "published": "Fri, 04 Dec 2026 16:00:00 GMT",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "published_utc": "2026-12-04T16:00:00+00:00",
-      "age_hours": 260.0,
+      "age_hours": 278.0,
       "within_72h": false
     },
     {
@@ -7831,7 +8524,7 @@
       "published": "Fri, 04 Dec 2026 00:00:00 GMT",
       "summary": "",
       "published_utc": "2026-12-04T00:00:00+00:00",
-      "age_hours": 276.0,
+      "age_hours": 294.0,
       "within_72h": false
     },
     {
@@ -7842,7 +8535,7 @@
       "published": "Fri, 04 Dec 2026 00:00:00 GMT",
       "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
       "published_utc": "2026-12-04T00:00:00+00:00",
-      "age_hours": 276.0,
+      "age_hours": 294.0,
       "within_72h": false
     },
     {
@@ -7853,7 +8546,7 @@
       "published": "Thu, 03 Dec 2026 23:53:06 +0000",
       "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
       "published_utc": "2026-12-03T23:53:06+00:00",
-      "age_hours": 276.1,
+      "age_hours": 294.1,
       "within_72h": false
     },
     {
@@ -7864,7 +8557,7 @@
       "published": "Thu, 03 Dec 2026 23:41:53 +0000",
       "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
       "published_utc": "2026-12-03T23:41:53+00:00",
-      "age_hours": 276.3,
+      "age_hours": 294.3,
       "within_72h": false
     },
     {
@@ -7908,7 +8601,7 @@
       "published": "Thu, 03 Dec 2026 21:38:30 +0000",
       "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
       "published_utc": "2026-12-03T21:38:30+00:00",
-      "age_hours": 278.4,
+      "age_hours": 296.3,
       "within_72h": false
     },
     {
@@ -7996,7 +8689,7 @@
       "published": "Thu, 03 Dec 2026 18:39:06 +0000",
       "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
       "published_utc": "2026-12-03T18:39:06+00:00",
-      "age_hours": 281.4,
+      "age_hours": 299.3,
       "within_72h": false
     },
     {
@@ -8007,7 +8700,7 @@
       "published": "Thu, 03 Dec 2026 18:00:00 +0000",
       "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
       "published_utc": "2026-12-03T18:00:00+00:00",
-      "age_hours": 282.0,
+      "age_hours": 300.0,
       "within_72h": false
     },
     {
@@ -8029,7 +8722,7 @@
       "published": "Thu, 03 Dec 2026 17:43:50 +0000",
       "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, […]",
       "published_utc": "2026-12-03T17:43:50+00:00",
-      "age_hours": 282.3,
+      "age_hours": 300.2,
       "within_72h": false
     },
     {
@@ -8073,7 +8766,7 @@
       "published": "Thu, 03 Dec 2026 17:00:00 +0000",
       "summary": "Here are Google’s latest AI updates from November 2026",
       "published_utc": "2026-12-03T17:00:00+00:00",
-      "age_hours": 283.0,
+      "age_hours": 301.0,
       "within_72h": false
     },
     {
@@ -8161,7 +8854,7 @@
       "published": "Thu, 03 Dec 2026 16:00:33 +0000",
       "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]",
       "published_utc": "2026-12-03T16:00:33+00:00",
-      "age_hours": 284.0,
+      "age_hours": 301.9,
       "within_72h": false
     },
     {
@@ -8271,7 +8964,7 @@
       "published": "Thu, 03 Dec 2026 14:00:00 GMT",
       "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
       "published_utc": "2026-12-03T14:00:00+00:00",
-      "age_hours": 286.0,
+      "age_hours": 304.0,
       "within_72h": false
     },
     {
@@ -8282,7 +8975,7 @@
       "published": "Thu, 03 Dec 2026 14:00:00 +0000",
       "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
       "published_utc": "2026-12-03T14:00:00+00:00",
-      "age_hours": 286.0,
+      "age_hours": 304.0,
       "within_72h": false
     },
     {
@@ -8293,7 +8986,7 @@
       "published": "Thu, 03 Dec 2026 12:00:00 GMT",
       "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
       "published_utc": "2026-12-03T12:00:00+00:00",
-      "age_hours": 288.0,
+      "age_hours": 306.0,
       "within_72h": false
     },
     {
@@ -8315,7 +9008,7 @@
       "published": "Thu, 03 Dec 2026 08:00:00 GMT",
       "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
       "published_utc": "2026-12-03T08:00:00+00:00",
-      "age_hours": 292.0,
+      "age_hours": 310.0,
       "within_72h": false
     },
     {
@@ -8348,7 +9041,7 @@
       "published": "Wed, 02 Dec 2026 21:58:18 +0000",
       "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
       "published_utc": "2026-12-02T21:58:18+00:00",
-      "age_hours": 302.0,
+      "age_hours": 320.0,
       "within_72h": false
     },
     {
@@ -8381,7 +9074,7 @@
       "published": "Wed, 02 Dec 2026 20:00:00 GMT",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "published_utc": "2026-12-02T20:00:00+00:00",
-      "age_hours": 304.0,
+      "age_hours": 322.0,
       "within_72h": false
     },
     {
@@ -8436,7 +9129,7 @@
       "published": "Wed, 02 Dec 2026 19:21:36 +0000",
       "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
       "published_utc": "2026-12-02T19:21:36+00:00",
-      "age_hours": 304.6,
+      "age_hours": 322.6,
       "within_72h": false
     },
     {
@@ -8480,7 +9173,7 @@
       "published": "Wed, 02 Dec 2026 15:06:47 GMT",
       "summary": "",
       "published_utc": "2026-12-02T15:06:47+00:00",
-      "age_hours": 308.9,
+      "age_hours": 326.8,
       "within_72h": false
     },
     {
@@ -8546,7 +9239,7 @@
       "published": "Wed, 02 Dec 2026 01:19:00 +0000",
       "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
       "published_utc": "2026-12-02T01:19:00+00:00",
-      "age_hours": 322.7,
+      "age_hours": 340.6,
       "within_72h": false
     },
     {
@@ -8601,7 +9294,7 @@
       "published": "Wed, 02 Dec 2026 00:00:00 GMT",
       "summary": "",
       "published_utc": "2026-12-02T00:00:00+00:00",
-      "age_hours": 324.0,
+      "age_hours": 342.0,
       "within_72h": false
     },
     {
@@ -8612,7 +9305,7 @@
       "published": "Tue, 01 Dec 2026 23:13:57 +0000",
       "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
       "published_utc": "2026-12-01T23:13:57+00:00",
-      "age_hours": 324.8,
+      "age_hours": 342.7,
       "within_72h": false
     },
     {
@@ -8623,7 +9316,7 @@
       "published": "Tue, 01 Dec 2026 22:23:50 +0000",
       "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
       "published_utc": "2026-12-01T22:23:50+00:00",
-      "age_hours": 325.6,
+      "age_hours": 343.6,
       "within_72h": false
     },
     {
@@ -8634,7 +9327,7 @@
       "published": "Tue, 01 Dec 2026 22:12:59 +0000",
       "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
       "published_utc": "2026-12-01T22:12:59+00:00",
-      "age_hours": 325.8,
+      "age_hours": 343.7,
       "within_72h": false
     },
     {
@@ -8667,7 +9360,7 @@
       "published": "Tue, 01 Dec 2026 18:00:22 +0000",
       "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
       "published_utc": "2026-12-01T18:00:22+00:00",
-      "age_hours": 330.0,
+      "age_hours": 347.9,
       "within_72h": false
     },
     {
@@ -8678,7 +9371,7 @@
       "published": "Tue, 01 Dec 2026 17:01:46 +0000",
       "summary": "",
       "published_utc": "2026-12-01T17:01:46+00:00",
-      "age_hours": 331.0,
+      "age_hours": 348.9,
       "within_72h": false
     },
     {
@@ -8689,7 +9382,7 @@
       "published": "Tue, 01 Dec 2026 16:58:29 +0000",
       "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
       "published_utc": "2026-12-01T16:58:29+00:00",
-      "age_hours": 331.0,
+      "age_hours": 349.0,
       "within_72h": false
     },
     {
@@ -8722,7 +9415,7 @@
       "published": "Tue, 01 Dec 2026 10:00:52 +0000",
       "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
       "published_utc": "2026-12-01T10:00:52+00:00",
-      "age_hours": 338.0,
+      "age_hours": 355.9,
       "within_72h": false
     },
     {
@@ -8733,7 +9426,7 @@
       "published": "Tue, 01 Dec 2026 10:00:47 +0000",
       "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
       "published_utc": "2026-12-01T10:00:47+00:00",
-      "age_hours": 338.0,
+      "age_hours": 355.9,
       "within_72h": false
     },
     {
@@ -8744,7 +9437,7 @@
       "published": "Tue, 01 Dec 2026 10:00:31 +0000",
       "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed […]",
       "published_utc": "2026-12-01T10:00:31+00:00",
-      "age_hours": 338.0,
+      "age_hours": 355.9,
       "within_72h": false
     },
     {
@@ -8821,7 +9514,7 @@
       "published": "Mon, 30 Nov 2026 22:15:02 GMT",
       "summary": "",
       "published_utc": "2026-11-30T22:15:02+00:00",
-      "age_hours": 349.8,
+      "age_hours": 367.7,
       "within_72h": false
     },
     {
@@ -8876,7 +9569,7 @@
       "published": "Mon, 30 Nov 2026 17:00:00 +0000",
       "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
       "published_utc": "2026-11-30T17:00:00+00:00",
-      "age_hours": 355.0,
+      "age_hours": 373.0,
       "within_72h": false
     },
     {
@@ -8887,7 +9580,7 @@
       "published": "Mon, 30 Nov 2026 15:10:01 GMT",
       "summary": "",
       "published_utc": "2026-11-30T15:10:01+00:00",
-      "age_hours": 356.8,
+      "age_hours": 374.8,
       "within_72h": false
     },
     {
@@ -8898,7 +9591,7 @@
       "published": "Mon, 30 Nov 2026 15:00:00 +0000",
       "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
       "published_utc": "2026-11-30T15:00:00+00:00",
-      "age_hours": 357.0,
+      "age_hours": 375.0,
       "within_72h": false
     },
     {
@@ -8931,7 +9624,7 @@
       "published": "Mon, 30 Nov 2026 11:16:32 GMT",
       "summary": "",
       "published_utc": "2026-11-30T11:16:32+00:00",
-      "age_hours": 360.7,
+      "age_hours": 378.7,
       "within_72h": false
     },
     {
@@ -8975,7 +9668,7 @@
       "published": "Sat, 28 Nov 2026 00:00:00 GMT",
       "summary": "",
       "published_utc": "2026-11-28T00:00:00+00:00",
-      "age_hours": 420.0,
+      "age_hours": 438.0,
       "within_72h": false
     },
     {
@@ -8986,7 +9679,7 @@
       "published": "Fri, 27 Nov 2026 00:00:00 GMT",
       "summary": "",
       "published_utc": "2026-11-27T00:00:00+00:00",
-      "age_hours": 444.0,
+      "age_hours": 462.0,
       "within_72h": false
     },
     {
@@ -8997,7 +9690,7 @@
       "published": "Thu, 26 Nov 2026 11:37:17 GMT",
       "summary": "",
       "published_utc": "2026-11-26T11:37:17+00:00",
-      "age_hours": 456.4,
+      "age_hours": 474.3,
       "within_72h": false
     },
     {
@@ -9008,7 +9701,7 @@
       "published": "Thu, 26 Nov 2026 00:00:00 GMT",
       "summary": "",
       "published_utc": "2026-11-26T00:00:00+00:00",
-      "age_hours": 468.0,
+      "age_hours": 486.0,
       "within_72h": false
     },
     {
@@ -9041,7 +9734,7 @@
       "published": "Wed, 25 Nov 2026 00:00:00 GMT",
       "summary": "",
       "published_utc": "2026-11-25T00:00:00+00:00",
-      "age_hours": 492.0,
+      "age_hours": 510.0,
       "within_72h": false
     },
     {
@@ -9085,7 +9778,7 @@
       "published": "Tue, 24 Nov 2026 16:00:00 +0000",
       "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
       "published_utc": "2026-11-24T16:00:00+00:00",
-      "age_hours": 500.0,
+      "age_hours": 518.0,
       "within_72h": false
     },
     {
@@ -9107,7 +9800,7 @@
       "published": "Tue, 24 Nov 2026 13:07:53 +0000",
       "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
       "published_utc": "2026-11-24T13:07:53+00:00",
-      "age_hours": 502.9,
+      "age_hours": 520.8,
       "within_72h": false
     },
     {
@@ -9217,7 +9910,7 @@
       "published": "Mon, 23 Nov 2026 17:00:00 +0000",
       "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
       "published_utc": "2026-11-23T17:00:00+00:00",
-      "age_hours": 523.0,
+      "age_hours": 541.0,
       "within_72h": false
     },
     {
@@ -9228,7 +9921,7 @@
       "published": "Mon, 23 Nov 2026 16:59:40 +0000",
       "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
       "published_utc": "2026-11-23T16:59:40+00:00",
-      "age_hours": 523.0,
+      "age_hours": 541.0,
       "within_72h": false
     },
     {
@@ -9283,7 +9976,7 @@
       "published": "Mon, 23 Nov 2026 00:00:00 GMT",
       "summary": "",
       "published_utc": "2026-11-23T00:00:00+00:00",
-      "age_hours": 540.0,
+      "age_hours": 558.0,
       "within_72h": false
     },
     {
@@ -9459,7 +10152,7 @@
       "published": "Fri, 20 Nov 2026 00:00:00 GMT",
       "summary": "",
       "published_utc": "2026-11-20T00:00:00+00:00",
-      "age_hours": 612.0,
+      "age_hours": 630.0,
       "within_72h": false
     },
     {
@@ -9470,7 +10163,7 @@
       "published": "Fri, 20 Nov 2026 00:00:00 GMT",
       "summary": "",
       "published_utc": "2026-11-20T00:00:00+00:00",
-      "age_hours": 612.0,
+      "age_hours": 630.0,
       "within_72h": false
     },
     {
@@ -9646,7 +10339,7 @@
       "published": "Wed, 18 Nov 2026 21:35:43 +0000",
       "summary": "",
       "published_utc": "2026-11-18T21:35:43+00:00",
-      "age_hours": 638.4,
+      "age_hours": 656.4,
       "within_72h": false
     },
     {
@@ -9657,7 +10350,7 @@
       "published": "Wed, 18 Nov 2026 21:35:43 +0000",
       "summary": "",
       "published_utc": "2026-11-18T21:35:43+00:00",
-      "age_hours": 638.4,
+      "age_hours": 656.4,
       "within_72h": false
     },
     {
@@ -9690,7 +10383,7 @@
       "published": "Wed, 18 Nov 2026 18:13:42 +0000",
       "summary": "",
       "published_utc": "2026-11-18T18:13:42+00:00",
-      "age_hours": 641.8,
+      "age_hours": 659.7,
       "within_72h": false
     },
     {
@@ -9800,7 +10493,7 @@
       "published": "Thu, 12 Nov 2026 18:00:50 +0000",
       "summary": "",
       "published_utc": "2026-11-12T18:00:50+00:00",
-      "age_hours": 786.0,
+      "age_hours": 803.9,
       "within_72h": false
     },
     {
@@ -9855,7 +10548,7 @@
       "published": "Wed, 11 Nov 2026 15:00:15 +0000",
       "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
       "published_utc": "2026-11-11T15:00:15+00:00",
-      "age_hours": 813.0,
+      "age_hours": 831.0,
       "within_72h": false
     },
     {
@@ -9921,7 +10614,7 @@
       "published": "Tue, 10 Nov 2026 16:03:47 +0000",
       "summary": "",
       "published_utc": "2026-11-10T16:03:47+00:00",
-      "age_hours": 835.9,
+      "age_hours": 853.9,
       "within_72h": false
     },
     {
@@ -9954,7 +10647,7 @@
       "published": "Tue, 10 Nov 2026 12:02:28 +0000",
       "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
       "published_utc": "2026-11-10T12:02:28+00:00",
-      "age_hours": 840.0,
+      "age_hours": 857.9,
       "within_72h": false
     },
     {
@@ -9965,7 +10658,7 @@
       "published": "Tue, 10 Nov 2026 11:13:04 +0000",
       "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
       "published_utc": "2026-11-10T11:13:04+00:00",
-      "age_hours": 840.8,
+      "age_hours": 858.7,
       "within_72h": false
     },
     {
@@ -9998,7 +10691,7 @@
       "published": "Mon, 09 Nov 2026 19:51:47 +0000",
       "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
       "published_utc": "2026-11-09T19:51:47+00:00",
-      "age_hours": 856.1,
+      "age_hours": 874.1,
       "within_72h": false
     },
     {
@@ -10020,7 +10713,7 @@
       "published": "Thu, 05 Nov 2026 17:05:16 +0000",
       "summary": "",
       "published_utc": "2026-11-05T17:05:16+00:00",
-      "age_hours": 954.9,
+      "age_hours": 972.9,
       "within_72h": false
     },
     {
@@ -10042,7 +10735,7 @@
       "published": "Tue, 03 Nov 2026 17:01:49 +0000",
       "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
       "published_utc": "2026-11-03T17:01:49+00:00",
-      "age_hours": 1003.0,
+      "age_hours": 1020.9,
       "within_72h": false
     },
     {
@@ -10053,7 +10746,7 @@
       "published": "Fri, 30 Oct 2026 14:18:30 +0000",
       "summary": "Google DeepMind and UK government work together to reduce planning assessment times",
       "published_utc": "2026-10-30T14:18:30+00:00",
-      "age_hours": 1101.7,
+      "age_hours": 1119.6,
       "within_72h": false
     },
     {
@@ -10064,7 +10757,7 @@
       "published": "Wed, 28 Oct 2026 17:00:58 +0000",
       "summary": "",
       "published_utc": "2026-10-28T17:00:58+00:00",
-      "age_hours": 1147.0,
+      "age_hours": 1164.9,
       "within_72h": false
     },
     {
@@ -10075,7 +10768,7 @@
       "published": "Tue, 27 Oct 2026 16:01:38 +0000",
       "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
       "published_utc": "2026-10-27T16:01:38+00:00",
-      "age_hours": 1172.0,
+      "age_hours": 1189.9,
       "within_72h": false
     },
     {
@@ -10086,7 +10779,7 @@
       "published": "Thu, 22 Oct 2026 14:30:24 +0000",
       "summary": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
       "published_utc": "2026-10-22T14:30:24+00:00",
-      "age_hours": 1293.5,
+      "age_hours": 1311.4,
       "within_72h": false
     },
     {
@@ -10097,7 +10790,7 @@
       "published": "Thu, 15 Oct 2026 16:08:03 +0000",
       "summary": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
       "published_utc": "2026-10-15T16:08:03+00:00",
-      "age_hours": 1459.9,
+      "age_hours": 1477.8,
       "within_72h": false
     },
     {
@@ -10119,7 +10812,7 @@
       "published": "Wed, 14 Oct 2026 02:00:14 +0000",
       "summary": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
       "published_utc": "2026-10-14T02:00:14+00:00",
-      "age_hours": 1498.0,
+      "age_hours": 1516.0,
       "within_72h": false
     },
     {
@@ -10130,7 +10823,7 @@
       "published": "Tue, 13 Oct 2026 19:43:07 +0000",
       "summary": "",
       "published_utc": "2026-10-13T19:43:07+00:00",
-      "age_hours": 1504.3,
+      "age_hours": 1522.2,
       "within_72h": false
     },
     {
@@ -10141,7 +10834,7 @@
       "published": "Tue, 13 Oct 2026 16:01:58 +0000",
       "summary": "",
       "published_utc": "2026-10-13T16:01:58+00:00",
-      "age_hours": 1508.0,
+      "age_hours": 1525.9,
       "within_72h": false
     },
     {
