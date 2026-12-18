@@ -1,26 +1,66 @@
 {
-  "generated_at": "2026-12-18T11:39:24.294132+00:00",
+  "generated_at": "2026-12-18T16:57:56.563869+00:00",
   "source_mode": "publisher_website_rss_separate_from_instagram",
   "publishing_enabled": false,
-  "count": 36,
+  "count": 24,
   "errors": [
     {
       "publisher": "DW Persian",
       "error": "syntax error: line 1, column 0"
+    },
+    {
+      "publisher": "ISNA",
+      "error": "HTTPSConnectionPool(host='www.isna.ir', port=443): Read timed out. (read timeout=10)"
     }
   ],
   "items": [
     {
       "publisher": "BBC Persian",
       "source_mode": "publisher_website_rss",
-      "title": "عراقچی: در حال مذاکره نیستیم چون آمریکا به تحریم و محاصره دل بسته و کاخ‌سفید آشفته است",
-      "description": "عباس عراقچی گفته در حال حاضر مذاکرات فعالی میان تهران و واشنگتن در جریان نیست اما میانجی‌گران در تلاش برای گشایش و فعال کردن دیپلماسی هستند. وزیرخارجه ایران علت این وضعیت را تمرکز کاخ‌سفید بر محاصره و تحریم ایران و همچنین شرایط متاثر از انتخابات میان دوره‌ای کنگره دانسته که به گفته او موجب آشفتگی در کاخ‌سفید شده است. کنگره آمریکا با رای قاطع و تاریخی وتوی دونالد ترامپ در ارتباط با اسناد اپستین را لغو کرد.",
+      "title": "وزیر خارجه بریتانیا: جنگ با ایران باید در آغاز سال نو میلادی پایان یابد",
+      "description": "اد میلیبند، وزیر خارجه بریتانیا، امروز در نشست برلین گفت جنگ با ایران باید در آغاز سال ۲۰۲۷ پایان یابد. او با اشاره به پیامدهای اقتصادی این جنگ برای مردم بریتانیا و دیگر نقاط جهان گفت که تنها راه‌حل این بحران دیپلماسی است و پایان دیپلماتیک جنگ به سود جهان و ایران است. آقای میلیبند تاکید کرد که  تمامی متحدانی که امروز در نشست برلین گرد هم آمده‌اند، برای دستیابی به این هدف تلاش خواهند کرد. اجلاس برلین با شرکت وزیران خارجه چهار کشور اروپایی شامل بریتانیا، آلمان، فرانسه و ایتالیا و همچنین وزیران خارجه ترکیه، پاکستان، مصر و عربستان سعودی در حال برگزاری است.",
       "article_url": "https://www.bbc.co.uk/persian/live/cq98xxkp71z5t?at_medium=RSS&at_campaign=rss",
-      "media_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0b5/live/87f317e0-fa71-11f1-857b-116d6e26972c.jpg",
+      "media_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21eb/live/2bcbed80-fb01-11f1-b462-6bbda1ac84cb.jpg",
       "published_at": "",
       "published_at_utc": null,
       "published_at_tehran": null,
-      "collected_at": "2026-12-18T11:39:19.500366+00:00"
+      "collected_at": "2026-12-18T16:57:43.993428+00:00"
+    },
+    {
+      "publisher": "BBC Persian",
+      "source_mode": "publisher_website_rss",
+      "title": "تیراندازی در نماز جمعه حاجی‌آباد در زیرکوه چهار کشته و شماری مجروح برجای گذاشت",
+      "description": "در پی تیراندازی پس از برگزاری نماز جمعه در شهر حاجی‌آباد، مرکز شهرستان زیرکوه در استان خراسان جنوبی، چهار نفر کشته و ۱۰ نفر دیگر زخمی شدند. علی امینی، فرماندار زیرکوه، گفته است که  فرد ضارب پس از پایان نماز جمعه به سوی نمازگزاران تیراندازی کرده است.",
+      "article_url": "https://www.bbc.com/persian/articles/cm62p23p0p0qo?at_medium=RSS&at_campaign=rss",
+      "media_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/880d/live/e615a7f0-faf0-11f1-857b-116d6e26972c.jpg",
+      "published_at": "Fri, 18 Dec 2026 15:35:20 GMT",
+      "published_at_utc": "2026-12-18T15:35:20+00:00",
+      "published_at_tehran": "2026-12-18T19:05:20+03:30",
+      "collected_at": "2026-12-18T16:57:44.001834+00:00"
+    },
+    {
+      "publisher": "BBC Persian",
+      "source_mode": "publisher_website_rss",
+      "title": "تحقیقات استرالیا پیرامون یهودستیزی؛ افزایش امکانات مبارزه با «تروریسم» نمی‌توانست مانع حمله در «بوندای» سیدنی شود",
+      "description": "کمیسیون سلطنتی استرالیا که برای بررسی «یهودستیزی» و در پی حمله ساحل بوندای تشکیل شده بود، اعلام کرد که اختصاص منابع بیشتر برای  «مقابله با تروریسم» نمی‌توانست مانع تیراندازی مرگبار در این مکان شود.",
+      "article_url": "https://www.bbc.com/persian/articles/cm5y1114wlvzo?at_medium=RSS&at_campaign=rss",
+      "media_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1f07/live/6e426cd0-face-11f1-b462-6bbda1ac84cb.jpg",
+      "published_at": "Fri, 18 Dec 2026 16:04:10 GMT",
+      "published_at_utc": "2026-12-18T16:04:10+00:00",
+      "published_at_tehran": "2026-12-18T19:34:10+03:30",
+      "collected_at": "2026-12-18T16:57:44.001890+00:00"
+    },
+    {
+      "publisher": "BBC Persian",
+      "source_mode": "publisher_website_rss",
+      "title": "لغو وتوی رئیس‌جمهور آمریکا توسط کنگره؛ ترامپ می‌گوید چیزی برای پنهان کردن ندارد",
+      "description": "پس از آنکه کنگره آمریکا رای به لغو وتوی رئیس‌جمهور این کشور برای انتشار اسناد بیشتری از پرونده جفری اپستین داد، دونالد ترامپ گفت که «چیزی برای پنهان کردن» ندارد.",
+      "article_url": "https://www.bbc.com/persian/articles/c69vwwvjp4j9o?at_medium=RSS&at_campaign=rss",
+      "media_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3020/live/ac7a1f70-fae7-11f1-a992-c729a2a68608.jpg",
+      "published_at": "Fri, 18 Dec 2026 14:50:56 GMT",
+      "published_at_utc": "2026-12-18T14:50:56+00:00",
+      "published_at_tehran": "2026-12-18T18:20:56+03:30",
+      "collected_at": "2026-12-18T16:57:44.001929+00:00"
     },
     {
       "publisher": "BBC Persian",
@@ -32,7 +72,7 @@
       "published_at": "Fri, 18 Dec 2026 08:51:04 GMT",
       "published_at_utc": "2026-12-18T08:51:04+00:00",
       "published_at_tehran": "2026-12-18T12:21:04+03:30",
-      "collected_at": "2026-12-18T11:39:19.509761+00:00"
+      "collected_at": "2026-12-18T16:57:44.001963+00:00"
     },
     {
       "publisher": "BBC Persian",
@@ -44,7 +84,7 @@
       "published_at": "Fri, 18 Dec 2026 07:56:03 GMT",
       "published_at_utc": "2026-12-18T07:56:03+00:00",
       "published_at_tehran": "2026-12-18T11:26:03+03:30",
-      "collected_at": "2026-12-18T11:39:19.509835+00:00"
+      "collected_at": "2026-12-18T16:57:44.001995+00:00"
     },
     {
       "publisher": "BBC Persian",
@@ -56,7 +96,7 @@
       "published_at": "Fri, 18 Dec 2026 07:01:51 GMT",
       "published_at_utc": "2026-12-18T07:01:51+00:00",
       "published_at_tehran": "2026-12-18T10:31:51+03:30",
-      "collected_at": "2026-12-18T11:39:19.509888+00:00"
+      "collected_at": "2026-12-18T16:57:44.002024+00:00"
     },
     {
       "publisher": "BBC Persian",
@@ -68,43 +108,7 @@
       "published_at": "Fri, 18 Dec 2026 01:33:57 GMT",
       "published_at_utc": "2026-12-18T01:33:57+00:00",
       "published_at_tehran": "2026-12-18T05:03:57+03:30",
-      "collected_at": "2026-12-18T11:39:19.510026+00:00"
-    },
-    {
-      "publisher": "BBC Persian",
-      "source_mode": "publisher_website_rss",
-      "title": "ام‌آی۵ چگونه طرح «ترور» منتسب به ایران را در لندن خنثی کرد؟",
-      "description": "مصطفی سپهوند، ۴۱ ساله، و فرهاد جوادی‌منش، ۴۶ ساله، به جرم کمک به سپاه پاسداران انقلاب اسلامی ایران در بریتانیا مجرم شناخته شدند.",
-      "article_url": "https://www.bbc.com/persian/articles/cv2d99z66j05o?at_medium=RSS&at_campaign=rss",
-      "media_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80bf/live/05c854a0-f8b5-11f1-906a-7134ca70d12f.jpg",
-      "published_at": "Thu, 17 Dec 2026 23:25:41 GMT",
-      "published_at_utc": "2026-12-17T23:25:41+00:00",
-      "published_at_tehran": "2026-12-18T02:55:41+03:30",
-      "collected_at": "2026-12-18T11:39:19.510081+00:00"
-    },
-    {
-      "publisher": "BBC Persian",
-      "source_mode": "publisher_website_rss",
-      "title": "با قاطع‌ترین رای کنگره علیه وتو ترامپ؛ لایحه دوم شفافیت اسناد اپیستین به قانون تبدیل شد",
-      "description": "سنای آمریکا با ۹۸ رای در مقابل یک رای، وتوی دونالد ترامپ، رئیس جمهور آمریکا علیه لایحه دوم شفافیت اسناد اپستین را لغو کرد. به این ترتیب این لایحه با وجود مخالفت رئیس‌جمهور آمریکا اکنون به قانون تبدیل شده است.",
-      "article_url": "https://www.bbc.com/persian/articles/ckr5gg8nrmg5o?at_medium=RSS&at_campaign=rss",
-      "media_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf55/live/a9963610-f9fa-11f1-8fa1-a54610e984de.jpg",
-      "published_at": "Thu, 17 Dec 2026 19:41:47 GMT",
-      "published_at_utc": "2026-12-17T19:41:47+00:00",
-      "published_at_tehran": "2026-12-17T23:11:47+03:30",
-      "collected_at": "2026-12-18T11:39:19.510139+00:00"
-    },
-    {
-      "publisher": "BBC Persian",
-      "source_mode": "publisher_website_rss",
-      "title": "نظرسنجی گالوپ در ایران؛ کاهش بی‌سابقه رضایت از حاکمان و اوج‌گیری خشم و نگرانی",
-      "description": "نظرسنجی گالوپ از افزایش کم‌سابقه نارضایتی ایرانیان حکایت دارد. بی‌بی‌سی فارسی در گفت‌وگو با کارشناسان، ابعاد تغییر افکار عمومی و چالش‌های سنجش آن در شرایط جنگ و سرکوب را بررسی کرده است.",
-      "article_url": "https://www.bbc.com/persian/articles/cmvg2qx12vxpo?at_medium=RSS&at_campaign=rss",
-      "media_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4780/live/b0f34460-f569-11f1-9834-4106e3e29939.jpg",
-      "published_at": "Thu, 17 Dec 2026 18:38:00 GMT",
-      "published_at_utc": "2026-12-17T18:38:00+00:00",
-      "published_at_tehran": "2026-12-17T22:08:00+03:30",
-      "collected_at": "2026-12-18T11:39:19.510185+00:00"
+      "collected_at": "2026-12-18T16:57:44.002052+00:00"
     },
     {
       "publisher": "BBC Persian",
@@ -116,19 +120,19 @@
       "published_at": "Thu, 17 Dec 2026 16:59:07 GMT",
       "published_at_utc": "2026-12-17T16:59:07+00:00",
       "published_at_tehran": "2026-12-17T20:29:07+03:30",
-      "collected_at": "2026-12-18T11:39:19.510233+00:00"
+      "collected_at": "2026-12-18T16:57:44.002097+00:00"
     },
     {
       "publisher": "BBC Persian",
       "source_mode": "publisher_website_rss",
-      "title": "آنچه گذشت؛ پزشکیان: در وقایع دی ماه مرتکب اشتباهات و غافلگیری‌ شدیم",
-      "description": "مسعود پزشکیان گفته دولت ۶۰ گروه دانشگاهی را مامور تحقیق درباره وقایع خونین دی ماه کرده و نتایج کار آنها نشان داده است که حکومت «در وقایع ۱۸ و ۱۹ دی مرتکب اشتباه‌ها و غافلگیری‌هایی» شده  اما «همه تقصیرها متوجه ما نبود.» دادگاهی در لندن دو مرد ایرانی را  به جرم جاسوسی برای سپاه پاسداران به ترتیب به ۹ سال و ۴ سال زندان محکوم کرد. کنگره آمریکا در رای گیری که آمار آن تاریخی عنوان شده وتوی دونالد ترامپ را رد کرد تا انتشار اسناد پرونده اپستین به قانون تبدیل شود.",
-      "article_url": "https://www.bbc.co.uk/persian/live/c6vg22x1x3g4t?at_medium=RSS&at_campaign=rss",
-      "media_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27c9/live/a0a4fb80-fa5f-11f1-b462-6bbda1ac84cb.jpg",
-      "published_at": "",
-      "published_at_utc": null,
-      "published_at_tehran": null,
-      "collected_at": "2026-12-18T11:39:19.510267+00:00"
+      "title": "نظرسنجی گالوپ در ایران؛ کاهش بی‌سابقه رضایت از حاکمان و اوج‌گیری خشم و نگرانی",
+      "description": "نظرسنجی گالوپ از افزایش کم‌سابقه نارضایتی ایرانیان حکایت دارد. بی‌بی‌سی فارسی در گفت‌وگو با کارشناسان، ابعاد تغییر افکار عمومی و چالش‌های سنجش آن در شرایط جنگ و سرکوب را بررسی کرده است.",
+      "article_url": "https://www.bbc.com/persian/articles/cmvg2qx12vxpo?at_medium=RSS&at_campaign=rss",
+      "media_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4780/live/b0f34460-f569-11f1-9834-4106e3e29939.jpg",
+      "published_at": "Thu, 17 Dec 2026 18:38:00 GMT",
+      "published_at_utc": "2026-12-17T18:38:00+00:00",
+      "published_at_tehran": "2026-12-17T22:08:00+03:30",
+      "collected_at": "2026-12-18T16:57:44.002126+00:00"
     },
     {
       "publisher": "BBC Persian",
@@ -140,7 +144,7 @@
       "published_at": "Thu, 17 Dec 2026 09:13:45 GMT",
       "published_at_utc": "2026-12-17T09:13:45+00:00",
       "published_at_tehran": "2026-12-17T12:43:45+03:30",
-      "collected_at": "2026-12-18T11:39:19.510312+00:00"
+      "collected_at": "2026-12-18T16:57:44.002152+00:00"
     },
     {
       "publisher": "BBC Persian",
@@ -152,295 +156,151 @@
       "published_at": "Thu, 17 Dec 2026 05:13:07 GMT",
       "published_at_utc": "2026-12-17T05:13:07+00:00",
       "published_at_tehran": "2026-12-17T08:43:07+03:30",
-      "collected_at": "2026-12-18T11:39:19.510356+00:00"
-    },
-    {
-      "publisher": "ISNA",
-      "source_mode": "publisher_website_rss",
-      "title": "کنگره بین‌المللی «وانا» در عراق برگزار شد",
-      "description": "با حمایت سازمان توسعه همکاری‌های علمی و فناورانه بین‌المللی پنجمین کنگره بین‌المللی WANA (غرب آسیا و شمال آفریقا) با محوریت سلول‌های بنیادی، پزشکی بازساختی، پزشکی تولیدمثل و درمان ناباروری در دانشگاه الزهرا عراق، در شهر کربلا برگزار شد.",
-      "article_url": "https://www.isna.ir/news/1405092718671/%DA%A9%D9%86%DA%AF%D8%B1%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D9%88%D8%A7%D9%86%D8%A7-%D8%AF%D8%B1-%D8%B9%D8%B1%D8%A7%D9%82-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D8%B4%D8%AF",
-      "media_url": "https://cdn.isna.ir/d/2026/12/18/4/64098269.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:40:00 GMT",
-      "published_at_utc": "2026-12-18T11:40:00+00:00",
-      "published_at_tehran": "2026-12-18T15:10:00+03:30",
-      "collected_at": "2026-12-18T11:39:23.338564+00:00"
-    },
-    {
-      "publisher": "ISNA",
-      "source_mode": "publisher_website_rss",
-      "title": "ترکیب استقلال و فجر سپاسی مشخص شد",
-      "description": "ترکیب استقلال و فجر سپاسی برای تقابل در هفته شانزدهم لیگ برتر اعلام شد.",
-      "article_url": "https://www.isna.ir/news/1405092718698/%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D9%81%D8%AC%D8%B1-%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C-%D9%85%D8%B4%D8%AE%D8%B5-%D8%B4%D8%AF",
-      "media_url": "https://cdn.isna.ir/d/2026/02/27/4/63763212.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:34:45 GMT",
-      "published_at_utc": "2026-12-18T11:34:45+00:00",
-      "published_at_tehran": "2026-12-18T15:04:45+03:30",
-      "collected_at": "2026-12-18T11:39:23.338632+00:00"
-    },
-    {
-      "publisher": "ISNA",
-      "source_mode": "publisher_website_rss",
-      "title": "تشییع پیکر یک شهید اقتدار در شیراز",
-      "description": "پیکر شهید پاسدار محمدجعفر انصاری‌نسب، از شهدای اقتدار استان فارس، پس از اقامه نماز جمعه شیراز در حرم مطهر حضرت شاهچراغ(ع) تشییع شد.",
-      "article_url": "https://www.isna.ir/news/1405092718697/%D8%AA%D8%B4%DB%8C%DB%8C%D8%B9-%D9%BE%DB%8C%DA%A9%D8%B1-%DB%8C%DA%A9-%D8%B4%D9%87%DB%8C%D8%AF-%D8%A7%D9%82%D8%AA%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2",
-      "media_url": "https://cdn.isna.ir/d/2026/09/19/4/63979510.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:33:39 GMT",
-      "published_at_utc": "2026-12-18T11:33:39+00:00",
-      "published_at_tehran": "2026-12-18T15:03:39+03:30",
-      "collected_at": "2026-12-18T11:39:23.338683+00:00"
-    },
-    {
-      "publisher": "ISNA",
-      "source_mode": "publisher_website_rss",
-      "title": "تدبیر رهبری، ایستادگی نیروهای مسلح و پشتیبانی مردم از عوامل اصلی عبور کشور از بحران‌ها",
-      "description": "امام جمعه موقت خرم‌آباد با تأکید بر ضرورت حفظ وحدت و انسجام ملی گفت: تدبیر رهبری، ایستادگی نیروهای مسلح و پشتیبانی مردم از عوامل اصلی عبور کشور از بحران‌ها و صیانت از استقلال و تمامیت ارضی ایران است.",
-      "article_url": "https://www.isna.ir/news/1405092718696/%D8%A7%D9%85%D8%A7%D9%85-%D8%AC%D9%85%D8%B9%D9%87-%D9%85%D9%88%D9%82%D8%AA-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF-%D9%88%D8%AD%D8%AF%D8%AA-%D9%85%D9%84%DB%8C-%D9%88-%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C-%D9%85%D8%B1%D8%AF%D9%85-%D8%B1%D9%85%D8%B2-%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D8%B2",
-      "media_url": "https://cdn.isna.ir/d/off/lorestan/2026/12/18/4/64098268.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:32:41 GMT",
-      "published_at_utc": "2026-12-18T11:32:41+00:00",
-      "published_at_tehran": "2026-12-18T15:02:41+03:30",
-      "collected_at": "2026-12-18T11:39:23.338779+00:00"
-    },
-    {
-      "publisher": "ISNA",
-      "source_mode": "publisher_website_rss",
-      "title": "امام جمعه قزوین:ولایت فقیه محور وحدت است",
-      "description": "امام جمعه قزوین گفت: ولایت فقیه محور وحدت است، ما با همه کسانی که زیر چتر ولایت فقیه و نظام مقدس جمهوری اسلامی قرار گرفته‌اند وحدت داریم و برادرانه با آن‌ها کار می‌کنیم، اما اگر کسی بخواهد در برابر این اصل اصیل نظام بایستد، با کسی تعارف نداریم و حاضر نیستیم به اسم وحدت، از اصول اساسی خود دست برداریم.",
-      "article_url": "https://www.isna.ir/news/1405092718695/%D8%A7%D9%85%D8%A7%D9%85-%D8%AC%D9%85%D8%B9%D9%87-%D9%82%D8%B2%D9%88%DB%8C%D9%86-%D9%88%D9%84%D8%A7%DB%8C%D8%AA-%D9%81%D9%82%DB%8C%D9%87-%D9%85%D8%AD%D9%88%D8%B1-%D9%88%D8%AD%D8%AF%D8%AA-%D8%A7%D8%B3%D8%AA",
-      "media_url": "https://cdn.isna.ir/d/off/qazvin/2025/10/03/4/63605920.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:31:46 GMT",
-      "published_at_utc": "2026-12-18T11:31:46+00:00",
-      "published_at_tehran": "2026-12-18T15:01:46+03:30",
-      "collected_at": "2026-12-18T11:39:23.338852+00:00"
-    },
-    {
-      "publisher": "ISNA",
-      "source_mode": "publisher_website_rss",
-      "title": "هر حرکت تفرقه‌آمیز، هدف دشمن است/ دعواهای سیاسی را برای وقتش بگذاریم",
-      "description": "نماینده ولی فقیه در استان و امام جمعه کرمان ضمن تاکید بر لزوم حفظ وحدت در شرایط کنونی، گفت: نباید با حرف، موضع و سخنمان انسجام ملی را مخدوش و تفرقه در بین مردم ایجاد کنیم. حتما حرکت تفرقه‌آمیز، هدف دشمن است. باید دعواهای سیاسی و جناحی را برای وقت خودش بگذاریم. انتخابات‌ها در پیش است و در آن زمان حرف بزنیم و انتقاد کنیم.",
-      "article_url": "https://www.isna.ir/news/1405092718693/%D8%A7%D9%85%D8%A7%D9%85-%D8%AC%D9%85%D8%B9%D9%87-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D9%87%D8%B1-%D8%AD%D8%B1%DA%A9%D8%AA-%D8%AA%D9%81%D8%B1%D9%82%D9%87-%D8%A2%D9%85%DB%8C%D8%B2-%D9%87%D8%AF%D9%81-%D8%AF%D8%B4%D9%85%D9%86-%D8%A7%D8%B3%D8%AA-%D8%AF%D8%B9%D9%88%D8%A7%D9%87%D8%A7%DB%8C-%D8%B3%DB%8C%D8%A7%D8%B3%DB%8C",
-      "media_url": "https://cdn.isna.ir/d/2026/12/18/4/64098281.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:30:13 GMT",
-      "published_at_utc": "2026-12-18T11:30:13+00:00",
-      "published_at_tehran": "2026-12-18T15:00:13+03:30",
-      "collected_at": "2026-12-18T11:39:23.338903+00:00"
-    },
-    {
-      "publisher": "ISNA",
-      "source_mode": "publisher_website_rss",
-      "title": "نتایج زنده هفته شانزدهم لیگ برتر فوتبال",
-      "description": "رقابت‌های هفته شانزدهم لیگ برتر با برگزاری چهار بازی پیگیری می‌شود.",
-      "article_url": "https://www.isna.ir/news/1405092718676/%D9%86%D8%AA%D8%A7%DB%8C%D8%AC-%D8%B2%D9%86%D8%AF%D9%87-%D9%87%D9%81%D8%AA%D9%87-%D8%B4%D8%A7%D9%86%D8%B2%D8%AF%D9%87%D9%85-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84",
-      "media_url": "https://cdn.isna.ir/d/2026/12/12/4/64090943.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:30:00 GMT",
-      "published_at_utc": "2026-12-18T11:30:00+00:00",
-      "published_at_tehran": "2026-12-18T15:00:00+03:30",
-      "collected_at": "2026-12-18T11:39:23.338950+00:00"
-    },
-    {
-      "publisher": "ISNA",
-      "source_mode": "publisher_website_rss",
-      "title": "دادستان بیرجند علت تیراندازی در شهرستان زیرکوه را تشریح کرد",
-      "description": "دادستان عمومی و انقلاب مرکز خراسان جنوبی گفت: انگیزه تیراندازی در حاجی‌آباد زیرکوه در دست بررسی است و تاکنون اختلالات روحی و روانی عامل حادثه اثبات نشده است.",
-      "article_url": "https://www.isna.ir/news/1405092718692/%D8%AF%D8%A7%D8%AF%D8%B3%D8%AA%D8%A7%D9%86-%D8%B9%D9%84%D8%AA-%D8%AA%DB%8C%D8%B1%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%D8%AF%D8%B1-%D8%AD%D8%A7%D8%AC%DB%8C-%D8%A2%D8%A8%D8%A7%D8%AF-%D8%B2%DB%8C%D8%B1%DA%A9%D9%88%D9%87-%D8%B1%D8%A7-%D8%AA%D8%B4%D8%B1%DB%8C%D8%AD-%DA%A9%D8%B1%D8%AF",
-      "media_url": "https://cdn.isna.ir/d/2026/12/18/4/64098280.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:28:49 GMT",
-      "published_at_utc": "2026-12-18T11:28:49+00:00",
-      "published_at_tehran": "2026-12-18T14:58:49+03:30",
-      "collected_at": "2026-12-18T11:39:23.338995+00:00"
-    },
-    {
-      "publisher": "ISNA",
-      "source_mode": "publisher_website_rss",
-      "title": "رانش زمین گسترده در پرو؛ ده‌ها خانه زیر گل‌ولای مدفون شد",
-      "description": "وقوع رانش زمین عظیم در پرو، تاکنون دست‌کم ۱۹ کشته و چندین مفقودی برجای گذاشته است.",
-      "article_url": "https://www.isna.ir/news/1405092718691/%D8%B1%D8%A7%D9%86%D8%B4-%D8%B2%D9%85%DB%8C%D9%86-%DA%AF%D8%B3%D8%AA%D8%B1%D8%AF%D9%87-%D8%AF%D8%B1-%D9%BE%D8%B1%D9%88-%D8%AF%D9%87-%D9%87%D8%A7-%D8%AE%D8%A7%D9%86%D9%87-%D8%B2%DB%8C%D8%B1-%DA%AF%D9%84-%D9%88%D9%84%D8%A7%DB%8C-%D9%85%D8%AF%D9%81%D9%88%D9%86-%D8%B4%D8%AF",
-      "media_url": "https://cdn.isna.ir/d/2025/08/05/4/63546378.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:28:46 GMT",
-      "published_at_utc": "2026-12-18T11:28:46+00:00",
-      "published_at_tehran": "2026-12-18T14:58:46+03:30",
-      "collected_at": "2026-12-18T11:39:23.339039+00:00"
-    },
-    {
-      "publisher": "ISNA",
-      "source_mode": "publisher_website_rss",
-      "title": "امام جمعه ایلام: ولایت فقیه دژ محکمی و تکیه‌گاه مردم‌سالاری است",
-      "description": "امام جمعه ایلام گفت: دشمنان هرگز نمی‌توانند اصل ولایت فقیه را در قانون اساسی و باور مردم تغییر دهند چرا که ملت آگاه ایران، ولایت فقیه را بزرگ‌ترین نعمت الهی، دژ محکم اقتدار و تکیه‌گاه مردم‌سالاری دینی می‌دانند.",
-      "article_url": "https://www.isna.ir/news/1405092718690/%D8%A7%D9%85%D8%A7%D9%85-%D8%AC%D9%85%D8%B9%D9%87-%D8%A7%DB%8C%D9%84%D8%A7%D9%85-%D9%88%D9%84%D8%A7%DB%8C%D8%AA-%D9%81%D9%82%DB%8C%D9%87-%D8%AF%DA%98-%D9%85%D8%AD%DA%A9%D9%85%DB%8C-%D9%88-%D8%AA%DA%A9%DB%8C%D9%87-%DA%AF%D8%A7%D9%87-%D9%85%D8%B1%D8%AF%D9%85-%D8%B3%D8%A7%D9%84%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
-      "media_url": "https://cdn.isna.ir/d/2026/10/09/4/64007988.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:27:24 GMT",
-      "published_at_utc": "2026-12-18T11:27:24+00:00",
-      "published_at_tehran": "2026-12-18T14:57:24+03:30",
-      "collected_at": "2026-12-18T11:39:23.339083+00:00"
-    },
-    {
-      "publisher": "ISNA",
-      "source_mode": "publisher_website_rss",
-      "title": "امام جمعه بندرعباس: فرهنگ دریاپایه باید محور برنامه‌های فرهنگی هرمزگان باشد",
-      "description": "نماینده ولی‌فقیه در هرمزگان با تأکید بر ضرورت پاسداشت هویت تاریخی و سبک زندگی مردم ساحل‌نشین گفت: فرهنگ دریاپایه و اخلاق دریانشینی باید به محور برنامه‌های فرهنگی استان تبدیل شود و جشنواره‌ها نیز با برجسته‌کردن سنت‌های اصیل و مفاخر هرمزگان، به تقویت اعتماد و مشارکت عمومی کمک کنند.",
-      "article_url": "https://www.isna.ir/news/1405092718689/%D8%A7%D9%85%D8%A7%D9%85-%D8%AC%D9%85%D8%B9%D9%87-%D8%A8%D9%86%D8%AF%D8%B1%D8%B9%D8%A8%D8%A7%D8%B3-%D9%81%D8%B1%D9%87%D9%86%DA%AF-%D8%AF%D8%B1%DB%8C%D8%A7%D9%BE%D8%A7%DB%8C%D9%87-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%85%D8%AD%D9%88%D8%B1-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C",
-      "media_url": "https://cdn.isna.ir/d/2026/08/21/4/63943458.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:27:09 GMT",
-      "published_at_utc": "2026-12-18T11:27:09+00:00",
-      "published_at_tehran": "2026-12-18T14:57:09+03:30",
-      "collected_at": "2026-12-18T11:39:23.339126+00:00"
-    },
-    {
-      "publisher": "ISNA",
-      "source_mode": "publisher_website_rss",
-      "title": "رقابت ۹۴۷ داوطلب در دو آزمون استخدامی جهاددانشگاهی خراسان جنوبی",
-      "description": "رئیس جهاددانشگاهی خراسان جنوبی از برگزاری دو آزمون استخدامی در روز جمعه ۲۷ آذرماه ۱۴۰۵ با حضور ۹۴۷ داوطلب در استان خبر داد.",
-      "article_url": "https://www.isna.ir/news/1405092718688/%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%DB%B9%DB%B4%DB%B7-%D8%AF%D8%A7%D9%88%D8%B7%D9%84%D8%A8-%D8%AF%D8%B1-%D8%AF%D9%88-%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%DB%8C-%D8%AC%D9%87%D8%A7%D8%AF%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87%DB%8C-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8%DB%8C",
-      "media_url": "https://cdn.isna.ir/d/2026/12/18/4/64098278.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:25:39 GMT",
-      "published_at_utc": "2026-12-18T11:25:39+00:00",
-      "published_at_tehran": "2026-12-18T14:55:39+03:30",
-      "collected_at": "2026-12-18T11:39:23.339167+00:00"
+      "collected_at": "2026-12-18T16:57:44.002179+00:00"
     },
     {
       "publisher": "IRNA",
       "source_mode": "publisher_website_rss",
-      "title": "امام جمعه کرمانشاه خواستار رفع موانع سرمایه‌گذاری در استان شد",
-      "description": "کرمانشاه - ایرنا - نماینده ولی فقیه در استان و امام جمعه کرمانشاه با اشاره به استقبال سرمایه‌گذاران از ظرفیت‌های معرفی‌شده استان در برنامه «ایران جان کرمانشاه ایران» از مدیران دستگاه‌های اجرایی  خواست با رفع موانع اداری و تسهیل صدور مجوزها، زمینه حضور و فعالیت سرمایه‌گذاران را فراهم کنند.",
-      "article_url": "https://www.irna.ir/news/86353208/%D8%A7%D9%85%D8%A7%D9%85-%D8%AC%D9%85%D8%B9%D9%87-%DA%A9%D8%B1%D9%85%D8%A7%D9%86%D8%B4%D8%A7%D9%87-%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1-%D8%B1%D9%81%D8%B9-%D9%85%D9%88%D8%A7%D9%86%D8%B9-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B4%D8%AF",
-      "media_url": "https://img9.irna.ir/d/r2/2025/06/20/4/171937673.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:38:27 GMT",
-      "published_at_utc": "2026-12-18T11:38:27+00:00",
-      "published_at_tehran": "2026-12-18T15:08:27+03:30",
-      "collected_at": "2026-12-18T11:39:24.293599+00:00"
+      "title": "رئیس اداره ارشاد شهرستان زیرکوه به شهادت رسید/پیام تسلیت وزیر فرهنگ",
+      "description": "تهران - ایرنا - حسین مالدار رئیس اداره فرهنگ و ارشاد اسلامی شهرستان زیرکوه استان خراسان جنوبی در پی جنایت تیراندازی در نماز جمعه این شهرستان به‌ شهادت رسید و وزیر فرهنگ و ارشاد اسلامی با انتشار پیامی شهادت او را تسلیت گفت.",
+      "article_url": "https://www.irna.ir/news/86353457/%D8%B1%D8%A6%DB%8C%D8%B3-%D8%A7%D8%AF%D8%A7%D8%B1%D9%87-%D8%A7%D8%B1%D8%B4%D8%A7%D8%AF-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%B2%DB%8C%D8%B1%DA%A9%D9%88%D9%87-%D8%A8%D9%87-%D8%B4%D9%87%D8%A7%D8%AF%D8%AA-%D8%B1%D8%B3%DB%8C%D8%AF-%D9%BE%DB%8C%D8%A7%D9%85-%D8%AA%D8%B3%D9%84%DB%8C%D8%AA-%D9%88%D8%B2%DB%8C%D8%B1",
+      "media_url": "https://img9.irna.ir/d/r2/2023/11/20/4/170748653.jpg",
+      "published_at": "Fri, 18 Dec 2026 16:56:33 GMT",
+      "published_at_utc": "2026-12-18T16:56:33+00:00",
+      "published_at_tehran": "2026-12-18T20:26:33+03:30",
+      "collected_at": "2026-12-18T16:57:56.563540+00:00"
     },
     {
       "publisher": "IRNA",
       "source_mode": "publisher_website_rss",
-      "title": "مقاومت ملت ایران محاسبات دشمن را برهم زد",
-      "description": "خرم‌آباد - ایرنا - امام جمعه موقت خرم‌آباد با اشاره به اهداف دشمن در جنگ با جمهوری اسلامی ایران گفت: ملت ایران با مقاومت و ایستادگی، دفاع از نیروهای مسلح و اطاعت از رهبری محاسبات دشمن را برهم زد.",
-      "article_url": "https://www.irna.ir/news/86353265/%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA-%D8%AF%D8%B4%D9%85%D9%86-%D8%B1%D8%A7-%D8%A8%D8%B1%D9%87%D9%85-%D8%B2%D8%AF",
-      "media_url": "https://img9.irna.ir/d/r2/2025/12/05/4/172536209.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:38:04 GMT",
-      "published_at_utc": "2026-12-18T11:38:04+00:00",
-      "published_at_tehran": "2026-12-18T15:08:04+03:30",
-      "collected_at": "2026-12-18T11:39:24.293671+00:00"
+      "title": "آیت الله خرازی تا پایان عمر بر حمایت از نهضت اسلامی استوار ماند",
+      "description": "قم - ایرنا -  مدیر حوزه های علمیه در پیامی با تسلیت ارتحال آیت الله سید محسن خرازی عضو فقید جامعه مدرسین حوزه علمیه قم، تاکید کرد: آن عالم ربانی تا پایان عمر بر صراط حمایت از نهضت اسلامی و اصل ولایت فقیه استوار ماند.",
+      "article_url": "https://www.irna.ir/news/86353463/%D8%A2%DB%8C%D8%AA-%D8%A7%D9%84%D9%84%D9%87-%D8%AE%D8%B1%D8%A7%D8%B2%DB%8C-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B9%D9%85%D8%B1-%D8%A8%D8%B1-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-%D9%86%D9%87%D8%B6%D8%AA-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%D8%B1-%D9%85%D8%A7%D9%86%D8%AF",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/18/4/173311395.jpg",
+      "published_at": "Fri, 18 Dec 2026 16:56:14 GMT",
+      "published_at_utc": "2026-12-18T16:56:14+00:00",
+      "published_at_tehran": "2026-12-18T20:26:14+03:30",
+      "collected_at": "2026-12-18T16:57:56.563585+00:00"
     },
     {
       "publisher": "IRNA",
       "source_mode": "publisher_website_rss",
-      "title": "امام جمعه زابل: مدیریت توزیع آب و کیفیت نان مطالبه جدی مردم این شهرستان است",
-      "description": "زابل - ایرنا - امام جمعه زابل، ضرورت مدیریت سیلاب پس از بارندگی‌های اخیر، توزیع عادلانه آب میان کشاورزان، جلوگیری از هدررفت منابع و نظارت جدی بر کیفیت نان تولیدی نانوایی‌ها را از مطالبات مردم این شهرستان برشمرد.",
-      "article_url": "https://www.irna.ir/news/86353271/%D8%A7%D9%85%D8%A7%D9%85-%D8%AC%D9%85%D8%B9%D9%87-%D8%B2%D8%A7%D8%A8%D9%84-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%AA%D9%88%D8%B2%DB%8C%D8%B9-%D8%A2%D8%A8-%D9%88-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D9%86%D8%A7%D9%86-%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D9%87-%D8%AC%D8%AF%DB%8C-%D9%85%D8%B1%D8%AF%D9%85-%D8%A7%DB%8C%D9%86",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/18/4/173310890.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:37:16 GMT",
-      "published_at_utc": "2026-12-18T11:37:16+00:00",
-      "published_at_tehran": "2026-12-18T15:07:16+03:30",
-      "collected_at": "2026-12-18T11:39:24.293722+00:00"
+      "title": "تاکید استاندار همدان بر آماده‌باش نیروهای عملیاتی و تسریع در برف‌روبی و بازگشایی مسیرها",
+      "description": "همدان-ایرنا- استاندار همدان در پی بارش برف و برودت هوا در تماس تلفنی با مدیران دستگاه های امدادی و خدمات رسان، آخرین وضعیت مسیرهای مواصلاتی، عملیات برف روبی و امدادرسانی به شهروندان و مسافران را جویا شد و بر آماده‌باش نیروهای عملیاتی و تسریع در برف‌روبی و بازگشایی مسیرها تاکید کرد.",
+      "article_url": "https://www.irna.ir/news/86353433/%D8%AA%D8%A7%DA%A9%DB%8C%D8%AF-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1-%D9%87%D9%85%D8%AF%D8%A7%D9%86-%D8%A8%D8%B1-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D9%86%DB%8C%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA%DB%8C-%D9%88-%D8%AA%D8%B3%D8%B1%DB%8C%D8%B9-%D8%AF%D8%B1",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/14/4/173301755.jpg",
+      "published_at": "Fri, 18 Dec 2026 16:55:36 GMT",
+      "published_at_utc": "2026-12-18T16:55:36+00:00",
+      "published_at_tehran": "2026-12-18T20:25:36+03:30",
+      "collected_at": "2026-12-18T16:57:56.563620+00:00"
     },
     {
       "publisher": "IRNA",
       "source_mode": "publisher_website_rss",
-      "title": "حماس: سامانه بارشی اخیر فاجعه انسانی در غزه را تشدید کرده است",
-      "description": "تهران- ایرنا- جنبش حماس با اشاره به جان‌باختن یک نوزاد فلسطینی بر اثر سرمای شدید و آب‌گرفتگی چادرهای آوارگان، خواستار اقدام فوری جامعه جهانی برای تأمین سرپناه و سوخت مورد نیاز ساکنان غزه شد.",
-      "article_url": "https://www.irna.ir/news/86353296/%D8%AD%D9%85%D8%A7%D8%B3-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D8%A8%D8%A7%D8%B1%D8%B4%DB%8C-%D8%A7%D8%AE%DB%8C%D8%B1-%D9%81%D8%A7%D8%AC%D8%B9%D9%87-%D8%A7%D9%86%D8%B3%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%BA%D8%B2%D9%87-%D8%B1%D8%A7-%D8%AA%D8%B4%D8%AF%DB%8C%D8%AF-%DA%A9%D8%B1%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
-      "media_url": "https://img9.irna.ir/d/r2/2026/10/06/4/173153197.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:36:59 GMT",
-      "published_at_utc": "2026-12-18T11:36:59+00:00",
-      "published_at_tehran": "2026-12-18T15:06:59+03:30",
-      "collected_at": "2026-12-18T11:39:24.293769+00:00"
+      "title": "نشست برلین پایان یافت/تاکید بر دیپلماسی و تکرار مطالبات غرب از ایران",
+      "description": "لندن - ایرنا - نشست هشت‌جانبه وزیران امور خارجه کشورهای اروپایی و منطقه در برلین در شرایطی پایان یافت که طرف‌های غربی ضمن تاکید بر ضرورت توسل به دیپلماسی برای پایان جنگ علیه ایران، بار دیگر مطالبات پیشین خود از تهران را تکرار کردند.",
+      "article_url": "https://www.irna.ir/news/86353472/%D9%86%D8%B4%D8%B3%D8%AA-%D8%A8%D8%B1%D9%84%DB%8C%D9%86-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%DB%8C%D8%A7%D9%81%D8%AA-%D8%AA%D8%A7%DA%A9%DB%8C%D8%AF-%D8%A8%D8%B1-%D8%AF%DB%8C%D9%BE%D9%84%D9%85%D8%A7%D8%B3%DB%8C-%D9%88-%D8%AA%DA%A9%D8%B1%D8%A7%D8%B1-%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA-%D8%BA%D8%B1%D8%A8-%D8%A7%D8%B2",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/18/4/173311400.jpg",
+      "published_at": "Fri, 18 Dec 2026 16:55:21 GMT",
+      "published_at_utc": "2026-12-18T16:55:21+00:00",
+      "published_at_tehran": "2026-12-18T20:25:21+03:30",
+      "collected_at": "2026-12-18T16:57:56.563652+00:00"
     },
     {
       "publisher": "IRNA",
       "source_mode": "publisher_website_rss",
-      "title": "استاندار اصفهان: ایرنا با روایت منصفانه واقعیت‌ها، امید و اعتماد عمومی را تقویت کند",
-      "description": "اصفهان - ایرنا - استاندار اصفهان با تأکید بر نقش رسانه‌ها در تقویت انسجام ملی و سرمایه اجتماعی گفت: خبرگزاری جمهوری اسلامی به‌عنوان یک شبکه رسانه‌ای سراسری و برخوردار از ظرفیت ارتباطی گسترده، می‌تواند با بازتاب منصفانه مشکلات، تبیین اقدامات و شنیدن صداهای گوناگون جامعه، به کاهش فاصله میان مردم و حاکمیت و تقویت امید عمومی کمک کند.",
-      "article_url": "https://www.irna.ir/news/86353127/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1%D9%86%D8%A7-%D8%A8%D8%A7-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D9%85%D9%86%D8%B5%D9%81%D8%A7%D9%86%D9%87-%D9%88%D8%A7%D9%82%D8%B9%DB%8C%D8%AA-%D9%87%D8%A7-%D8%A7%D9%85%DB%8C%D8%AF-%D9%88-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/18/4/173310710.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:36:07 GMT",
-      "published_at_utc": "2026-12-18T11:36:07+00:00",
-      "published_at_tehran": "2026-12-18T15:06:07+03:30",
-      "collected_at": "2026-12-18T11:39:24.293816+00:00"
+      "title": "تکمیل کریدورهای حمل‌ونقل نیازمند منابع مالی بخش خصوصی/ نرخ سود سرمایه‌گذاری بازنگری شود",
+      "description": "تهران - ایرنا - معاون برنامه‌ریزی شرکت ساخت و توسعه زیربناهای حمل‌ و نقل کشور با تاکید بر ضرورت استفاده از ظرفیت سرمایه‌گذاران بخش خصوصی برای تکمیل کریدورهای حمل‌ونقل گفت:  بازنگری نرخ سود سرمایه گذاری این بخش از الزامات تسریع در تکمیل زیرساخت‌ های حمل‌ و نقل کشور است.",
+      "article_url": "https://www.irna.ir/news/86353456/%D8%AA%DA%A9%D9%85%DB%8C%D9%84-%DA%A9%D8%B1%DB%8C%D8%AF%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D8%AD%D9%85%D9%84-%D9%88%D9%86%D9%82%D9%84-%D9%86%DB%8C%D8%A7%D8%B2%D9%85%D9%86%D8%AF-%D9%85%D9%86%D8%A7%D8%A8%D8%B9-%D9%85%D8%A7%D9%84%DB%8C-%D8%A8%D8%AE%D8%B4-%D8%AE%D8%B5%D9%88%D8%B5%DB%8C-%D9%86%D8%B1%D8%AE-%D8%B3%D9%88%D8%AF",
+      "media_url": "https://img9.irna.ir/d/r2/2021/12/17/4/169283531.jpg",
+      "published_at": "Fri, 18 Dec 2026 16:44:22 GMT",
+      "published_at_utc": "2026-12-18T16:44:22+00:00",
+      "published_at_tehran": "2026-12-18T20:14:22+03:30",
+      "collected_at": "2026-12-18T16:57:56.563680+00:00"
     },
     {
       "publisher": "IRNA",
       "source_mode": "publisher_website_rss",
-      "title": "درخشش تیم ۴ نفره دختران تهرانی در مسابقات قهرمانی تیمی ریاضیات جهان",
-      "description": "تهران ـ ایرنا ـ دختران تهرانی برای نخستین بار موفق به کسب همزمان نشان های قهرمانی و نایب قهرمانی در بخش انفرادی و جام قهرمانی در بخش تیمی این رقابت ها شدند.",
-      "article_url": "https://www.irna.ir/news/86353216/%D8%AF%D8%B1%D8%AE%D8%B4%D8%B4-%D8%AA%DB%8C%D9%85-%DB%B4-%D9%86%D9%81%D8%B1%D9%87-%D8%AF%D8%AE%D8%AA%D8%B1%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AA%DB%8C%D9%85%DB%8C-%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C%D8%A7%D8%AA",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/18/4/173310826.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:35:51 GMT",
-      "published_at_utc": "2026-12-18T11:35:51+00:00",
-      "published_at_tehran": "2026-12-18T15:05:51+03:30",
-      "collected_at": "2026-12-18T11:39:24.293860+00:00"
+      "title": "عضو کمیسیون اقتصادی: سوابق «بورد» نشان‌دهنده توان مدیریتی و تصمیم‌گیری اوست",
+      "description": "تهران- ایرنا- عضو کمیسیون اقتصادی مجلس با تاکید بر سوابق اجرایی و تخصصی حمید بورد در حوزه نفت، گاز و پتروشیمی، نگاه کلان و راهبردی و توان تصمیم‌گیری وی را از ویژگی‌های مدیریتی گزینه پیشنهادی وزارت نفت دانست و بر تجربه او در تعامل با مجموعه‌های سرمایه‌گذاری تأکید کرد.",
+      "article_url": "https://www.irna.ir/news/86350895/%D8%B9%D8%B6%D9%88-%DA%A9%D9%85%DB%8C%D8%B3%DB%8C%D9%88%D9%86-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D8%B3%D9%88%D8%A7%D8%A8%D9%82-%D8%A8%D9%88%D8%B1%D8%AF-%D9%86%D8%B4%D8%A7%D9%86-%D8%AF%D9%87%D9%86%D8%AF%D9%87-%D8%AA%D9%88%D8%A7%D9%86-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA%DB%8C-%D9%88-%D8%AA%D8%B5%D9%85%DB%8C%D9%85-%DA%AF%DB%8C%D8%B1%DB%8C",
+      "media_url": "https://img9.irna.ir/d/r2/2026/10/26/4/173198681.jpg",
+      "published_at": "Fri, 18 Dec 2026 16:40:00 GMT",
+      "published_at_utc": "2026-12-18T16:40:00+00:00",
+      "published_at_tehran": "2026-12-18T20:10:00+03:30",
+      "collected_at": "2026-12-18T16:57:56.563708+00:00"
     },
     {
       "publisher": "IRNA",
       "source_mode": "publisher_website_rss",
-      "title": "امام‌ جمعه سلماس: تقویت همدلی اجتماعی، مهمترین عامل صیانت از عزت و استقلال کشور است",
-      "description": "سلماس - ایرنا - امام‌ جمعه سلماس با تأکید بر ضرورت تقویت وحدت و انسجام ملی، هم‌افزایی حوزه و دانشگاه و حفظ روحیه مقاومت گفت: هوشیاری در برابر توطئه‌های دشمنان و تقویت همدلی اجتماعی، از مهم‌ترین عوامل صیانت از عزت و استقلال کشور است.",
-      "article_url": "https://www.irna.ir/news/86353295/%D8%A7%D9%85%D8%A7%D9%85-%D8%AC%D9%85%D8%B9%D9%87-%D8%B3%D9%84%D9%85%D8%A7%D8%B3-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%87%D9%85%D8%AF%D9%84%DB%8C-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C-%D9%85%D9%87%D9%85%D8%AA%D8%B1%DB%8C%D9%86-%D8%B9%D8%A7%D9%85%D9%84-%D8%B5%DB%8C%D8%A7%D9%86%D8%AA-%D8%A7%D8%B2",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/18/4/173310917.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:31:47 GMT",
-      "published_at_utc": "2026-12-18T11:31:47+00:00",
-      "published_at_tehran": "2026-12-18T15:01:47+03:30",
-      "collected_at": "2026-12-18T11:39:24.293905+00:00"
+      "title": "زاخارووا: جنگ‌افروزی اروپا با ادعای صلح در تضاد است/میزبانی مسکو از نشست دیپلماتیک عربی",
+      "description": "مسکو - ایرنا - سخنگوی وزارت امور خارجه روسیه با اشاره به گزارش‌ها درباره برنامه‌های اعلامی فرانسه و بلژیک برای اهدای ۲ فروند جنگنده میراژ و هشت فروند جنگنده اف-۱۶ به اوکراین گفت: این رویکرد جنگ‌افروزانه با تمایل اروپا برای داشتن جایگاه در میز مذاکرات حل‌وفصل این مناقشه در تضاد است.",
+      "article_url": "https://www.irna.ir/news/86353465/%D8%B2%D8%A7%D8%AE%D8%A7%D8%B1%D9%88%D9%88%D8%A7-%D8%AC%D9%86%DA%AF-%D8%A7%D9%81%D8%B1%D9%88%D8%B2%DB%8C-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%A8%D8%A7-%D8%A7%D8%AF%D8%B9%D8%A7%DB%8C-%D8%B5%D9%84%D8%AD-%D8%AF%D8%B1-%D8%AA%D8%B6%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA-%D9%85%DB%8C%D8%B2%D8%A8%D8%A7%D9%86%DB%8C-%D9%85%D8%B3%DA%A9%D9%88",
+      "media_url": "https://img9.irna.ir/d/r2/2026/10/08/4/173158397.jpg",
+      "published_at": "Fri, 18 Dec 2026 16:36:45 GMT",
+      "published_at_utc": "2026-12-18T16:36:45+00:00",
+      "published_at_tehran": "2026-12-18T20:06:45+03:30",
+      "collected_at": "2026-12-18T16:57:56.563735+00:00"
     },
     {
       "publisher": "IRNA",
       "source_mode": "publisher_website_rss",
-      "title": "هشتمین روز جشنواره موسیقی جوان چگونه گذشت؟/رسیدن به پویایی از استعدادیابی",
-      "description": "تهران- ایرنا- هشتمین روز از نوزدهمین جشنواره ملی موسیقی جوان با اجرای هنرمندان و نوازندگان در بخش‌های موسیقی گلستان، سازهای ویولنسل، کنترباس، پیانو و بخش‌ آواز با حضور و استقبال قابل توجه شرکت‌کنندگان و اساتید برگزار شد.",
-      "article_url": "https://www.irna.ir/news/86353183/%D9%87%D8%B4%D8%AA%D9%85%DB%8C%D9%86-%D8%B1%D9%88%D8%B2-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D8%AC%D9%88%D8%A7%D9%86-%DA%86%DA%AF%D9%88%D9%86%D9%87-%DA%AF%D8%B0%D8%B4%D8%AA-%D8%B1%D8%B3%DB%8C%D8%AF%D9%86-%D8%A8%D9%87-%D9%BE%D9%88%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/18/4/173310824.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:28:53 GMT",
-      "published_at_utc": "2026-12-18T11:28:53+00:00",
-      "published_at_tehran": "2026-12-18T14:58:53+03:30",
-      "collected_at": "2026-12-18T11:39:24.293949+00:00"
+      "title": "بیستمین جشنواره بین‌المللی «سینما حقیقت» در مشهد آغاز شد",
+      "description": "مشهد-ایرنا- نمایش ۱۷ فیلم (کوتاه، مستند، بلند) از بیستمین جشنواره بین‌المللی سینمای مستند ایران «سینما حقیقت» عصر جمعه در پردیس سینمایی مهر کوهسنگی مشهد آغاز شد.",
+      "article_url": "https://www.irna.ir/news/86353435/%D8%A8%DB%8C%D8%B3%D8%AA%D9%85%DB%8C%D9%86-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%D8%AD%D9%82%DB%8C%D9%82%D8%AA-%D8%AF%D8%B1-%D9%85%D8%B4%D9%87%D8%AF-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B4%D8%AF",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/18/4/173311358.jpg",
+      "published_at": "Fri, 18 Dec 2026 16:36:30 GMT",
+      "published_at_utc": "2026-12-18T16:36:30+00:00",
+      "published_at_tehran": "2026-12-18T20:06:30+03:30",
+      "collected_at": "2026-12-18T16:57:56.563762+00:00"
     },
     {
       "publisher": "IRNA",
       "source_mode": "publisher_website_rss",
-      "title": "لوح ثبت‌جهانی قلعه بالا به نماینده ایران تحویل شد",
-      "description": "تهران_ ایرنا_ دبیرکل سازمان جهانی گردشگری، لوح‌ ثبت‌جهانی روستا قلعه‌بالا در استان سمنان را در حاشیه سی‌وهشتمین نشست مشترک کمیسیون‌های شرق آسیا و اقیانوسیه و جنوب آسیا در کره‌جنوبی، به نماینده وزارت میراث‌فرهنگی، گردشگری و صنایع‌دستی تحویل داد.",
-      "article_url": "https://www.irna.ir/news/86353215/%D9%84%D9%88%D8%AD-%D8%AB%D8%A8%D8%AA-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D9%82%D9%84%D8%B9%D9%87-%D8%A8%D8%A7%D9%84%D8%A7-%D8%A8%D9%87-%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D8%AD%D9%88%DB%8C%D9%84-%D8%B4%D8%AF",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/18/4/173310831.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:27:24 GMT",
-      "published_at_utc": "2026-12-18T11:27:24+00:00",
-      "published_at_tehran": "2026-12-18T14:57:24+03:30",
-      "collected_at": "2026-12-18T11:39:24.293994+00:00"
+      "title": "مفقود شدن یک کودک در رودخانه بشار یاسوج",
+      "description": "یاسوج - ایرنا -رئیس اورژانس کهگیلویه و بویراحمد گفت: در پی واژگونی یک خودرو در رودخانه بشار یاسوج در محدوده پل دوم جنب ترمینال قدیم، یک مرد با وضعیت وخیم در بخش آی‌سی‌یو بستری شد و جست‌وجو برای یافتن دختر سه‌ساله مفقود همچنان ادامه دارد.",
+      "article_url": "https://www.irna.ir/news/86353459/%D9%85%D9%81%D9%82%D9%88%D8%AF-%D8%B4%D8%AF%D9%86-%DB%8C%DA%A9-%DA%A9%D9%88%D8%AF%DA%A9-%D8%AF%D8%B1-%D8%B1%D9%88%D8%AF%D8%AE%D8%A7%D9%86%D9%87-%D8%A8%D8%B4%D8%A7%D8%B1-%DB%8C%D8%A7%D8%B3%D9%88%D8%AC",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/18/4/173311381.jpg",
+      "published_at": "Fri, 18 Dec 2026 16:32:04 GMT",
+      "published_at_utc": "2026-12-18T16:32:04+00:00",
+      "published_at_tehran": "2026-12-18T20:02:04+03:30",
+      "collected_at": "2026-12-18T16:57:56.563787+00:00"
     },
     {
       "publisher": "IRNA",
       "source_mode": "publisher_website_rss",
-      "title": "اجرای «ناخدا جلال» در خانه تئاتر/پشت قاب «مرد سه هزار چهره» چه گذشت؟",
-      "description": "تهران- ایرنا- اجرای نمایش «ناخدا جلال» به کارگردانی عرفان زارعی در سالن استاد جوانمرد خانه تئاتر، انتشار فراخوان نخستین جشنواره «چهارسو»، نگاهی به تاریخ ایران باستان در موزه سینما و پخش پشت صحنه «مرد سه هزار چهره» از خبرهای امروز تئاتر، سینما و تلویزیون هستند.",
-      "article_url": "https://www.irna.ir/news/86353249/%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D9%86%D8%A7%D8%AE%D8%AF%D8%A7-%D8%AC%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D8%AE%D8%A7%D9%86%D9%87-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%D9%BE%D8%B4%D8%AA-%D9%82%D8%A7%D8%A8-%D9%85%D8%B1%D8%AF-%D8%B3%D9%87-%D9%87%D8%B2%D8%A7%D8%B1-%DA%86%D9%87%D8%B1%D9%87-%DA%86%D9%87",
-      "media_url": "https://img9.irna.ir/d/r2/2026/05/05/4/172846997.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:26:08 GMT",
-      "published_at_utc": "2026-12-18T11:26:08+00:00",
-      "published_at_tehran": "2026-12-18T14:56:08+03:30",
-      "collected_at": "2026-12-18T11:39:24.294039+00:00"
+      "title": "عراقچی خطاب به وزرای خارجه مصر و آلمان: اروپا رویکرد سازنده‌ای در قبال منطقه اتخاذ کند",
+      "description": "تهران-ایرنا- وزیر خارجه عراقچی در تماس تلفنی وزیران خارجه مصر و آلمان، درباره تحولات منطقه‌ای گفت‌وگو کرد و خواستار اصلاح رویکرد اروپا شد.",
+      "article_url": "https://www.irna.ir/news/86353464/%D8%B9%D8%B1%D8%A7%D9%82%DA%86%DB%8C-%D8%AE%D8%B7%D8%A7%D8%A8-%D8%A8%D9%87-%D9%88%D8%B2%D8%B1%D8%A7%DB%8C-%D8%AE%D8%A7%D8%B1%D8%AC%D9%87-%D9%85%D8%B5%D8%B1-%D9%88-%D8%A2%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%B1%D9%88%DB%8C%DA%A9%D8%B1%D8%AF-%D8%B3%D8%A7%D8%B2%D9%86%D8%AF%D9%87-%D8%A7%DB%8C",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/18/4/173311385.jpg",
+      "published_at": "Fri, 18 Dec 2026 16:27:22 GMT",
+      "published_at_utc": "2026-12-18T16:27:22+00:00",
+      "published_at_tehran": "2026-12-18T19:57:22+03:30",
+      "collected_at": "2026-12-18T16:57:56.563813+00:00"
     },
     {
       "publisher": "IRNA",
       "source_mode": "publisher_website_rss",
-      "title": "امام جمعه موقت آبادان: خون رهبر شهید موجب تقویت جایگاه ولایت فقیه شد",
-      "description": "آبادان - ایرنا - امام جمعه موقت آبادان گفت: خون رهبر شهید نه تنها موجب تضعیف اصل ولایت فقیه نشد بلکه این جایگاه را در جامعه اسلامی تقویت کرد.",
-      "article_url": "https://www.irna.ir/news/86353191/%D8%A7%D9%85%D8%A7%D9%85-%D8%AC%D9%85%D8%B9%D9%87-%D9%85%D9%88%D9%82%D8%AA-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86-%D8%AE%D9%88%D9%86-%D8%B1%D9%87%D8%A8%D8%B1-%D8%B4%D9%87%DB%8C%D8%AF-%D9%85%D9%88%D8%AC%D8%A8-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%AC%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D9%88%D9%84%D8%A7%DB%8C%D8%AA",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/18/4/173310815.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:25:59 GMT",
-      "published_at_utc": "2026-12-18T11:25:59+00:00",
-      "published_at_tehran": "2026-12-18T14:55:59+03:30",
-      "collected_at": "2026-12-18T11:39:24.294083+00:00"
+      "title": "اعلام عزای عمومی در زیرکوه در پی تیراندازی به نمازگزاران و جان‌باختن چهار نفر",
+      "description": "بیرجند - ایرنا - فرماندار شهرستان زیرکوه از اعلام عزای عمومی در این شهرستان در پی حادثه تیراندازی در محل برگزاری نماز جمعه شهر حاجی‌آباد و جان‌باختن چهار نفر از نمازگزاران خبر داد.",
+      "article_url": "https://www.irna.ir/news/86353444/%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B9%D8%B2%D8%A7%DB%8C-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D8%AF%D8%B1-%D8%B2%DB%8C%D8%B1%DA%A9%D9%88%D9%87-%D8%AF%D8%B1-%D9%BE%DB%8C-%D8%AA%DB%8C%D8%B1%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%D8%A8%D9%87-%D9%86%D9%85%D8%A7%D8%B2%DA%AF%D8%B2%D8%A7%D8%B1%D8%A7%D9%86-%D9%88-%D8%AC%D8%A7%D9%86-%D8%A8%D8%A7%D8%AE%D8%AA%D9%86",
+      "media_url": "https://img9.irna.ir/d/r2/2022/03/22/4/169550626.jpg",
+      "published_at": "Fri, 18 Dec 2026 16:27:08 GMT",
+      "published_at_utc": "2026-12-18T16:27:08+00:00",
+      "published_at_tehran": "2026-12-18T19:57:08+03:30",
+      "collected_at": "2026-12-18T16:57:56.563840+00:00"
     },
     {
       "publisher": "IRNA",
       "source_mode": "publisher_website_rss",
-      "title": "فرمانده نیروی زمینی ارتش: سرمایه انسانی ارتش از مهارت‌های متنوعی برخوردار است",
-      "description": "تهران-ایرنا- فرمانده نیروی زمینی ارتش بر ضرورت تداوم حرکت در مرزهای دانش تأکید کرد گفت: سرمایه انسانی ارتش، متدین، متعهد، برخوردار از مهارت‌های متنوع و همه‌فن‌حریف است.",
-      "article_url": "https://www.irna.ir/news/86353292/%D9%81%D8%B1%D9%85%D8%A7%D9%86%D8%AF%D9%87-%D9%86%DB%8C%D8%B1%D9%88%DB%8C-%D8%B2%D9%85%DB%8C%D9%86%DB%8C-%D8%A7%D8%B1%D8%AA%D8%B4-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%D8%A7%D9%86%D8%B3%D8%A7%D9%86%DB%8C-%D8%A7%D8%B1%D8%AA%D8%B4-%D8%A7%D8%B2-%D9%85%D9%87%D8%A7%D8%B1%D8%AA-%D9%87%D8%A7%DB%8C-%D9%85%D8%AA%D9%86%D9%88%D8%B9%DB%8C",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/18/4/173310902.jpg",
-      "published_at": "Fri, 18 Dec 2026 11:25:54 GMT",
-      "published_at_utc": "2026-12-18T11:25:54+00:00",
-      "published_at_tehran": "2026-12-18T14:55:54+03:30",
-      "collected_at": "2026-12-18T11:39:24.294128+00:00"
+      "title": "۵۹۰ کیلومتر از جاده های استان کرمانشاه  برف روبی شد",
+      "description": "کرمانشاه - ایرنا - مدیرکل راهداری و حمل‌ونقل جاده‌ای استان کرمانشاه با اشاره  به برف‌روبی ۵۹۰ کیلومترباند از محورهای مواصلاتی استان طی ۲۴ ساعت گذشته، گفت: با تلاش نیروهای راهداری، هم‌اکنون تمامی محورهای اصلی، شریانی و روستایی استان باز است و تردد در آن‌ها به‌صورت روان جریان دارد.",
+      "article_url": "https://www.irna.ir/news/86353368/%DB%B5%DB%B9%DB%B0-%DA%A9%DB%8C%D9%84%D9%88%D9%85%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%AC%D8%A7%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DA%A9%D8%B1%D9%85%D8%A7%D9%86%D8%B4%D8%A7%D9%87-%D8%A8%D8%B1%D9%81-%D8%B1%D9%88%D8%A8%DB%8C-%D8%B4%D8%AF",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/05/4/173286026.jpg",
+      "published_at": "Fri, 18 Dec 2026 16:23:43 GMT",
+      "published_at_utc": "2026-12-18T16:23:43+00:00",
+      "published_at_tehran": "2026-12-18T19:53:43+03:30",
+      "collected_at": "2026-12-18T16:57:56.563866+00:00"
     }
   ]
 }\n
