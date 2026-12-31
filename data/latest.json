@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T00:10:54.974306+00:00",
+  "generated_at": "2026-12-31T06:33:21.849194+00:00",
   "source_mode": "public_feeds_no_login",
   "publishing_enabled": false,
   "summary": {
@@ -18,7 +18,7 @@
       "new": 0,
       "ready": 0,
       "needs_media_url": 0,
-      "error": "https://openrss.org/feed/www.instagram.com/bbcpersian: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/bbcpersian: HTTP 500 | https://rsshub.app/instagram/2/user/bbcpersian: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/bbcpersian: ConnectTimeout: HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Max retries exceeded with url: /instagram/2/user/bbcpersian (Caused by ConnectTimeoutError(<HTTPSConnection(host='rsshub.rssforever.com', port=443) at 0x7f1059c48800>, 'Connection to rsshub.rssforever.com timed out. (connect timeout=10)'))"
+      "error": "https://openrss.org/feed/www.instagram.com/bbcpersian: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/bbcpersian: HTTP 500 | https://rsshub.app/instagram/2/user/bbcpersian: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/bbcpersian: HTTP 404"
     },
     "dw_persian": {
       "label": "DW Persian",
@@ -27,7 +27,7 @@
       "new": 0,
       "ready": 0,
       "needs_media_url": 0,
-      "error": "https://openrss.org/feed/www.instagram.com/dw_persian: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/dw_persian: HTTP 500 | https://rsshub.app/instagram/2/user/dw_persian: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/dw_persian: ConnectTimeout: HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Max retries exceeded with url: /instagram/2/user/dw_persian (Caused by ConnectTimeoutError(<HTTPSConnection(host='rsshub.rssforever.com', port=443) at 0x7f1059c48680>, 'Connection to rsshub.rssforever.com timed out. (connect timeout=10)'))"
+      "error": "https://openrss.org/feed/www.instagram.com/dw_persian: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/dw_persian: HTTP 500 | https://rsshub.app/instagram/2/user/dw_persian: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/dw_persian: HTTP 404"
     },
     "iranintltv": {
       "label": "Iran International",
@@ -36,7 +36,7 @@
       "new": 0,
       "ready": 0,
       "needs_media_url": 0,
-      "error": "https://openrss.org/feed/www.instagram.com/iranintltv: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/iranintltv: HTTP 500 | https://rsshub.app/instagram/2/user/iranintltv: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/iranintltv: ConnectTimeout: HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Max retries exceeded with url: /instagram/2/user/iranintltv (Caused by ConnectTimeoutError(<HTTPSConnection(host='rsshub.rssforever.com', port=443) at 0x7f1059c4a240>, 'Connection to rsshub.rssforever.com timed out. (connect timeout=10)'))"
+      "error": "https://openrss.org/feed/www.instagram.com/iranintltv: HTTP 429 | https://rsshub.cmyr.dev/instagram/2/user/iranintltv: HTTP 500 | https://rsshub.app/instagram/2/user/iranintltv: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/iranintltv: HTTP 404"
     },
     "isna.news": {
       "label": "ISNA",
@@ -45,7 +45,7 @@
       "new": 0,
       "ready": 0,
       "needs_media_url": 0,
-      "error": "https://openrss.org/feed/www.instagram.com/isna.news: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/isna.news: HTTP 500 | https://rsshub.app/instagram/2/user/isna.news: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/isna.news: ConnectTimeout: HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Max retries exceeded with url: /instagram/2/user/isna.news (Caused by ConnectTimeoutError(<HTTPSConnection(host='rsshub.rssforever.com', port=443) at 0x7f1059c4b9b0>, 'Connection to rsshub.rssforever.com timed out. (connect timeout=10)'))"
+      "error": "https://openrss.org/feed/www.instagram.com/isna.news: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/isna.news: HTTP 500 | https://rsshub.app/instagram/2/user/isna.news: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/isna.news: HTTP 404"
     },
     "irnanews1313": {
       "label": "IRNA",
@@ -54,29 +54,29 @@
       "new": 0,
       "ready": 0,
       "needs_media_url": 0,
-      "error": "https://openrss.org/feed/www.instagram.com/irnanews1313: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/irnanews1313: HTTP 500 | https://rsshub.app/instagram/2/user/irnanews1313: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/irnanews1313: ConnectTimeout: HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Max retries exceeded with url: /instagram/2/user/irnanews1313 (Caused by ConnectTimeoutError(<HTTPSConnection(host='rsshub.rssforever.com', port=443) at 0x7f1059c4b950>, 'Connection to rsshub.rssforever.com timed out. (connect timeout=10)'))"
+      "error": "https://openrss.org/feed/www.instagram.com/irnanews1313: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/irnanews1313: HTTP 500 | https://rsshub.app/instagram/2/user/irnanews1313: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/irnanews1313: HTTP 404"
     }
   },
   "errors": [
     {
       "account": "bbcpersian",
-      "error": "https://openrss.org/feed/www.instagram.com/bbcpersian: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/bbcpersian: HTTP 500 | https://rsshub.app/instagram/2/user/bbcpersian: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/bbcpersian: ConnectTimeout: HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Max retries exceeded with url: /instagram/2/user/bbcpersian (Caused by ConnectTimeoutError(<HTTPSConnection(host='rsshub.rssforever.com', port=443) at 0x7f1059c48800>, 'Connection to rsshub.rssforever.com timed out. (connect timeout=10)'))"
+      "error": "https://openrss.org/feed/www.instagram.com/bbcpersian: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/bbcpersian: HTTP 500 | https://rsshub.app/instagram/2/user/bbcpersian: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/bbcpersian: HTTP 404"
     },
     {
       "account": "dw_persian",
-      "error": "https://openrss.org/feed/www.instagram.com/dw_persian: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/dw_persian: HTTP 500 | https://rsshub.app/instagram/2/user/dw_persian: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/dw_persian: ConnectTimeout: HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Max retries exceeded with url: /instagram/2/user/dw_persian (Caused by ConnectTimeoutError(<HTTPSConnection(host='rsshub.rssforever.com', port=443) at 0x7f1059c48680>, 'Connection to rsshub.rssforever.com timed out. (connect timeout=10)'))"
+      "error": "https://openrss.org/feed/www.instagram.com/dw_persian: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/dw_persian: HTTP 500 | https://rsshub.app/instagram/2/user/dw_persian: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/dw_persian: HTTP 404"
     },
     {
       "account": "iranintltv",
-      "error": "https://openrss.org/feed/www.instagram.com/iranintltv: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/iranintltv: HTTP 500 | https://rsshub.app/instagram/2/user/iranintltv: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/iranintltv: ConnectTimeout: HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Max retries exceeded with url: /instagram/2/user/iranintltv (Caused by ConnectTimeoutError(<HTTPSConnection(host='rsshub.rssforever.com', port=443) at 0x7f1059c4a240>, 'Connection to rsshub.rssforever.com timed out. (connect timeout=10)'))"
+      "error": "https://openrss.org/feed/www.instagram.com/iranintltv: HTTP 429 | https://rsshub.cmyr.dev/instagram/2/user/iranintltv: HTTP 500 | https://rsshub.app/instagram/2/user/iranintltv: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/iranintltv: HTTP 404"
     },
     {
       "account": "isna.news",
-      "error": "https://openrss.org/feed/www.instagram.com/isna.news: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/isna.news: HTTP 500 | https://rsshub.app/instagram/2/user/isna.news: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/isna.news: ConnectTimeout: HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Max retries exceeded with url: /instagram/2/user/isna.news (Caused by ConnectTimeoutError(<HTTPSConnection(host='rsshub.rssforever.com', port=443) at 0x7f1059c4b9b0>, 'Connection to rsshub.rssforever.com timed out. (connect timeout=10)'))"
+      "error": "https://openrss.org/feed/www.instagram.com/isna.news: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/isna.news: HTTP 500 | https://rsshub.app/instagram/2/user/isna.news: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/isna.news: HTTP 404"
     },
     {
       "account": "irnanews1313",
-      "error": "https://openrss.org/feed/www.instagram.com/irnanews1313: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/irnanews1313: HTTP 500 | https://rsshub.app/instagram/2/user/irnanews1313: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/irnanews1313: ConnectTimeout: HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Max retries exceeded with url: /instagram/2/user/irnanews1313 (Caused by ConnectTimeoutError(<HTTPSConnection(host='rsshub.rssforever.com', port=443) at 0x7f1059c4b950>, 'Connection to rsshub.rssforever.com timed out. (connect timeout=10)'))"
+      "error": "https://openrss.org/feed/www.instagram.com/irnanews1313: HTTP 503 | https://rsshub.cmyr.dev/instagram/2/user/irnanews1313: HTTP 500 | https://rsshub.app/instagram/2/user/irnanews1313: HTTP 403 | https://rsshub.rssforever.com/instagram/2/user/irnanews1313: HTTP 404"
     }
   ],
   "items": [],
